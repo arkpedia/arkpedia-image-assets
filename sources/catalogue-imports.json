@@ -9344,5 +9344,10 @@
     "url": "https://web.hycdn.cn/upload/image/20261124/687a26543e7d8cb8efaf2b6272f6f842.png",
     "sha256": "fe257c29efbd524316bc516338e393ffad8394c277483ea587055783c52d3e61",
     "importer": "pack-art"
+  },
+  "album-covers/endfield-meeting-you-in-the-world-o-shrooms-original-soundtrack_cover.webp": {
+    "url": "https://i.ytimg.com/vi/HDld7GNoVrM/maxresdefault.jpg",
+    "sha256": "049a342b0cdbaadeb0fcdb093c2c4755466dddd654dd133554f2caa8e12730c4",
+    "importer": "endfield-album-covers"
   }
 }
