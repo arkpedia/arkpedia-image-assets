@@ -27236,6 +27236,36 @@
       "sourcePath": "enemy/enemy_10136_pycblk_2.png",
       "maxWidth": 128,
       "sourceBlob": "ff871b4335595258578f42ee01c5e10243342b4f"
+    },
+    "material-icons/Full Moon Headhunting Permit.webp": {
+      "sourcePath": "item/LINKAGE_TKT_GACHA_7701.png",
+      "sourceBlob": "0416d6a37d87a827d392205488dbfa78320b19b3",
+      "maxWidth": 183
+    },
+    "stages-images/pf-ex-1.webp": {
+      "sourcePath": "map/act1football_ex01.png",
+      "sourceBlob": "23a3f741fc7170618bcbc71c5ee89c9f44f57437",
+      "maxWidth": 512
+    },
+    "stages-images/pf-ex-2.webp": {
+      "sourcePath": "map/act1football_ex02.png",
+      "sourceBlob": "8aa31eab0827913455d05b6f8c2d6d2dddaa4d31",
+      "maxWidth": 512
+    },
+    "stages-images/pf-ex-3.webp": {
+      "sourcePath": "map/act1football_ex03.png",
+      "sourceBlob": "8bcc8d41510b3131b03636c997632dc3e399d472",
+      "maxWidth": 512
+    },
+    "stages-images/pf-ex-4.webp": {
+      "sourcePath": "map/act1football_ex04.png",
+      "sourceBlob": "296e0f2b7898d7af4d22dcb42a5c74067459bc00",
+      "maxWidth": 512
+    },
+    "stages-images/pf-s-2.webp": {
+      "sourcePath": "map/act1football_s02.png",
+      "sourceBlob": "f5dd3539dd27441ea326d9386df0f654cc700a90",
+      "maxWidth": 512
     }
   },
   "namingSource": {

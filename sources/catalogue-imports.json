@@ -9349,5 +9349,35 @@
     "url": "https://i.ytimg.com/vi/HDld7GNoVrM/maxresdefault.jpg",
     "sha256": "049a342b0cdbaadeb0fcdb093c2c4755466dddd654dd133554f2caa8e12730c4",
     "importer": "endfield-album-covers"
+  },
+  "material-icons/Full Moon Headhunting Permit.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/dd1260a1855e0c9525a428672a4f6bcdc374332e/item/LINKAGE_TKT_GACHA_7701.png",
+    "sha256": "1bc3ad714513d243e85f02b347fc0a813f85ae4f0c0ba9ca706fb4a34a8be801",
+    "importer": "reward-icons"
+  },
+  "stages-images/pf-ex-1.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/dd1260a1855e0c9525a428672a4f6bcdc374332e/map/act1football_ex01.png",
+    "sha256": "86661eabe9a22fbc7dd45931e2c6ab50024a8e70ab653c8a1862183575983687",
+    "importer": "stage-renders"
+  },
+  "stages-images/pf-ex-2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/dd1260a1855e0c9525a428672a4f6bcdc374332e/map/act1football_ex02.png",
+    "sha256": "d8b374a2dab7a8e74c43a24306390b2de998271125ed72b08b5a3f62d923fac3",
+    "importer": "stage-renders"
+  },
+  "stages-images/pf-ex-3.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/dd1260a1855e0c9525a428672a4f6bcdc374332e/map/act1football_ex03.png",
+    "sha256": "1367a2e62ea6e1b6ad7e5080cd9ad7dca72915375d03d32d441f96594d294b75",
+    "importer": "stage-renders"
+  },
+  "stages-images/pf-ex-4.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/dd1260a1855e0c9525a428672a4f6bcdc374332e/map/act1football_ex04.png",
+    "sha256": "7a2554b178bd536eff3e60b274f3272dbf71c7147f8ed347d7445e0650c919f2",
+    "importer": "stage-renders"
+  },
+  "stages-images/pf-s-2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/dd1260a1855e0c9525a428672a4f6bcdc374332e/map/act1football_s02.png",
+    "sha256": "9c6bc7e4c6ef1e7404bff44b699a146aeb45ee150c9c3c186dda03134409992e",
+    "importer": "stage-renders"
   }
 }
