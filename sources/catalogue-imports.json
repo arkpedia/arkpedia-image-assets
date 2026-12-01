@@ -9379,5 +9379,29 @@
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/dd1260a1855e0c9525a428672a4f6bcdc374332e/map/act1football_s02.png",
     "sha256": "9c6bc7e4c6ef1e7404bff44b699a146aeb45ee150c9c3c186dda03134409992e",
     "importer": "stage-renders"
+  },
+  "base-skill-icons/Morpheus - 去吧！卡尔顿.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/cb8076af6e3bfa6323373e7cfb049f5f6a51296a/building_skill/bskill_tra_spd1.png",
+    "sha256": "1fc0760f0919689f03d23c3e45a20cd70cc1be7ebbca01caeb701d517e3d80b4"
+  },
+  "base-skill-icons/Renature - 社会化训练·α.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/cb8076af6e3bfa6323373e7cfb049f5f6a51296a/building_skill/bskill_hire_skgoat3.png",
+    "sha256": "a4a7083cf03e740b35223f5c168668459e417445f8ebdce17841631d3b2c6e2a"
+  },
+  "base-skill-icons/Renature - 社会化训练·β.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/cb8076af6e3bfa6323373e7cfb049f5f6a51296a/building_skill/bskill_hire_skgoat4.png",
+    "sha256": "93534afe79eada14d48300c7c01daf314c411a3ee23181fcc1552abce1369527"
+  },
+  "base-skill-icons/Roland - 无微不至.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/cb8076af6e3bfa6323373e7cfb049f5f6a51296a/building_skill/bskill_dorm_all3.png",
+    "sha256": "a612ba6f1169454f5fac9e28dcb96095cf38f8cd761cdb2c79d1db5a88187753"
+  },
+  "base-skill-icons/Roland - 茶会邀约.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/cb8076af6e3bfa6323373e7cfb049f5f6a51296a/building_skill/bskill_meet_spdNotOwned1.png",
+    "sha256": "5412b591f714a685f72ca82597fabfc3460bcdc198646d0ca0c4ef8228310e11"
+  },
+  "base-skill-icons/Roland - 面面俱到.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/cb8076af6e3bfa6323373e7cfb049f5f6a51296a/building_skill/bskill_dorm_all2.png",
+    "sha256": "a83560fc47d445ab1dd51871aecaf685957090fd4b46aae4f2e51e558893088f"
   }
 }

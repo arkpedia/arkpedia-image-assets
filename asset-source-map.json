@@ -27326,6 +27326,36 @@
       "sourcePath": "enemy/enemy_4059_mugoag_2.png",
       "maxWidth": 128,
       "sourceBlob": "e0cbd0fbd31cd837b308325d59f123dfd3391c25"
+    },
+    "base-skill-icons/Morpheus - 去吧！卡尔顿.webp": {
+      "sourcePath": "building_skill/bskill_tra_spd1.png",
+      "sourceBlob": "803f42d49c2663be442ddde6f96a074f8335138a",
+      "maxWidth": 128
+    },
+    "base-skill-icons/Renature - 社会化训练·α.webp": {
+      "sourcePath": "building_skill/bskill_hire_skgoat3.png",
+      "sourceBlob": "23122f3babed601bc753fc7b15c88e3dbb272b12",
+      "maxWidth": 128
+    },
+    "base-skill-icons/Renature - 社会化训练·β.webp": {
+      "sourcePath": "building_skill/bskill_hire_skgoat4.png",
+      "sourceBlob": "7b647ab81dd22e52ae79b13b8bc51cd93866f4d0",
+      "maxWidth": 128
+    },
+    "base-skill-icons/Roland - 无微不至.webp": {
+      "sourcePath": "building_skill/bskill_dorm_all3.png",
+      "sourceBlob": "c325ef43e5f9d1665405660d734caaab9eb36429",
+      "maxWidth": 128
+    },
+    "base-skill-icons/Roland - 茶会邀约.webp": {
+      "sourcePath": "building_skill/bskill_meet_spdNotOwned1.png",
+      "sourceBlob": "503c6e8336bdae2ca45a77281d88b10cbe6e9336",
+      "maxWidth": 128
+    },
+    "base-skill-icons/Roland - 面面俱到.webp": {
+      "sourcePath": "building_skill/bskill_dorm_all2.png",
+      "sourceBlob": "f431c36cd3ef2967a07814a930a0b62a4d508128",
+      "maxWidth": 128
     }
   },
   "namingSource": {
