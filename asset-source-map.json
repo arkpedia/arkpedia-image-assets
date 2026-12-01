@@ -27266,11 +27266,71 @@
       "sourcePath": "map/act1football_s02.png",
       "sourceBlob": "f5dd3539dd27441ea326d9386df0f654cc700a90",
       "maxWidth": 512
+    },
+    "enemies-icons/Magic FC Shooter.webp": {
+      "sourcePath": "enemy/enemy_4054_musupm.png",
+      "maxWidth": 128,
+      "sourceBlob": "a18f9d5507b95d0dc10184408b657807b0d248a1"
+    },
+    "enemies-icons/Magic FC Arcane Shooter.webp": {
+      "sourcePath": "enemy/enemy_4054_musupm_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "d852b7b97e43b136cd2f44ca91944e3d0de99463"
+    },
+    "enemies-icons/Magic FC Goalie.webp": {
+      "sourcePath": "enemy/enemy_4055_musupb.png",
+      "maxWidth": 128,
+      "sourceBlob": "e4f32130f06091d530de2e73a6a1ed2253d5fcd3"
+    },
+    "enemies-icons/Magic FC Arcane Goalie.webp": {
+      "sourcePath": "enemy/enemy_4055_musupb_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "716c90a9a1008bb2e7ba13a5cf7d3a0970323f9a"
+    },
+    "enemies-icons/Magic FC Hitter.webp": {
+      "sourcePath": "enemy/enemy_4056_musupg.png",
+      "maxWidth": 128,
+      "sourceBlob": "e61160b315ad833d831231f5d2278ff80eb5e900"
+    },
+    "enemies-icons/Magic FC Arcane Hitter.webp": {
+      "sourcePath": "enemy/enemy_4056_musupg_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "cf9f9008d45a47d8f4f134bee16038bd0bf45423"
+    },
+    "enemies-icons/Team Goalkeeper-First Shooter.webp": {
+      "sourcePath": "enemy/enemy_4057_mugoam.png",
+      "maxWidth": 128,
+      "sourceBlob": "39ba54218e30c07c5c760e6253006d79352e7c1a"
+    },
+    "enemies-icons/Team Goalkeeper-First Loyal Shooter.webp": {
+      "sourcePath": "enemy/enemy_4057_mugoam_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "c27a432c677abe5e72fd8c8d25ef0163ffab6a3e"
+    },
+    "enemies-icons/Team Goalkeeper-First Goalie.webp": {
+      "sourcePath": "enemy/enemy_4058_mugoab.png",
+      "maxWidth": 128,
+      "sourceBlob": "94c7cca4f99bf08ac5331c84feb26a60e9e7a60f"
+    },
+    "enemies-icons/Team Goalkeeper-First All-Rounder Goalie.webp": {
+      "sourcePath": "enemy/enemy_4058_mugoab_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "86bf2af97b2b3b4b4178624b6b52731adcd2e35b"
+    },
+    "enemies-icons/Team Goalkeeper-First Hitter.webp": {
+      "sourcePath": "enemy/enemy_4059_mugoag.png",
+      "maxWidth": 128,
+      "sourceBlob": "0e647366c6b18160f0f92126428593424aa56f8e"
+    },
+    "enemies-icons/Team Goalkeeper-First Loyal Hitter.webp": {
+      "sourcePath": "enemy/enemy_4059_mugoag_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "e0cbd0fbd31cd837b308325d59f123dfd3391c25"
     }
   },
   "namingSource": {
     "repository": "Kengxxiao/ArknightsGameData_YoStar",
     "revision": "57010cb5b2afea112cae57daa756b58676ba6850"
   },
-  "lastSyncedCommit": "15f8b89aba3d2ce926b21332b7b375765a0e3b6d"
+  "lastSyncedCommit": "cb8076af6e3bfa6323373e7cfb049f5f6a51296a"
 }
