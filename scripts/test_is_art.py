@@ -1,7 +1,7 @@
 import io
 import unittest
 from PIL import Image
-from sync_is_art import candidates, cg_ids, convert, icon_ids, size_limit, ART, AVG, CC, UI
+from sync_is_art import candidates, cg_ids, convert, icon_ids, size_limit, ART, AVG, CC, MATRIX, UI
 
 class IsArtTests(unittest.TestCase):
     def test_global_sprite_replaces_the_same_cn_path_and_cn_only_remains(self):
@@ -42,5 +42,19 @@ class IsArtTests(unittest.TestCase):
         self.assertEqual(size_limit('content-art/integrated-strategies/topics/rogue_5_update/entrykeyvisuals/rogue_kv_default/bg.webp'), 1600)
         self.assertEqual(size_limit('content-art/integrated-strategies/cg/pic_rogue_5_47.webp'), 1280)
         self.assertEqual(size_limit('content-art/contingency-contract/runeicon/g_char_atk_1.webp'), 192)
+
+    def test_matrix_glyphs_join_the_contract_glyphs_and_its_pictures_are_flattened(self):
+        def blob(path): return {'path': path, 'type': 'blob', 'sha': path}
+        tree = [blob(MATRIX + '/runeicons/r_char_cost_2.png'), blob(MATRIX + '/seasonpics/recalrune_season_1/level_recalrune_01-01.png'),
+                blob(MATRIX + '/seasonpics/recalrune_season_1/recalrune_season_1.png'), blob(MATRIX + '/camplogos/logo_yan.png')]
+        result = candidates({'cn': {'commit': 'c' * 40, 'tree': tree}, 'en': {'commit': 'e' * 40, 'tree': tree[:1]}}, set())
+        self.assertEqual(sorted(result), [
+            'content-art/contingency-contract/recalrune/level_recalrune_01-01.webp',
+            'content-art/contingency-contract/recalrune/recalrune_season_1.webp',
+            'content-art/contingency-contract/runeicon/r_char_cost_2.webp'])
+        self.assertEqual(result['content-art/contingency-contract/runeicon/r_char_cost_2.webp']['sourceRegion'], 'en')
+        self.assertEqual(result['content-art/contingency-contract/recalrune/recalrune_season_1.webp']['sourceRegion'], 'cn')
+        self.assertEqual(size_limit('content-art/contingency-contract/runeicon/r_char_cost_2.webp'), 192)
+        self.assertEqual(size_limit('content-art/contingency-contract/recalrune/recalrune_season_1.webp'), 640)
 
 if __name__ == '__main__': unittest.main()
