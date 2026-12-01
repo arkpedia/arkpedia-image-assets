@@ -25,6 +25,10 @@ AVG = 'assets/dyn/avg/images'
 CC = 'assets/dyn/arts/ui/[uc]crisisv2'
 CC_FOLDERS = {'runeicon', 'stagelogo', 'mapareabg', 'rankicon', 'shopseasonback'}
 CC_DEST = 'content-art/contingency-contract'
+# Holographic Combat Matrix (recalRune) shares the Contingency Contract workspace: its indicator glyphs (r_*) sit
+# beside the contract glyphs, its stage and batch pictures in one flat folder. The camp logos repeat stagelogo/.
+MATRIX = 'assets/dyn/arts/ui/recalrune'
+MATRIX_FOLDERS = {'runeicons': 'runeicon', 'seasonpics': 'recalrune'}
 SOURCES = {DEST: 'sources/is-game-art.json', CC_DEST: 'sources/cc-game-art.json'}
 MINIMUM = {DEST: 1000, CC_DEST: 400}
 
@@ -65,6 +69,9 @@ def size_limit(target):
         return 1600
     if target.startswith(f'{DEST}/cg/'):
         return 1280
+    if target.startswith(f'{CC_DEST}/recalrune/'):
+        # A batch picture is 288x540 in the game files; keep it and the 460x200 stage pictures whole.
+        return 640
     if target.startswith(CC_DEST) and '/runeicon/' not in target:
         return 512
     return 192
@@ -99,6 +106,13 @@ def candidates(snapshots, declared, pictures=frozenset()):
                 if relative.split('/')[0] not in CC_FOLDERS:
                     continue
                 selected[f'{CC_DEST}/{relative[:-4]}.webp'] = {'sourceRegion': region, 'sourceCommit': snapshot['commit'], 'sourcePath': source, 'sourceBlob': entry['sha']}
+                continue
+            elif source.startswith(MATRIX + '/'):
+                folder = source[len(MATRIX) + 1:].split('/')[0]
+                if folder not in MATRIX_FOLDERS:
+                    continue
+                # Season folders are flattened: every picture is named by its own level or season ID.
+                selected[f'{CC_DEST}/{MATRIX_FOLDERS[folder]}/{Path(source).stem}.webp'] = {'sourceRegion': region, 'sourceCommit': snapshot['commit'], 'sourcePath': source, 'sourceBlob': entry['sha']}
                 continue
             else:
                 continue
@@ -138,7 +152,7 @@ def snapshots_from_upstream():
     for region in ('cn', 'en'):
         commit = api(f'repos/{REPO}/branches/{region}')['commit']['sha']
         entries = []
-        for base, folders in [(ART, ART_FOLDERS), (UI, None), (AVG.rsplit('/', 1)[0], {'images'}), (CC, CC_FOLDERS)]:
+        for base, folders in [(ART, ART_FOLDERS), (UI, None), (AVG.rsplit('/', 1)[0], {'images'}), (CC, CC_FOLDERS), (MATRIX, set(MATRIX_FOLDERS))]:
             listing = api(f'repos/{REPO}/contents/{urllib.parse.quote(base)}?ref={commit}')
             for folder in listing:
                 if folder['type'] != 'dir' or (folders and folder['name'] not in folders):
