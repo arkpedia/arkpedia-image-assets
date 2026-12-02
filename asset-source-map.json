@@ -27064,7 +27064,7 @@
     },
     "item-icons/act1football_milestone_point.png": {
       "sourcePath": "item/act1football_milestone_point.png",
-      "sourceBlob": "8492803cae516c3b09f7731a40cce762cd91c084",
+      "sourceBlob": "7171e6d07d78f5d7ac55f013b8f627dd0b9d490e",
       "maxWidth": 183
     },
     "stages-images/pf-1.webp": {
@@ -27432,5 +27432,5 @@
     "repository": "Kengxxiao/ArknightsGameData_YoStar",
     "revision": "57010cb5b2afea112cae57daa756b58676ba6850"
   },
-  "lastSyncedCommit": "cb8076af6e3bfa6323373e7cfb049f5f6a51296a"
+  "lastSyncedCommit": "74bff017962d60be0f711dae8bd97b2e14fbd807"
 }
