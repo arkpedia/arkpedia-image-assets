@@ -9413,5 +9413,61 @@
     "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-11-27-15-06-12-14016618/spritepack_ui_char_avatar_18.fe5b43.dat",
     "sha256": "da75aed8fea286cb02720164ad890d9ec92ace02d74af220030405f22b66e3e8",
     "importer": "official-cn-client-sprites"
+  },
+  "base-skill-icons/Morpheus - 去吧！卡尔顿们.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/building_skill/bskill_tra_spd%26limit_dream.png",
+    "sha256": "5e8e1f4483a9134503af03324859f2496426f917bb54e7ee56cd172accbeb8a2"
+  },
+  "five-star-icons/Renature - Base.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/avatar/char_4241_renatu.png",
+    "sha256": "18c3c011edb8ed91447d1729fe132a8240121868350b48b8aa9d0b9183f39936"
+  },
+  "five-star-icons/Renature - Elite 2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/avatar/char_4241_renatu_2.png",
+    "sha256": "26e343916fac198e39ad1d6d028e99e1e33a02bbb12e20fac58abfac4801bc7e"
+  },
+  "five-star-icons/Roland - Base.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/avatar/char_4240_roland.png",
+    "sha256": "e4160b80c94c881b7a0e616f3660a68c834d9f478b6bfb4935fa8a39480add1e"
+  },
+  "five-star-icons/Roland - Elite 2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/avatar/char_4240_roland_2.png",
+    "sha256": "a3fe0ca3ab26b0b1475879c267fe33f661efec1847e7a3d4f925c9bd16656aa1"
+  },
+  "six-star-icons/Morpheus - Base.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/avatar/char_4152_morphs.png",
+    "sha256": "14817c2f2181355b61a0d74a2ccd9b4191104a792abe1a8772faf6d6f7ec862b"
+  },
+  "six-star-icons/Morpheus - Elite 2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/avatar/char_4152_morphs_2.png",
+    "sha256": "6ae3e2b0efd8b5b994e0bb2b3f8fca863dd8128a441b97d553b12f118e7fb15a"
+  },
+  "skill-icons/Morpheus - 美梦无尽时.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skill/skill_icon_skchr_morphs_3.png",
+    "sha256": "c659b3d847531ad214dc3092384ae922c4818f78bfab6de926e64a5960051ccd"
+  },
+  "skill-icons/Morpheus - 群星高高挂.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skill/skill_icon_skchr_morphs_1.png",
+    "sha256": "e16daf0f2cbba96407c7330fa4511c19997fb0eeea51358a183d6e9b319082d6"
+  },
+  "skill-icons/Morpheus - 闹钟静悄悄.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skill/skill_icon_skchr_morphs_2.png",
+    "sha256": "e47c7a74c149c58d403417f73e04e4537d693432abe1b4d3539bd7646af053be"
+  },
+  "skill-icons/Renature - 无接触救助.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skill/skill_icon_skchr_renatu_1.png",
+    "sha256": "3c36aa0d950aff76126cbf3943808cf9758228fbe66b648477b4cd39ead63be2"
+  },
+  "skill-icons/Renature - 标志重捕法.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skill/skill_icon_skchr_renatu_2.png",
+    "sha256": "e1baace8b9a900a2a198865ca5066689f7b32e57078e184aee0bb3eb7ea6ad6c"
+  },
+  "skill-icons/Roland - 循心之所向.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skill/skill_icon_skchr_roland_1.png",
+    "sha256": "9eb4aa679b4f54161f8a98386abef7a4030cdedd5561c54f7f5dd1b3a89ea9a8"
+  },
+  "skill-icons/Roland - 行无涯之路.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skill/skill_icon_skchr_roland_2.png",
+    "sha256": "ab0d54fc997807c63098ff1e3479267cd9ec4ba6e3d356dd302e19b537f7e118"
   }
 }

@@ -27356,6 +27356,76 @@
       "sourcePath": "building_skill/bskill_dorm_all2.png",
       "sourceBlob": "f431c36cd3ef2967a07814a930a0b62a4d508128",
       "maxWidth": 128
+    },
+    "base-skill-icons/Morpheus - 去吧！卡尔顿们.webp": {
+      "sourcePath": "building_skill/bskill_tra_spd&limit_dream.png",
+      "sourceBlob": "c2502fef64fa40cc9e15e5abecb228cffd3d9f92",
+      "maxWidth": 128
+    },
+    "five-star-icons/Renature - Base.webp": {
+      "sourcePath": "avatar/char_4241_renatu.png",
+      "sourceBlob": "666a92aadd05932aa7eea14d3fb88c9fa2eb0ae2",
+      "maxWidth": 180
+    },
+    "five-star-icons/Renature - Elite 2.webp": {
+      "sourcePath": "avatar/char_4241_renatu_2.png",
+      "sourceBlob": "d4d4ef9a50c2ab4968aa18b8c2fb44caba2bbc12",
+      "maxWidth": 180
+    },
+    "five-star-icons/Roland - Base.webp": {
+      "sourcePath": "avatar/char_4240_roland.png",
+      "sourceBlob": "a315eec995dc4600893eeac2215a42c58920c172",
+      "maxWidth": 180
+    },
+    "five-star-icons/Roland - Elite 2.webp": {
+      "sourcePath": "avatar/char_4240_roland_2.png",
+      "sourceBlob": "d221687ed898586b850ad2b1d08dda53386609e3",
+      "maxWidth": 180
+    },
+    "six-star-icons/Morpheus - Base.webp": {
+      "sourcePath": "avatar/char_4152_morphs.png",
+      "sourceBlob": "af7c8febfac8b4d61eb3292eb2110fa630ca3dbb",
+      "maxWidth": 180
+    },
+    "six-star-icons/Morpheus - Elite 2.webp": {
+      "sourcePath": "avatar/char_4152_morphs_2.png",
+      "sourceBlob": "2bd5adb7b8c3c7c288fa29a70bf1bac24f85ac9b",
+      "maxWidth": 180
+    },
+    "skill-icons/Morpheus - 美梦无尽时.webp": {
+      "sourcePath": "skill/skill_icon_skchr_morphs_3.png",
+      "sourceBlob": "4bf516b63c4e3453a476c20246e97d458b94fe46",
+      "maxWidth": 128
+    },
+    "skill-icons/Morpheus - 群星高高挂.webp": {
+      "sourcePath": "skill/skill_icon_skchr_morphs_1.png",
+      "sourceBlob": "3e3f777205ce8aecfdd01ac871bfe924dbc69117",
+      "maxWidth": 128
+    },
+    "skill-icons/Morpheus - 闹钟静悄悄.webp": {
+      "sourcePath": "skill/skill_icon_skchr_morphs_2.png",
+      "sourceBlob": "64332b232049bd98f36a53511c17692be1fa0dd8",
+      "maxWidth": 128
+    },
+    "skill-icons/Renature - 无接触救助.webp": {
+      "sourcePath": "skill/skill_icon_skchr_renatu_1.png",
+      "sourceBlob": "fb53cdab093ed68a10b4f6a0ff725de4b0b812e9",
+      "maxWidth": 128
+    },
+    "skill-icons/Renature - 标志重捕法.webp": {
+      "sourcePath": "skill/skill_icon_skchr_renatu_2.png",
+      "sourceBlob": "5c68943c2953cc8da3b70a2cd47da868a913db19",
+      "maxWidth": 128
+    },
+    "skill-icons/Roland - 循心之所向.webp": {
+      "sourcePath": "skill/skill_icon_skchr_roland_1.png",
+      "sourceBlob": "d57e93465d0c2c562da8d22de19f9c1895a80da9",
+      "maxWidth": 128
+    },
+    "skill-icons/Roland - 行无涯之路.webp": {
+      "sourcePath": "skill/skill_icon_skchr_roland_2.png",
+      "sourceBlob": "8208194eb9bb3c2d84a04a059909784a925dfd41",
+      "maxWidth": 128
     }
   },
   "namingSource": {
