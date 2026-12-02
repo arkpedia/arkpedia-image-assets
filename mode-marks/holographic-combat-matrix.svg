@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="hex">
+      <polygon points="256 40 443 148 443 364 256 472 69 364 69 148"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#hex)">
+    <g transform="rotate(-24 256 256)">
+      <rect x="-40" y="22" width="592" height="26"/>
+      <rect x="-40" y="72" width="592" height="26"/>
+      <rect x="-40" y="122" width="592" height="26"/>
+      <rect x="-40" y="172" width="592" height="26"/>
+      <rect x="-40" y="222" width="592" height="26"/>
+      <rect x="-40" y="272" width="592" height="26"/>
+      <rect x="-40" y="322" width="592" height="26"/>
+      <rect x="-40" y="372" width="592" height="26"/>
+      <rect x="-40" y="422" width="592" height="26"/>
+      <rect x="-40" y="472" width="592" height="26"/>
+    </g>
+  </g>
+</svg>

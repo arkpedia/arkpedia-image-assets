@@ -1,0 +1,5 @@
+{
+  "target": "mode-marks/holographic-combat-matrix.svg",
+  "source": "content-art/contingency-contract/recalrune/emblem.webp",
+  "note": "Holographic Combat Matrix mode mark for the site's mode lists: the striped hexagon of the game's emblem (see sources/matrix-emblem.json), redrawn by Arkpedia as vector line art without the wordmark, because the 45x62 original does not hold at row size. One colour, painted as a mask like the other mode marks. Hand-added, so the sync never rewrites it."
+}
