@@ -9469,5 +9469,60 @@
   "skill-icons/Roland - 行无涯之路.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skill/skill_icon_skchr_roland_2.png",
     "sha256": "ab0d54fc997807c63098ff1e3479267cd9ec4ba6e3d356dd302e19b537f7e118"
+  },
+  "album-covers/午夜钟敲十三下_cover.webp": {
+    "url": "https://web.hycdn.cn/siren/pic/20261201/98f543dac7da9f7464ca042ca528f0be.png",
+    "sha256": "bfed7a2644d7b9de2288d9ff21b147b9d798766466e1a3151ff04252a4738aae",
+    "importer": "album-covers"
+  },
+  "content-art/furni_set_mfsRoom-cn.webp": {
+    "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/8e05767c629abb8e11a3c6f6006201623e2aed7e/assets/dyn/arts/ui/furnithemes/furni_set_mfsroom.png",
+    "sha256": "88fb6472675c11965fecf6b678e0adafb1a369cf9af3cb0224951f6cfd50ebb2",
+    "importer": "furniture-art"
+  },
+  "material-icons/furni_mfsRoom_carpet_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_carpet_01.png",
+    "sha256": "554a6ea4c7cecc8da6753bbb82868b803d5a25f3f8168a29e1bb2777b87754eb",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_ceilingDecorPainting_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_ceilingDecorPainting_01.png",
+    "sha256": "7827c65205aef9bd63a5f0d5c97b9bf1962ef658b381ee20181cdf29bb6b3038",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_ceilinglamp_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_ceilinglamp_01.png",
+    "sha256": "b1afd7e10864392d3a8a26642b1e332ce5a8c53c2de7ae238d6625ef23318fa4",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_dogHouse_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_dogHouse_01.png",
+    "sha256": "f602eabe3acfb1ccba82145182d9a2080c0b262e5eefc3d10390ddb10ef6f5cf",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_floor_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_floor_01.png",
+    "sha256": "4744c0aed3f022d7cdb0adf110c27a54ff9b549a49c04d8fa6084a633763bb90",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_mirror_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_mirror_01.png",
+    "sha256": "8589236a33a93445d1a44d5a18f8429673150ee9c64f2a40302b1e6a687f45ee",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_streetLamp_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_streetLamp_01.png",
+    "sha256": "fbe5c5ec6ab6bac3cdb189df63f51d04f1603893b4325adc10379e2713f29198",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_wallpaper_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_wallpaper_01.png",
+    "sha256": "154280050b95a6330c285edf99dc80cdf872cf5fcae664be5747401402451814",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_terracommericials_hoverPuppet_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_terracommericials_hoverPuppet_01.png",
+    "sha256": "47e33e682cfdf0d71c33b183692c9ff38dc0f014a96c4e5e5fde9ef6e15b9a17",
+    "importer": "reward-icons"
   }
 }
