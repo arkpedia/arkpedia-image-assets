@@ -9403,5 +9403,15 @@
   "base-skill-icons/Roland - 面面俱到.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/cb8076af6e3bfa6323373e7cfb049f5f6a51296a/building_skill/bskill_dorm_all2.png",
     "sha256": "a83560fc47d445ab1dd51871aecaf685957090fd4b46aae4f2e51e558893088f"
+  },
+  "five-star-icons/Kichisei - 幻梦奇境.webp": {
+    "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-11-27-15-06-12-14016618/spritepack_ui_char_avatar_18.fe5b43.dat",
+    "sha256": "b1ba21de55a679309ebba6fa8b77cefc57d06aae2fd121da1a6df524a5c73c6b",
+    "importer": "official-cn-client-sprites"
+  },
+  "six-star-icons/Hellagur - 严霜之下.webp": {
+    "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-11-27-15-06-12-14016618/spritepack_ui_char_avatar_18.fe5b43.dat",
+    "sha256": "da75aed8fea286cb02720164ad890d9ec92ace02d74af220030405f22b66e3e8",
+    "importer": "official-cn-client-sprites"
   }
 }
