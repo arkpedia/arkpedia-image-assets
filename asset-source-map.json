@@ -27426,6 +27426,11 @@
       "sourcePath": "skill/skill_icon_skchr_roland_2.png",
       "sourceBlob": "8208194eb9bb3c2d84a04a059909784a925dfd41",
       "maxWidth": 128
+    },
+    "material-icons/初旬的信物.webp": {
+      "sourcePath": "item/p_char_4241_renatu.png",
+      "sourceBlob": "dda34f6c17c5c3ddd4ee9f618db1757b0e52b143",
+      "maxWidth": 183
     }
   },
   "namingSource": {

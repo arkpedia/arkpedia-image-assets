@@ -9524,5 +9524,35 @@
     "url": "https://torappu.prts.wiki/assets/furniture/furni_terracommericials_hoverPuppet_01.png",
     "sha256": "47e33e682cfdf0d71c33b183692c9ff38dc0f014a96c4e5e5fde9ef6e15b9a17",
     "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_bed_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_bed_01.png",
+    "sha256": "a9003fb528941da810442afba3368829c10bff16cf9d2eb802690120f4a5a047",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_ceilinglamp_02.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_ceilinglamp_02.png",
+    "sha256": "a5f23fe076c64a7da140a46bf826289e53ed6d9ceb5ae23aefaf29b4dc0ccf12",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_directionSign_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_directionSign_01.png",
+    "sha256": "45db9581c02096064dcf36cff66f8afcf99ff2de5f3dfe3688a759c31086f28f",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_rockingChair_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_rockingChair_01.png",
+    "sha256": "7d9fccd010a4936f3ca0142a6621c29be769fb8c10b0d35584ecc83b5f01b502",
+    "importer": "reward-icons"
+  },
+  "material-icons/furni_mfsRoom_smallTable_01.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_mfsRoom_smallTable_01.png",
+    "sha256": "6dd12d5a62e497d702fa0c3e369541cd10a0087878cff70cbcdf9d3b2b0a4ebd",
+    "importer": "reward-icons"
+  },
+  "material-icons/初旬的信物.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/item/p_char_4241_renatu.png",
+    "sha256": "42365500de08ddf17af8f43b2e5d4d134fd5dc431b3eb1009d8055ee574e213f",
+    "importer": "reward-icons"
   }
 }
