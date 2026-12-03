@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ github.ref }}
           filter: blob:none
@@ -29,10 +29,12 @@ jobs:
             scripts
             sources
             .github
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
-      - run: python -m pip install pillow certifi
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
       - name: Load public schedule records
         # Cone mode also checks out source/data/*.json, which holds headhunting_banners.json.
         run: |
@@ -63,7 +65,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ github.ref }}
           filter: blob:none
@@ -71,10 +73,12 @@ jobs:
             scripts
             sources
             .github
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
-      - run: python -m pip install pillow certifi
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
       - name: Test yearly banner page handling
         run: python -m unittest discover -s scripts -p 'test_recurring_banner_art.py'
       # Only the wiki's upload (Yostar's official art); a banner without one has no art yet.
@@ -96,7 +100,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ github.ref }}
           filter: blob:none
@@ -104,10 +108,12 @@ jobs:
             scripts
             sources
             .github
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
-      - run: python -m pip install pillow certifi
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
       - name: Test profile art naming and sizing
         run: python -m unittest discover -s scripts -p 'test_profile_art.py'
       - name: Sync the player profile card's art (avatars, business cards, medals, the card's sprites, outfit portraits)
@@ -137,10 +143,12 @@ jobs:
             scripts
             sources
             .github
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v6
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
-      - run: python -m pip install pillow certifi
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
       - name: Test IS native sprite identity and Global preference
         run: python -m unittest discover -s scripts -p 'test_is_art.py'
       - name: Sync Integrated Strategies sprites from CN and Global
@@ -162,7 +170,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ github.ref }}
           filter: blob:none
@@ -170,10 +178,12 @@ jobs:
             scripts
             sources
             .github
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
-      - run: python -m pip install pillow certifi
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
       - name: Load public operator and enemy records
         # sync_images.py fails if source/data/enemies is missing rather than discover no enemies.
         # Cone mode also checks out source/data/*.json, which holds upstream.lock.json: the
