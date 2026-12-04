@@ -9554,5 +9554,15 @@
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/item/p_char_4241_renatu.png",
     "sha256": "42365500de08ddf17af8f43b2e5d4d134fd5dc431b3eb1009d8055ee574e213f",
     "importer": "reward-icons"
+  },
+  "album-covers/星星不愿入睡OST_cover.webp": {
+    "url": "https://web.hycdn.cn/siren/pic/20261203/e6144149923a7ae7f55d1a69f6ddcceb.jpg",
+    "sha256": "786d40f4f65ddc52b6c73ccd7b200afc9d13091119b8ee594de886d03eeec79c",
+    "importer": "album-covers"
+  },
+  "story-map/manga-wandering-records-generalissimo-forward.webp": {
+    "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/04/7jY2oBTd.png",
+    "sha256": "d60f4aa623643850eb2db9a5b060a51c7d6137ae498e47064028bd7126f1203c",
+    "importer": "story-map"
   }
 }
