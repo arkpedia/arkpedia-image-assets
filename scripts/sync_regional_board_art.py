@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Copy JP's and KR's own event and banner key art into this repository.
 
-arkpedia-data's regional schedule (source/data/regional-schedules.json) records, for each JP and
+arkpedia-data's regional schedule (source/data/regional-schedules.json, data/ from its importer
+folder) records, for each JP and
 KR event and banner window, the key art those servers' notice boards and official sites show:
 an address on the server's own host and the SHA-1 of the picture there
 (importer/scripts/sync/regional-board.mjs). The site shows a reader of Japanese or Korean that
@@ -84,7 +85,11 @@ def encode(content):
 
 
 def sync(data_root, fetcher=fetch, stage=True):
-    schedules = json.loads((data_root / 'source/data/regional-schedules.json').read_text())
+    # The data repository's root (source/data/) or its importer folder (data/, a link to it).
+    found = [at for at in (data_root / 'data/regional-schedules.json', data_root / 'source/data/regional-schedules.json') if at.exists()]
+    if not found:
+        raise FileNotFoundError(f'No regional schedule under {data_root}')
+    schedules = json.loads(found[0].read_text())
     sources_path = ROOT / 'sources/regional-board-art.json'
     sources = json.loads(sources_path.read_text()) if sources_path.exists() else {}
     manifest_path = ROOT / 'asset-manifest.json'
