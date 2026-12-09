@@ -1,0 +1,30 @@
+{
+  "content-art/defense-protocols.webp": {
+    "title": "File:EN Multivariate Cooperation Defence Protocols banner.png",
+    "url": "https://arknights.wiki.gg/images/EN_Multivariate_Cooperation_Defence_Protocols_banner.png?a36044",
+    "wikiSha1": "a36044c51ef00c9b7b64087f4c7bd4a22f62f651",
+    "sha256": "2c98ac9e7a2f856b61fd3217f55254b7edd0510abba9d2554702a13a147498c3",
+    "processing": "arknights.wiki.gg banner (1560x500) -> 1200x385 WebP"
+  },
+  "content-art/holographic-combat-matrix.webp": {
+    "title": "File:EN Holographic Combat Matrix banner.png",
+    "url": "https://arknights.wiki.gg/images/EN_Holographic_Combat_Matrix_banner.png?28f933",
+    "wikiSha1": "28f933639cb4590e11f68f067bc6d4d7b7393e19",
+    "sha256": "d10691a58477de9a9b13deb4f68f8c1b8b7daa8a1a28a6976ff5465364700689",
+    "processing": "arknights.wiki.gg banner (1560x500) -> 1200x385 WebP"
+  },
+  "content-art/rogue_0.webp": {
+    "title": "File:EN Ceobe's Fungimist banner.png",
+    "url": "https://arknights.wiki.gg/images/EN_Ceobe%27s_Fungimist_banner.png?909b07",
+    "wikiSha1": "909b073ad87829c048e040d34add6645d3a9ab5e",
+    "sha256": "8afa47741864b297dfc9c9af23b9a5fd6af0aa401e3968d20c1721dd4420802e",
+    "processing": "arknights.wiki.gg banner (1387x437) -> 1200x378 WebP"
+  },
+  "content-art/sandbox_0.webp": {
+    "title": "File:EN Fire Within the Sand banner.png",
+    "url": "https://arknights.wiki.gg/images/EN_Fire_Within_the_Sand_banner.png?ec24d4",
+    "wikiSha1": "ec24d4cdab2197690b5a17cc426539d4764fd62d",
+    "sha256": "1f097182b9776150ccbfc113ee910ecd5f47e6aa20cfdbb6613016baf22c5778",
+    "processing": "arknights.wiki.gg banner (1560x500) -> 1200x385 WebP"
+  }
+}

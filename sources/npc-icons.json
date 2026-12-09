@@ -1,10 +1,255 @@
 {
+  "npc-icons/054.webp": {
+    "title": "File:054 icon.png",
+    "url": "https://arknights.wiki.gg/images/054_icon.png?a009fd",
+    "wikiSha1": "a009fdcab92b4577cebc8d9866ec07f4f6741c5d",
+    "sha256": "e31eaf3ad4dcb7d4373a0e24f386bb22fc13cd9814a626065c5548794c984342",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Abner.webp": {
+    "title": "File:Abner icon.png",
+    "url": "https://arknights.wiki.gg/images/Abner_icon.png?34897c",
+    "wikiSha1": "34897c7856a97a3236c5939bf1d1ad3875ffec50",
+    "sha256": "27f30cea46635718380c59429da4404d5dac412b19fb66a0e54a9f10209e66a4",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ace.webp": {
+    "title": "File:Ace icon.png",
+    "url": "https://arknights.wiki.gg/images/Ace_icon.png?a91373",
+    "wikiSha1": "a91373b0d2176239e673f42cc6fd4eceb38d0c8c",
+    "sha256": "04f2b16778f8056f5ddbd4e410c20271cbd105fc68d11a5387ada6fe322071ee",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Adele Keller.webp": {
+    "title": "File:Adele Keller icon.png",
+    "url": "https://arknights.wiki.gg/images/Adele_Keller_icon.png?e67944",
+    "wikiSha1": "e67944155ae492d90a6a5a484bd8b2413ecd95bf",
+    "sha256": "6c0108be2a756b31fe36099a2bc40e4a3c138a5ac8fcf83cb94ab11fdad5320e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Adso Browntail.webp": {
+    "title": "File:Adso Browntail icon.png",
+    "url": "https://arknights.wiki.gg/images/Adso_Browntail_icon.png?ca946d",
+    "wikiSha1": "ca946d1691ebca196aabb87e8b361038b44eb4a8",
+    "sha256": "cefd505a81910951474605da21783508233ff36b43f7087ed15ded7ec7d1568e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Agenir.webp": {
+    "title": "File:Agenir icon.png",
+    "url": "https://arknights.wiki.gg/images/Agenir_icon.png?5c2f9e",
+    "wikiSha1": "5c2f9ebf0fddbb9ee0b319945d24825af129bbf0",
+    "sha256": "5f1aca93b397b7df53bd9f171ec5dcdca9c1a1fc0b3ffa83d0337dc607968556",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ah Gen.webp": {
+    "title": "File:Ah Gen icon.png",
+    "url": "https://arknights.wiki.gg/images/Ah_Gen_icon.png?6dfe39",
+    "wikiSha1": "6dfe398ae3d82cfa5681c09629176fa91548b056",
+    "sha256": "03025c8a476ddce79004204477e86c5ffbde67df3208efb06dd92548b8b97515",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ahrens Parvis.webp": {
+    "title": "File:Ahrens Parvis icon.png",
+    "url": "https://arknights.wiki.gg/images/Ahrens_Parvis_icon.png?93dabc",
+    "wikiSha1": "93dabcc9f9139c4b29b670aa8701e776e77c890b",
+    "sha256": "6926525ae9a86d8e5040b68d3e3f4aebee612aff0ec53eb67e71930ba713a504",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ailshie.webp": {
+    "title": "File:Ailshie icon.png",
+    "url": "https://arknights.wiki.gg/images/Ailshie_icon.png?6027b1",
+    "wikiSha1": "6027b136ff29fbccbb537e39eefc4629c1b62847",
+    "sha256": "943d96a17af861a5a8b4057772a4b3a514b124a930d90049913ba957f80e6f48",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ajani.webp": {
+    "title": "File:Ajani icon.png",
+    "url": "https://arknights.wiki.gg/images/Ajani_icon.png?b91043",
+    "wikiSha1": "b910434a1a97b0c3182d3394f1aff0f4243940c1",
+    "sha256": "eee0aa677f24593ed00b383d1dc042a3cc076f6526a63b2e5a6f2ba0436ea638",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ajazi.webp": {
+    "title": "File:Ajazi icon.png",
+    "url": "https://arknights.wiki.gg/images/Ajazi_icon.png?28dab4",
+    "wikiSha1": "28dab4b7be8d76d124cee35c1ffc328ba4856d3d",
+    "sha256": "d80fec5831a1069a8fdf338148ac8269d210b60a7af5e467cfae64193c973998",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Akira Kashiwau.webp": {
+    "title": "File:Akira Kashiwau icon.png",
+    "url": "https://arknights.wiki.gg/images/Akira_Kashiwau_icon.png?dda1b4",
+    "wikiSha1": "dda1b43fd7ba08f425d73de824df67610eb243c2",
+    "sha256": "9aff8f605e45a2f51a7351aaa9c4c9f44ae6cd719aa470c12a832242e2795b07",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Alberta.webp": {
+    "title": "File:Alberta icon.png",
+    "url": "https://arknights.wiki.gg/images/Alberta_icon.png?a9d471",
+    "wikiSha1": "a9d47157d1aca0d269b2161320b3e45fdfdbc016",
+    "sha256": "c79563b284f91a6facbad07df77d3691e1bfbd47e252b21cea18416729a7f3c1",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Alberto Saluzzo.webp": {
+    "title": "File:Alberto Saluzzo icon.png",
+    "url": "https://arknights.wiki.gg/images/Alberto_Saluzzo_icon.png?26a03a",
+    "wikiSha1": "26a03a255323fede8198e600cb83d16d93eb5db0",
+    "sha256": "1ff99ebc673d148024af3034782a158ee340622501a2ee8ef5f0ada3d73c1087",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Alfonso.webp": {
+    "title": "File:Alfonso icon.png",
+    "url": "https://arknights.wiki.gg/images/Alfonso_icon.png?a8bd77",
+    "wikiSha1": "a8bd77dcb73a8a3bd011c3347a1a50fbfc61890a",
+    "sha256": "da6bdc241b9219b949270c8d9f8d572ec4e297f71c50ea8b87d5761f5b1ef3aa",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Alina.webp": {
+    "title": "File:Alina icon.png",
+    "url": "https://arknights.wiki.gg/images/Alina_icon.png?ce4734",
+    "wikiSha1": "ce4734f65fc4d45e157bc526b5639b5e6d36bcbc",
+    "sha256": "dd4fecdc4f0a88861f0fce0198777090fe6d86ab27202d303c2822e3c30895c1",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Alita Valueva.webp": {
+    "title": "File:Alita Valueva icon.png",
+    "url": "https://arknights.wiki.gg/images/Alita_Valueva_icon.png?7bfb1b",
+    "wikiSha1": "7bfb1bd5e270a7a47cf9bc82e3e10b0237380490",
+    "sha256": "86a444969c1d13895da5a56bd404bd59d204f19c46284922894b1cf300fc4288",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Allerdale.webp": {
+    "title": "File:Allerdale icon.png",
+    "url": "https://arknights.wiki.gg/images/Allerdale_icon.png?bd6c4e",
+    "wikiSha1": "bd6c4e0bac53a53eb2308a9d1d3af08ba96812c1",
+    "sha256": "47567a3f6e036290908867496a9903fb97c0c2d9c5db151fe09320ca274022e0",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
   "npc-icons/Alty.webp": {
     "title": "File:Alty.png",
     "url": "https://arknights.wiki.gg/images/Alty.png?e92e09",
     "wikiSha1": "e92e09d22b87652afcd2db118089b66987c72dda",
     "sha256": "e1c14c8a07d429608454fef3795614686574c61398ce2368b0cf5698f64c8213",
     "processing": "the face cropped from the 1024x1024 story sprite, box (left, top, size) = (375, 20, 220), scaled to 180x180 WebP"
+  },
+  "npc-icons/Amaia.webp": {
+    "title": "File:Amaia icon.png",
+    "url": "https://arknights.wiki.gg/images/Amaia_icon.png?f8bd1e",
+    "wikiSha1": "0f8bd1e5abbfe9d46ebf29e7b2b68edbb99da7aa",
+    "sha256": "6ef3e43f935dc0aaa486ba6210557abe47e327aff5bc48c69f5b57c8eaac46e8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Amos.webp": {
+    "title": "File:Amos icon.png",
+    "url": "https://arknights.wiki.gg/images/Amos_icon.png?4fde64",
+    "wikiSha1": "4fde64e0b8f3200cd4f89f7f1779d401668afc4b",
+    "sha256": "3cef3eda028867e4433fc7aef26168e3a1f229b654d8aa3748559145cb875ce7",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Anastasia Lacitsara.webp": {
+    "title": "File:Anastasia Lacitsara icon.png",
+    "url": "https://arknights.wiki.gg/images/Anastasia_Lacitsara_icon.png?6ee519",
+    "wikiSha1": "6ee519095dd28aa52c27e50b628b9915c2232353",
+    "sha256": "0f4615044070bd0988fff2cf729185c09ca7ae38da3c88ba54282e32881b54f3",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Anastasio.webp": {
+    "title": "File:Anastasio icon.png",
+    "url": "https://arknights.wiki.gg/images/Anastasio_icon.png?1c98a1",
+    "wikiSha1": "1c98a1bf81b7f8743656be7fa76e803901398cea",
+    "sha256": "14da4cafa0614426dde2debee1ec7eecceddc24a7fefd1cdb0332494129d4529",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Anatoliy Svetlanov.webp": {
+    "title": "File:Anatoliy Svetlanov icon.png",
+    "url": "https://arknights.wiki.gg/images/Anatoliy_Svetlanov_icon.png?99400b",
+    "wikiSha1": "99400b46b332e2f3e0485ffc3646c2819747513e",
+    "sha256": "f4a605bbb5925b378fb47e2e87820dbdc8a7be7f80dc3a8ecac989a08d7ea147",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Andenate Maryam.webp": {
+    "title": "File:Andenate Maryam icon.png",
+    "url": "https://arknights.wiki.gg/images/Andenate_Maryam_icon.png?7dfb65",
+    "wikiSha1": "7dfb654698b3059ea97a85a1dfa27fb54f3d55d5",
+    "sha256": "aae1b3ee6eb8cfc0dbb0046ba2da1afe426d25553a56623a2bbefa27028eeb7a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Andoain.webp": {
+    "title": "File:Andoain icon.png",
+    "url": "https://arknights.wiki.gg/images/Andoain_icon.png?bd5287",
+    "wikiSha1": "bd5287903bce938990764b72451d0f6b48160f98",
+    "sha256": "8f82cd6db91697eebcfe4d17d22b28abb010869cae493a7025c43db337e806a4",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Anita.webp": {
+    "title": "File:Anita icon.png",
+    "url": "https://arknights.wiki.gg/images/Anita_icon.png?3179fc",
+    "wikiSha1": "3179fcd23e7c796946619c11b1e6a5c861751c3a",
+    "sha256": "84f5011ec7c290087c4c270a5564ecae1da3010b587fee26f5bdd478bb86ff61",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Antonio Venezia.webp": {
+    "title": "File:Antonio Venezia icon.png",
+    "url": "https://arknights.wiki.gg/images/Antonio_Venezia_icon.png?2988ca",
+    "wikiSha1": "2988ca0627ca6ff7ffb28da1317faa1c3434dfa0",
+    "sha256": "aad9fc36f731e0b2cf6de3aad27afe73a06a5eb82ae8d6a8002f28726a8b574d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Antosha.webp": {
+    "title": "File:Antosha icon.png",
+    "url": "https://arknights.wiki.gg/images/Antosha_icon.png?b3df62",
+    "wikiSha1": "b3df62d05f473ab67d9b1d82eacb92516f4e2d9f",
+    "sha256": "37a59ada03be95ce34e215f59d908173496b66754b9f7cad59da16e023bdfc40",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Arctosz Paleroche.webp": {
+    "title": "File:Arctosz Paleroche icon.png",
+    "url": "https://arknights.wiki.gg/images/Arctosz_Paleroche_icon.png?2a13b9",
+    "wikiSha1": "2a13b969aba9a80ae2432c7e55477ed371235faf",
+    "sha256": "1fc168b788fd328598e10ffbae948af94e32c618abacda65dc8c1a9fb7030027",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Aspasia.webp": {
+    "title": "File:Aspasia icon.png",
+    "url": "https://arknights.wiki.gg/images/Aspasia_icon.png?ddf39d",
+    "wikiSha1": "ddf39d17f2de1dd6e99bde628fe028f0e2f89e34",
+    "sha256": "dcaa57b7b3a26a6de09b74ed2dabd7aba244f008c5e50212e5ca666960cb6144",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Aspen.webp": {
+    "title": "File:Aspen icon.png",
+    "url": "https://arknights.wiki.gg/images/Aspen_icon.png?fbf830",
+    "wikiSha1": "fbf830af25eb7464a5b4058c02e27b5d51e37072",
+    "sha256": "02dbae05fc39fad2696eedd0a0d0c3d6e53276c617dd666a93436530a37e2f2d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ataru Takii.webp": {
+    "title": "File:Ataru Takii icon.png",
+    "url": "https://arknights.wiki.gg/images/Ataru_Takii_icon.png?53ef0d",
+    "wikiSha1": "53ef0d6ebff351eb2a359ab761712d356dfcd906",
+    "sha256": "aa9d84653c6a0ae739e601d4adcec8f039380d7075119e818c40203a3e6b1b81",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Aulus.webp": {
+    "title": "File:Aulus icon.png",
+    "url": "https://arknights.wiki.gg/images/Aulus_icon.png?4ae4a2",
+    "wikiSha1": "4ae4a2bae0cde81baedda660d33a0d39ee6b14fc",
+    "sha256": "b97659ea98a7164507651c1a085a0977edfce6a3a97cf31142a61a69dbe2a759",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Aurela.webp": {
+    "title": "File:Aurela icon.png",
+    "url": "https://arknights.wiki.gg/images/Aurela_icon.png?fb1f67",
+    "wikiSha1": "fb1f67da8ed1bcc490f1fdf38a4e3b593aaee358",
+    "sha256": "46816084c2a71ee7bc1b6b0685626b3fbcde8d78e32140e12416a407e2dab003",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Avitus.webp": {
+    "title": "File:Avitus icon.png",
+    "url": "https://arknights.wiki.gg/images/Avitus_icon.png?a1dd05",
+    "wikiSha1": "a1dd055b21283ca8443eebb814712285b8633cf1",
+    "sha256": "4be0405c96b7b65931924015df9b38461f091304d1f5e567e1fadfe429ce16df",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
   },
   "npc-icons/Aya.webp": {
     "title": "File:Aya.png",
@@ -13,6 +258,349 @@
     "sha256": "c997e36c681af4a77b7e2369cfddd79b20793120e92003ce5363b8d2497896b9",
     "processing": "the face cropped from the 1024x1024 story sprite, box (left, top, size) = (390, 10, 220), scaled to 180x180 WebP"
   },
+  "npc-icons/Bai Jin.webp": {
+    "title": "File:Bai Jin icon.png",
+    "url": "https://arknights.wiki.gg/images/Bai_Jin_icon.png?30f370",
+    "wikiSha1": "30f370d86e8849a465ac32da826d200c105b0818",
+    "sha256": "674ce6ef70e85e2c540c1eba84368ad4fe2937752fdd5b6e42010acccd3a4f70",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Baird.webp": {
+    "title": "File:Baird icon.png",
+    "url": "https://arknights.wiki.gg/images/Baird_icon.png?d4d626",
+    "wikiSha1": "d4d626fef61ff5529522155d008a578a55990452",
+    "sha256": "a81dfd7c8ff1c51b21c48b76f152f4d7e571271757435619ec85c1b15bcec80e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Barton.webp": {
+    "title": "File:Barton icon.png",
+    "url": "https://arknights.wiki.gg/images/Barton_icon.png?fe6e57",
+    "wikiSha1": "fe6e57119d011264a9dbdf7e8def47e1e25d2cc7",
+    "sha256": "f6a3be4645dd0db10933043ec16cd8eda88c6dfd78fc0e7b12d2c71fa04141dd",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Behnui Enshi-Pah.webp": {
+    "title": "File:Behnui icon.png",
+    "url": "https://arknights.wiki.gg/images/Behnui_icon.png?c05071",
+    "wikiSha1": "c050712bb3a094bf2b0aa1912a0296e013ddc546",
+    "sha256": "77b8b6333933a12bf7111fc7e7a558de4ad39b879e862556f69cad15540177c7",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ben.webp": {
+    "title": "File:Ben icon.png",
+    "url": "https://arknights.wiki.gg/images/Ben_icon.png?be539c",
+    "wikiSha1": "be539c6d71c56183f9223547d459da087d2ea3c1",
+    "sha256": "2f8e3a09ea989dff2f63d9c073558603bac1eacd4ef6f5df9c4d3e75ea6636ce",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Benny.webp": {
+    "title": "File:Benny icon.png",
+    "url": "https://arknights.wiki.gg/images/Benny_icon.png?5967a3",
+    "wikiSha1": "5967a3ae253cb3a6702ff23ad8afad135570c06e",
+    "sha256": "7e48d0e8b84d16df4c791c4ea29af49d46d95e8ab7d72112bc14f4bfd359f8c0",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Bernardo Bellone.webp": {
+    "title": "File:Bernardo Bellone icon.png",
+    "url": "https://arknights.wiki.gg/images/Bernardo_Bellone_icon.png?df5738",
+    "wikiSha1": "df573885e43857d1d13336dafb5cb757b9e55cc5",
+    "sha256": "87c7d93e9c872033457c94f78629f16510d28b1846284250e08aebcad3a4b8e3",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Biegler.webp": {
+    "title": "File:Biegler icon.png",
+    "url": "https://arknights.wiki.gg/images/Biegler_icon.png?a61767",
+    "wikiSha1": "a6176755968920ce7bf45e4991a18d4411138b1a",
+    "sha256": "b8649fce59dd2a93ac71093e09c0c1e94ff15cd517c11a9ef2018704cdb9c273",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Big Bob.webp": {
+    "title": "File:Big Bob icon.png",
+    "url": "https://arknights.wiki.gg/images/Big_Bob_icon.png?3b1ec4",
+    "wikiSha1": "3b1ec4f8708c2f43bd23c6c1b034d2f6d31db874",
+    "sha256": "2649a7ea8bd25979009c27ee6b0038b9840cd7a9f8761c013c4aaaeeaeb39e8e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Biu.webp": {
+    "title": "File:Biu icon.png",
+    "url": "https://arknights.wiki.gg/images/Biu_icon.png?280436",
+    "wikiSha1": "280436b7a1d04142801967cf7bca840e099f9a28",
+    "sha256": "c08f2032d46744084025bdb19cdf581f7b15f0c94bce511ae5e8eac9f69078ea",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Blake.webp": {
+    "title": "File:Blake icon.png",
+    "url": "https://arknights.wiki.gg/images/Blake_icon.png?3270b5",
+    "wikiSha1": "3270b5cde2246f649615d004410dfec7bb4f1c3e",
+    "sha256": "57e32b0d680c4dd6126ca5cf15148cf25f251dbbb61930ebc46aefae24cde537",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Blandus.webp": {
+    "title": "File:Blandus icon.png",
+    "url": "https://arknights.wiki.gg/images/Blandus_icon.png?309857",
+    "wikiSha1": "3098576bd89e7e6410a939e48d43b24029a1f663",
+    "sha256": "75ef95a6955d492b183b55bd111d8bdeabe909e6cf3f0584d89596628fefd3c8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Brandt Reiner.webp": {
+    "title": "File:Brandt Reiner icon.png",
+    "url": "https://arknights.wiki.gg/images/Brandt_Reiner_icon.png?ed941e",
+    "wikiSha1": "ed941e3e6fcbbe7f822f6dd5fb905813489f1454",
+    "sha256": "0396355ee3d402fae2583365a8e5de81489ba6077bb7286600a62b632b4699e0",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Butler.webp": {
+    "title": "File:Butler icon.png",
+    "url": "https://arknights.wiki.gg/images/Butler_icon.png?165c50",
+    "wikiSha1": "165c50f8550bfd2dd4b46cf6db66f42a89858199",
+    "sha256": "2ffbc8b8c53c05cd6bb246411a19bb0beb3870904e0edc212252ca954690030e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Byrd.webp": {
+    "title": "File:Byrd icon.png",
+    "url": "https://arknights.wiki.gg/images/Byrd_icon.png?b86eb5",
+    "wikiSha1": "b86eb5a2d462de5a6932802c596a4785c0337a07",
+    "sha256": "a2662665f221563121ba42bfc2d4867bc7b5f748dc1379a0bb48b21e882dcb3b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Cador.webp": {
+    "title": "File:Cador icon.png",
+    "url": "https://arknights.wiki.gg/images/Cador_icon.png?2f98bf",
+    "wikiSha1": "2f98bf404c4e359a63190bc3318ff5ce5d99cf96",
+    "sha256": "dfa5d32689d66e3ca1b275d8306943194df81a3ed2148a1720986ac52324b35d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Caesar.webp": {
+    "title": "File:Caesar icon.png",
+    "url": "https://arknights.wiki.gg/images/Caesar_icon.png?9a5f32",
+    "wikiSha1": "9a5f3280c67f6e7c6c5e2873420e14a339ea01eb",
+    "sha256": "8a85d90c84dff878220d3a3bdc4960782061503eb0de319c5a512bf54df64f26",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Candela Sanchez.webp": {
+    "title": "File:Candela Sanchez icon.png",
+    "url": "https://arknights.wiki.gg/images/Candela_Sanchez_icon.png?7e1956",
+    "wikiSha1": "7e19564eb39b2303844e942c0815f77d94ee008b",
+    "sha256": "a35ab23ff93c6a57c950e47405d2aa7b814b8918196ff9f30ccd4b52f2b10a53",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Cannot Goodenough.webp": {
+    "title": "File:Cannot Goodenough icon.png",
+    "url": "https://arknights.wiki.gg/images/Cannot_Goodenough_icon.png?359e46",
+    "wikiSha1": "0359e46b8350352b3bfa87001d35b49fbc2d54ba",
+    "sha256": "07e9768b9a1a95633420c2978626f9091d6d6f181ad56adc1393bc1ce6698956",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Capone.webp": {
+    "title": "File:Capone icon.png",
+    "url": "https://arknights.wiki.gg/images/Capone_icon.png?ec0638",
+    "wikiSha1": "ec06388ec79beaa0fe8035bb2c351f5bb9a4a859",
+    "sha256": "e7cdbc8a88f00b03a378b6f6506b91824f27a55a15620733a7d86a5d0bbe9340",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Carmen.webp": {
+    "title": "File:Carmen icon.png",
+    "url": "https://arknights.wiki.gg/images/Carmen_icon.png?a8b859",
+    "wikiSha1": "a8b859978b4847a26d808a6fd2373ebf7fd6880b",
+    "sha256": "421d1cf401ef681d959b9bdee0ca1f90be2a8996d7d8380d29f0d62e85f9186c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Carol.webp": {
+    "title": "File:Carol icon.png",
+    "url": "https://arknights.wiki.gg/images/Carol_icon.png?9495e3",
+    "wikiSha1": "9495e3697add5d01183e82de7d1e530cfc9aafca",
+    "sha256": "97ee412abc0403e1a2cd73de42db7f5de0570d794ad6a35767bf85bfbd0f1d15",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Carolin.webp": {
+    "title": "File:Carolin icon.png",
+    "url": "https://arknights.wiki.gg/images/Carolin_icon.png?a1257c",
+    "wikiSha1": "a1257c04f5fc07ad65d00e2aeb800802aca32a72",
+    "sha256": "8251238e13e00146764cd297aafcc0e9d21dbf97e0dcc12be7a828d6bfa6ec4f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Cassia.webp": {
+    "title": "File:Cassia icon.png",
+    "url": "https://arknights.wiki.gg/images/Cassia_icon.png?147051",
+    "wikiSha1": "147051bd5a5fca5cd90ff7e8b2744e7a5fea6a2a",
+    "sha256": "85c8b36bec2240a1dbbd58673b5908b9b980a5417af41be1ad918059a603f604",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Catch Lightrace.webp": {
+    "title": "File:Catch Lightrace icon.png",
+    "url": "https://arknights.wiki.gg/images/Catch_Lightrace_icon.png?81c77c",
+    "wikiSha1": "081c77c0639be860db33843a95a98ef5813c96ca",
+    "sha256": "78e7db57350f471feec77da6803116792a4ac3734d28ae902c51cca6428e0d05",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Cecelia.webp": {
+    "title": "File:Cecelia icon.png",
+    "url": "https://arknights.wiki.gg/images/Cecelia_icon.png?b0219b",
+    "wikiSha1": "b0219b5f2b2ed254f028161d3c7d3d1dd07dcae2",
+    "sha256": "a02c31eae8632eaaca8eb6aafc2f06d37253a3b5a63ff9369a3ec84324b3d323",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ch'en Chao-ch'ien.webp": {
+    "title": "File:Ch'en Chao-ch'ien icon.png",
+    "url": "https://arknights.wiki.gg/images/Ch%27en_Chao-ch%27ien_icon.png?937a21",
+    "wikiSha1": "937a211ddb14ffd13419c0da46deb2c92c0be44d",
+    "sha256": "5d161e6eb9cbd42cadcb6d5d11b72b3df5b441c5aafd7b4720422621c83e530b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Charles Lynch.webp": {
+    "title": "File:Charles Lynch icon.png",
+    "url": "https://arknights.wiki.gg/images/Charles_Lynch_icon.png?5090d2",
+    "wikiSha1": "5090d21a31d4751ec4155b419c4f957aeb0a185a",
+    "sha256": "662b46b654779029ff80d303095c92bf72a4d99d56bbc474690ec7a8975e4525",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Chen Che.webp": {
+    "title": "File:Chen Che icon.png",
+    "url": "https://arknights.wiki.gg/images/Chen_Che_icon.png?d5c524",
+    "wikiSha1": "d5c5248b5aa59e8ccc37a24e5f4304a80bf4f324",
+    "sha256": "01a574eb9a8416a63420da1737e96209134f87189fce48900df232ec76722adc",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Chester.webp": {
+    "title": "File:Chester icon.png",
+    "url": "https://arknights.wiki.gg/images/Chester_icon.png?6ff870",
+    "wikiSha1": "6ff8702d201a35eec239981998654026d4df5d5a",
+    "sha256": "083d6ccf70bf26c40cd8132d0f0d63162debffd96b16fe86b15d6f33cd35981d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Chun.webp": {
+    "title": "File:Chun icon.png",
+    "url": "https://arknights.wiki.gg/images/Chun_icon.png?70253e",
+    "wikiSha1": "70253ee837b438a957f7079a2418d11d0bf69078",
+    "sha256": "92ce5e1562be14b00d206b49e5776215d39e5456a4891a296e7201a3bc8eaa38",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Cicero.webp": {
+    "title": "File:Cicero icon.png",
+    "url": "https://arknights.wiki.gg/images/Cicero_icon.png?2e619a",
+    "wikiSha1": "2e619ad7ce995a024263975a84309d133aa33354",
+    "sha256": "327a381036d6f6df743111f63afae119d5a9275329fb68f3ec2003fd6667f385",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Cliff.webp": {
+    "title": "File:Cliff icon.png",
+    "url": "https://arknights.wiki.gg/images/Cliff_icon.png?d5b83f",
+    "wikiSha1": "d5b83f3624efdf8f830f14c7d21306dcf3e719c1",
+    "sha256": "512d18943ef9d8b6e3c9f36195615196f0babb0c31c901f84634ccd6b1ae0c2f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Closure.webp": {
+    "title": "File:Closure (NPC) icon.png",
+    "url": "https://arknights.wiki.gg/images/Closure_%28NPC%29_icon.png?c4242c",
+    "wikiSha1": "c4242c557a8177f4512bf98e3b4b4fee47a86806",
+    "sha256": "1502ae323f015dc7c1078d9ac0f24857444cc5c52f92e3dedb46010651680195",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Clovisia.webp": {
+    "title": "File:Clovisia icon.png",
+    "url": "https://arknights.wiki.gg/images/Clovisia_icon.png?8531a7",
+    "wikiSha1": "08531a77a6337ea2501bab0ed2a314c942d30428",
+    "sha256": "842a2a0c283ec35e32d6b376a050aa2988a859543c01ac9d04524cd8af646527",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Clément Dubois.webp": {
+    "title": "File:Clément Dubois icon.png",
+    "url": "https://arknights.wiki.gg/images/Cl%C3%A9ment_Dubois_icon.png?f68457",
+    "wikiSha1": "f6845765a169777218cf3a92c42aaf362aa8b084",
+    "sha256": "fc17542462c2309b819322cf312936f19f114711e43fd5090bbdf860eea5d3f9",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Colbert.webp": {
+    "title": "File:Colbert icon.png",
+    "url": "https://arknights.wiki.gg/images/Colbert_icon.png?aa33c2",
+    "wikiSha1": "aa33c2b459a12142d343550e767fec1e7829f2b7",
+    "sha256": "7d1373ab1f00b09a6f48803dab1093c5d18d54eb2194a5be369e4d430b91d154",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Conrad Jackson.webp": {
+    "title": "File:Conrad Jackson icon.png",
+    "url": "https://arknights.wiki.gg/images/Conrad_Jackson_icon.png?7926c3",
+    "wikiSha1": "7926c34069b6a5b8a412e69b146d4f254e1fe09b",
+    "sha256": "98e526b575f2a863d02a3a4b749bb77e5a7b0b3e74ceb40ce2bb38bcbf8f3c16",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Cora Löwenstein.webp": {
+    "title": "File:Cora Löwenstein icon.png",
+    "url": "https://arknights.wiki.gg/images/Cora_L%C3%B6wenstein_icon.png?7e27de",
+    "wikiSha1": "7e27de9d0a3840bf4c39e612c4c6e0781bcea309",
+    "sha256": "ac2a2b8d450d6550699b034510bbdcf72080df3b49fb06635ad945e35e82e8ae",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Corrupted Knight.webp": {
+    "title": "File:Corrupted Knight icon.png",
+    "url": "https://arknights.wiki.gg/images/Corrupted_Knight_icon.png?7ed95d",
+    "wikiSha1": "7ed95df09e080a33d654c3326ea76b447915aecd",
+    "sha256": "891e1ae627015f18ceb6944acaae42abc48eea0816d66002951ee52e17b04443",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Costa.webp": {
+    "title": "File:Costa icon.png",
+    "url": "https://arknights.wiki.gg/images/Costa_icon.png?aa96a3",
+    "wikiSha1": "aa96a33224e24318c4c3dae8106f90ad61e7b590",
+    "sha256": "a6b1accbe25b17696d93f3948abf57faf7f5c362b040ba0c345438aaeb3ee927",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Cronin.webp": {
+    "title": "File:Cronin icon.png",
+    "url": "https://arknights.wiki.gg/images/Cronin_icon.png?7a74b1",
+    "wikiSha1": "7a74b15fc55d6d87afd7b0a01afb0554710c2e93",
+    "sha256": "3c3c14b84903dde9265741f4a5a7bbb8fe5722747529209f1d0597860b3eda2c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Croque Diamondface.webp": {
+    "title": "File:Croque Diamondface icon.png",
+    "url": "https://arknights.wiki.gg/images/Croque_Diamondface_icon.png?c16731",
+    "wikiSha1": "c1673102c84b304f07144cb4a19698723cddcde0",
+    "sha256": "e7ed0969d3a86c1de3467bf22491b0e7c0292175150cbd85e176d3d460899f7a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Crownie Mantel.webp": {
+    "title": "File:Crownie Mantel icon.png",
+    "url": "https://arknights.wiki.gg/images/Crownie_Mantel_icon.png?39000d",
+    "wikiSha1": "39000daac3d520f36722671ce1363ea7dd51b778",
+    "sha256": "6cf63d732dd5437c72b79920601dd88e7f7c60a6b2acc0817f72befd0ddc7d80",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Culann.webp": {
+    "title": "File:Culann icon.png",
+    "url": "https://arknights.wiki.gg/images/Culann_icon.png?a0a225",
+    "wikiSha1": "a0a2251e4eb0b1813d73c5d1aa2baf314b1b4278",
+    "sha256": "ca3f28cf9c9f12a6658c26b8b19fbb2fca610010b6796a6ced2cd90c39368634",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Cynisca.webp": {
+    "title": "File:Cynisca icon.png",
+    "url": "https://arknights.wiki.gg/images/Cynisca_icon.png?4c7350",
+    "wikiSha1": "4c73508a336692f9d56ce4610c84ef9fc783128c",
+    "sha256": "412e928fc79c485d22e82611eaa774501e13112413ff06bc3f9ca16f14b43748",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Czarny.webp": {
+    "title": "File:Czarny icon.png",
+    "url": "https://arknights.wiki.gg/images/Czarny_icon.png?2674ec",
+    "wikiSha1": "2674eca9e2ed42f8d9324e40bdbb9e1fb23bc2b8",
+    "sha256": "8c3c4ca9ed5482f9d3b1b2784ea0da9790cf249f7b7e02e963577111925137c7",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Czcibor.webp": {
+    "title": "File:Czcibor icon.png",
+    "url": "https://arknights.wiki.gg/images/Czcibor_icon.png?98fbf4",
+    "wikiSha1": "98fbf4a2e61e2639645232921e36bf664e128fd8",
+    "sha256": "51d385bc3a620fa64acb2b8376dbc4c959c19ae2d8cac280cab7314ad8db3e3d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Damazti Cluster.webp": {
+    "title": "File:Damazti Cluster icon.png",
+    "url": "https://arknights.wiki.gg/images/Damazti_Cluster_icon.png?443552",
+    "wikiSha1": "443552e5d1036aed9857a16c79abba602ebb21cb",
+    "sha256": "50f25217f7e583751889dee1b7c832835f71e4ba6e039b48246ca4dbd1f45d02",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
   "npc-icons/Dan.webp": {
     "title": "File:Dan.png",
     "url": "https://arknights.wiki.gg/images/Dan.png?cedcb7",
@@ -20,15 +608,302 @@
     "sha256": "b46c4d846da1d0ae6d65cc6589a05e55a6c2945c0746e2d536b8d15791180905",
     "processing": "the face cropped from the 1024x1024 story sprite, box (left, top, size) = (385, 25, 220), scaled to 180x180 WebP"
   },
+  "npc-icons/Danbrown Leopardi.webp": {
+    "title": "File:Danbrown Leopardi icon.png",
+    "url": "https://arknights.wiki.gg/images/Danbrown_Leopardi_icon.png?e07e0e",
+    "wikiSha1": "e07e0e202ad8cbebd1e389bd5a2477f1327eca02",
+    "sha256": "cdebb64eca753b9905e1410df7f88e5eb6a90270f9e8cc23a60a7f37a7817c77",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Dario.webp": {
+    "title": "File:Dario icon.png",
+    "url": "https://arknights.wiki.gg/images/Dario_icon.png?44e047",
+    "wikiSha1": "44e0478106e412d8f2bf5755f9367269332cf8d0",
+    "sha256": "8ece5652b4d15d4800c61e2f46190d218aa13aa96522b30d5e1723d00db8b9e5",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Dawn.webp": {
+    "title": "File:Dawn icon.png",
+    "url": "https://arknights.wiki.gg/images/Dawn_icon.png?50aa46",
+    "wikiSha1": "50aa46b05e1110a591edc541754954567797cc88",
+    "sha256": "8387bf793f770aa14daa8b02a16256788741426ea07afd8f487ee31130bb8568",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Deculture Silvermint.webp": {
+    "title": "File:Deculture Silvermint icon.png",
+    "url": "https://arknights.wiki.gg/images/Deculture_Silvermint_icon.png?61a63b",
+    "wikiSha1": "61a63bf03b03b5207c409d419e7a384e4f0d028a",
+    "sha256": "5f76ca24ed74fe5281b93cd295e97c1d1b98cca7726697217241469350e3ced1",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Delfina.webp": {
+    "title": "File:Delfina icon.png",
+    "url": "https://arknights.wiki.gg/images/Delfina_icon.png?da8f26",
+    "wikiSha1": "da8f263f29adfbb48f68b3521bad4bef8eaa9170",
+    "sha256": "857640c5fdc3da6e6fc805e98e2a4465ddc0ffb8cf9825833f86d91465ac5afd",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Delivering Blade.webp": {
+    "title": "File:Delivering Blade icon.png",
+    "url": "https://arknights.wiki.gg/images/Delivering_Blade_icon.png?3c46e9",
+    "wikiSha1": "3c46e9caf12815d81748f4469b650e5bcca083c0",
+    "sha256": "ace150f1514afc7cdb3d879f2634cbf0c6b323f05614c3747760178e2f6a9ee0",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Destructive Dragon Demon.webp": {
+    "title": "File:Destructive Dragon Demon icon.png",
+    "url": "https://arknights.wiki.gg/images/Destructive_Dragon_Demon_icon.png?f25a45",
+    "wikiSha1": "f25a45545310e5a90cf2c033da25dfdde57d40c8",
+    "sha256": "a3bca1e7e31800db9edeb99ab33996b958de4ca4e2f025e49d32ec3a318adddd",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Diane Weber.webp": {
+    "title": "File:Diane Weber icon.png",
+    "url": "https://arknights.wiki.gg/images/Diane_Weber_icon.png?c2bcf8",
+    "wikiSha1": "c2bcf8522fd7200c6f3b1c85841c56e508ba6c0a",
+    "sha256": "1643e5370970e43e3abc3863b4cb1756b0f5d1f94b1e367cbcd82240a27d3913",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Diaz González.webp": {
+    "title": "File:Diaz González icon.png",
+    "url": "https://arknights.wiki.gg/images/Diaz_Gonz%C3%A1lez_icon.png?132c0f",
+    "wikiSha1": "132c0f97bc65387f7f16e558608c7f1c114f701e",
+    "sha256": "c9a060338a9055b9722daa5bb4d499037f45f3415a7c9bb8dff529e081edbbaa",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Dikaiopolis.webp": {
+    "title": "File:Dikaiopolis icon.png",
+    "url": "https://arknights.wiki.gg/images/Dikaiopolis_icon.png?d1a0cb",
+    "wikiSha1": "d1a0cb147fadec2fc5972693aa61e3d62661814e",
+    "sha256": "95e4b2a50ece810f3cac544ba5c3d85b08a614e0bf71f925e81f9e989c7d8689",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
   "npc-icons/Doctor.webp": {
     "source": "https://github.com/yuanyan3060/ArknightsGameResource/blob/9bf239661e37766fba585806fb9fa67e79bb679e/avatar/npc_001_doctor.png",
     "sha256": "8ed5176fd990fcae32ce505e9b05d5e8661d14277ee1866ce776878732d610e4",
     "processing": "encoded as the mirror sync encodes avatars (180x180 WebP)"
   },
+  "npc-icons/Dolly.webp": {
+    "title": "File:Dolly icon.png",
+    "url": "https://arknights.wiki.gg/images/Dolly_icon.png?48bbe7",
+    "wikiSha1": "48bbe7617e4e7406f7fd169fc3865d8785f30cfc",
+    "sha256": "667fa1f89864432767c082c6592d7404dd6016cbf6f8a500aacc9c303fff9b74",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Domma.webp": {
+    "title": "File:Domma icon.png",
+    "url": "https://arknights.wiki.gg/images/Domma_icon.png?372b0e",
+    "wikiSha1": "372b0e23f8c3c89a188161cf42143cab179d5987",
+    "sha256": "3ab6cf3da8d6e56f04b55d8f62abbd85777f1b4f52d5e05c965cffe24ad99b71",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Drudge Tulla.webp": {
+    "title": "File:Drudge Tulla icon.png",
+    "url": "https://arknights.wiki.gg/images/Drudge_Tulla_icon.png?2e1ef9",
+    "wikiSha1": "2e1ef961b37ee0bdccbc33e4d8fa0971263c6b6d",
+    "sha256": "82e97fb5bb8aaff6ff1db912d160cc0b5e742c35cc2c54e80207e4d040279d42",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Du Yaoye.webp": {
+    "title": "File:Du Yaoye icon.png",
+    "url": "https://arknights.wiki.gg/images/Du_Yaoye_icon.png?c5515b",
+    "wikiSha1": "c5515bdb55992dd0197883dccee4cf40e0a4d5cc",
+    "sha256": "f051b927bd5c5a08a16a45d1aaf9e1c9ea64a482eebe0981db3c6c9b54da6d78",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Duke of Caster.webp": {
+    "title": "File:Duke of Caster icon.png",
+    "url": "https://arknights.wiki.gg/images/Duke_of_Caster_icon.png?153adf",
+    "wikiSha1": "00153adfb41b7c49e9039f78589d197edbabab8d",
+    "sha256": "2ccf045bcdf5a1637bb03b701063289921739afdf59fe0db10d4705bf881e019",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Duke of Gododdin.webp": {
+    "title": "File:Duke of Gododdin icon.png",
+    "url": "https://arknights.wiki.gg/images/Duke_of_Gododdin_icon.png?e19ad5",
+    "wikiSha1": "e19ad5962679c8c7bbe57e67773a8c2ccb4c66cd",
+    "sha256": "a0ce651487fd101cd442d05716f914662b2e7d1dee97661ffd751f7f365a2fbf",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Duke of Wellington.webp": {
+    "title": "File:Duke of Wellington icon.png",
+    "url": "https://arknights.wiki.gg/images/Duke_of_Wellington_icon.png?612c8e",
+    "wikiSha1": "0612c8e24109fd63c92b477f7ee526cc5db75996",
+    "sha256": "179004ca25eb2ca3f75ecb5cceef9a98783a4a93d7de2017757d61b51bc5b4d8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Duke of Windermere.webp": {
+    "title": "File:Duke of Windermere icon.png",
+    "url": "https://arknights.wiki.gg/images/Duke_of_Windermere_icon.png?9086d0",
+    "wikiSha1": "9086d03b2b83e27ccaf4029a622868a0a46e62b8",
+    "sha256": "efd6e308087ffd724b320220551d4fc4e4d4e8fe3371cdb6d88c3dd1bbf275a6",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Duq'arael.webp": {
+    "title": "File:Duq'arael icon.png",
+    "url": "https://arknights.wiki.gg/images/Duq%27arael_icon.png?a13898",
+    "wikiSha1": "a138984d11b014da8a59044847e6a87de552e0b9",
+    "sha256": "93f495b2cf93e1e3f00ba97e313a974ba2ed84adede488df2eabf98355966e11",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/E. E. Erikson.webp": {
+    "title": "File:E. E. Erikson icon.png",
+    "url": "https://arknights.wiki.gg/images/E._E._Erikson_icon.png?62d56d",
+    "wikiSha1": "062d56db21cac458923e0bc60b1e9d0dd91ed537",
+    "sha256": "725e919d1fb67cbe0554cd94816ffab2930c0b5173cf9d6a3a8dbc91835e4d1e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Earl of March.webp": {
+    "title": "File:Earl of March icon.png",
+    "url": "https://arknights.wiki.gg/images/Earl_of_March_icon.png?541f78",
+    "wikiSha1": "541f78209d55fa0170822656fbbc9f17a26b1403",
+    "sha256": "d8303d9786e71e0fff8c5ed2eb6bdd4fdfc2afa6fa2ecc842cf661d0a4e85c9a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Earl of Warwick.webp": {
+    "title": "File:Earl of Warwick icon.png",
+    "url": "https://arknights.wiki.gg/images/Earl_of_Warwick_icon.png?3e4b19",
+    "wikiSha1": "3e4b198a0e9074dc54ee71102cd85be446f17890",
+    "sha256": "ded680d772388009dc7be1fbee0bbe1d4323d8ddd96a7cb75b4d0bae41756fd8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ederson.webp": {
+    "title": "File:Ederson icon.png",
+    "url": "https://arknights.wiki.gg/images/Ederson_icon.png?d55bb2",
+    "wikiSha1": "d55bb27c2823af857bb578b875737929f0ce38b2",
+    "sha256": "61f17c463b0552c1c21f7ed999557e89a27bc9235e01a4e1ce5252ecb997a9e0",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Edge Eartheart.webp": {
+    "title": "File:Edge Eartheart icon.png",
+    "url": "https://arknights.wiki.gg/images/Edge_Eartheart_icon.png?d2be2e",
+    "wikiSha1": "d2be2e5748d68989054981549343cdc55fb9f50f",
+    "sha256": "08834d997d5f5c0e74481a79c74ac50928da3c095debe086d0e047fbd3cea2e9",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Eikthyrnir.webp": {
+    "title": "File:Eikthyrnir icon.png",
+    "url": "https://arknights.wiki.gg/images/Eikthyrnir_icon.png?dfe0cb",
+    "wikiSha1": "dfe0cb6da52bb14c187172721fe57bf97220d0a1",
+    "sha256": "21f8a59aa245ff67d29be2f1f57dc50b44fdef46379664ef3f19e940acbd5aa7",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Eirene Lavazza.webp": {
+    "title": "File:Eirene Lavazza icon.png",
+    "url": "https://arknights.wiki.gg/images/Eirene_Lavazza_icon.png?7ce615",
+    "wikiSha1": "7ce6157cf11f3f3bd8835e616179a42603e87921",
+    "sha256": "45efd9bdad81b5cedc524749db9d2af2cadf756925e06398831e5d9e6409bd69",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Elisabeth.webp": {
+    "title": "File:Elisabeth icon.png",
+    "url": "https://arknights.wiki.gg/images/Elisabeth_icon.png?8bf097",
+    "wikiSha1": "8bf097f921902cda027fde5a3076b94701b333ac",
+    "sha256": "e99bec81cfc055e87ab5a418f4c88e59e8bc0e73f986bfc269743af8564bb986",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Eloysius Gorchekova.webp": {
+    "title": "File:Eloysius Gorchekova icon.png",
+    "url": "https://arknights.wiki.gg/images/Eloysius_Gorchekova_icon.png?1ada90",
+    "wikiSha1": "1ada90c7e012efd034b0d601b62193b93ce6e208",
+    "sha256": "7775f333c2e3cdcbbbc307fe2bc80303824034aa772ddc11568fa5666164074b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
   "npc-icons/Emperor.webp": {
     "source": "https://github.com/yuanyan3060/ArknightsGameResource/blob/9bf239661e37766fba585806fb9fa67e79bb679e/avatar/npc_105_emperor.png",
     "sha256": "eb6cb5c74f96b3beca0e8f34e00a379648a4b3f7c4c910fee1c17463e2c24ba9",
     "processing": "encoded as the mirror sync encodes avatars (180x180 WebP)"
+  },
+  "npc-icons/Eno.webp": {
+    "title": "File:Eno icon.png",
+    "url": "https://arknights.wiki.gg/images/Eno_icon.png?805a23",
+    "wikiSha1": "805a234ae1e940a475b49a27a468808100f91b96",
+    "sha256": "c865d2a94270dc4d62b2132bcd2a808d099df95df2502a44af4f5cca56c74070",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Erendel.webp": {
+    "title": "File:Erendel icon.png",
+    "url": "https://arknights.wiki.gg/images/Erendel_icon.png?3564a3",
+    "wikiSha1": "3564a3dc37763c6b24aa11b22d8630f6d45af4b8",
+    "sha256": "708eedc10d3eb63e603e5f90555c0945022b0abcb3c7516c85e20a49756334e5",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ermengarde.webp": {
+    "title": "File:Ermengarde icon.png",
+    "url": "https://arknights.wiki.gg/images/Ermengarde_icon.png?56283f",
+    "wikiSha1": "56283fd6a61e374a7aa4bbc835aea31134f8dd73",
+    "sha256": "0688fea293ac2a4fc39fa60e4bb08e6663e181d9cf17b8d835e6a7a9b768e8d8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Estara.webp": {
+    "title": "File:Estara icon.png",
+    "url": "https://arknights.wiki.gg/images/Estara_icon.png?e9bb49",
+    "wikiSha1": "e9bb498830ea6fc36eada7ab259e376e18450587",
+    "sha256": "89f738c73c0d1fa4e7987fd57e11dd9fafc49367af758f0011cb9ac05bfdea35",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Eurill Pides.webp": {
+    "title": "File:Eurill Pides icon.png",
+    "url": "https://arknights.wiki.gg/images/Eurill_Pides_icon.png?487c64",
+    "wikiSha1": "487c6423e5548517277da01788dbf6db0d8f43d1",
+    "sha256": "410e616557de6f726e9022c68fc3d5de1693c21edc20fc18e68b6a7ae880b6d8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Evgeny Kuznetsov.webp": {
+    "title": "File:Evgeny Kuznetsov icon.png",
+    "url": "https://arknights.wiki.gg/images/Evgeny_Kuznetsov_icon.png?c14782",
+    "wikiSha1": "c14782051eb97f868023b698bcaff7e4c83fad85",
+    "sha256": "8aa9b547ece4235e4298cadff89fd10ccedda02dbfb9fc50283a3dcad3e4ba84",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Fabrizio Venezia.webp": {
+    "title": "File:Fabrizio Venezia icon.png",
+    "url": "https://arknights.wiki.gg/images/Fabrizio_Venezia_icon.png?83f8da",
+    "wikiSha1": "83f8da31bfa911039226850670bb51321ab32ec2",
+    "sha256": "1fe3e6873832d2144aa634cdbffde00a73e9f96f7888016bd7304505a79e9fb3",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Fang Xiaoshi.webp": {
+    "title": "File:Fang Xiaoshi icon.png",
+    "url": "https://arknights.wiki.gg/images/Fang_Xiaoshi_icon.png?b3d83e",
+    "wikiSha1": "b3d83e4e6a05a7b14dd31cbedeb2fe52f91bfda1",
+    "sha256": "2d55139f26d6577607e0c52bd68ba633241e8892d00481de1ed8784d4bef202e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Faust.webp": {
+    "title": "File:Faust icon.png",
+    "url": "https://arknights.wiki.gg/images/Faust_icon.png?3658a5",
+    "wikiSha1": "3658a58867a930ef22ac838f2b343b0e0f162077",
+    "sha256": "adbb964eaf62ca7efbce0f35ab5d94981cb5be0ec6ac04d5ce1215246fafae79",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ferdinand Clooney.webp": {
+    "title": "File:Ferdinand Clooney icon.png",
+    "url": "https://arknights.wiki.gg/images/Ferdinand_Clooney_icon.png?de1de4",
+    "wikiSha1": "de1de48732df3e5498375b9e9834ffa7edbc68f2",
+    "sha256": "fff74308ebf9c2a37bd413307e23e61a51bb14ca6d017ca09bbb9ffaa0716b2f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Fionn.webp": {
+    "title": "File:Fionn icon.png",
+    "url": "https://arknights.wiki.gg/images/Fionn_icon.png?e056f6",
+    "wikiSha1": "e056f630f888f8821f1cc354647dd1ec9c042e95",
+    "sha256": "f83ab4c4273ca881f3965e1dffdfffa45889f96e1e47303d2329889247ef9621",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Fortuna.webp": {
+    "title": "File:Fortuna icon.png",
+    "url": "https://arknights.wiki.gg/images/Fortuna_icon.png?c76e81",
+    "wikiSha1": "c76e81617954119ad3e25666df225d729de40d9d",
+    "sha256": "5ef6acc3e6ac108116131db93ae53c089eac0cc89acc5fa394575c4567bd534a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Fremont.webp": {
+    "title": "File:Fremont icon.png",
+    "url": "https://arknights.wiki.gg/images/Fremont_icon.png?8f1aa2",
+    "wikiSha1": "8f1aa218907784e5ca02bdaf3e6608c57ec7f962",
+    "sha256": "e4dc761dca48017cb47a6d54448b43821135db8f5c690d9357c04af93528066c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
   },
   "npc-icons/Frost (Alive Until Sunset).webp": {
     "title": "File:Frost (Alive Until Sunset).png",
@@ -37,25 +912,1236 @@
     "sha256": "e3c9b5845d83850b2a91ea4bff115ed8db1d76461114fa141daa9bae74a8a78e",
     "processing": "the face cropped from the 1024x1024 story sprite, box (left, top, size) = (370, 30, 220), scaled to 180x180 WebP"
   },
+  "npc-icons/FrostNova.webp": {
+    "title": "File:FrostNova icon.png",
+    "url": "https://arknights.wiki.gg/images/FrostNova_icon.png?4e876d",
+    "wikiSha1": "4e876d14ce539af9da5b3f1dd377b49bfc851771",
+    "sha256": "ab4aa60e174447fb52da437827f7a54e20d67cb696233ccfe45e6aff68592e0b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Fumizuki.webp": {
+    "title": "File:Fumizuki icon.png",
+    "url": "https://arknights.wiki.gg/images/Fumizuki_icon.png?4ae29c",
+    "wikiSha1": "4ae29cc0d81195007c5d922af19888648c2d8b69",
+    "sha256": "4680bc8d46cf911a5c7a4a9375ed152b7a315d7ebfd81d71f341bd5c3ac42b8c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Gambino.webp": {
+    "title": "File:Gambino icon.png",
+    "url": "https://arknights.wiki.gg/images/Gambino_icon.png?7bc906",
+    "wikiSha1": "7bc906228ee3c85950c7fcf9c55041d956e30059",
+    "sha256": "ce94510f0a83ee3edcb1bc8bc22caa77bf621e0d1933ef12db17e86d79bc452f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Garcia.webp": {
+    "title": "File:Garcia icon.png",
+    "url": "https://arknights.wiki.gg/images/Garcia_icon.png?c21057",
+    "wikiSha1": "c21057f3b7a70ebb8ef41539ce8796f7ae2ed0c8",
+    "sha256": "af782553a5843b7fedde6e4ae264bd989edd54c7e306388aa31a5047dead25f4",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Gawain.webp": {
+    "title": "File:Gawain icon.png",
+    "url": "https://arknights.wiki.gg/images/Gawain_icon.png?d6a4bb",
+    "wikiSha1": "d6a4bbb5cbeb378e4abb279874a86100cddfe0c8",
+    "sha256": "bf9f9157fa09e6004f5fc4b9c2612302cf4d1a5073a2481f5cb5b77a638d2286",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Gerald.webp": {
+    "title": "File:Gerald icon.png",
+    "url": "https://arknights.wiki.gg/images/Gerald_icon.png?95485c",
+    "wikiSha1": "95485c6805cacbf17f731ba308e8ce4f09631a7e",
+    "sha256": "b25981b083fe734e49b5952cadd4029806e1dbd887af53adee3d2b251617ff62",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Gerhard Hoffmann.webp": {
+    "title": "File:Gerhard Hoffmann icon.png",
+    "url": "https://arknights.wiki.gg/images/Gerhard_Hoffmann_icon.png?1fcf55",
+    "wikiSha1": "1fcf55ebe03a3efbbd7fd3cc51065b5ab8518289",
+    "sha256": "b224f4f40b09147f22c3c887d4ee96acf14b1f492eae8a38fbce3b882adc06d5",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Gertrude Strollo.webp": {
+    "title": "File:Gertrude Strollo icon.png",
+    "url": "https://arknights.wiki.gg/images/Gertrude_Strollo_icon.png?c61d9c",
+    "wikiSha1": "0c61d9c46f3f8738d1767de4e2b981d66e88bf0e",
+    "sha256": "6b4495a3c7e49469ae5dbea842fedc57ffd76605f555b79ac99b659c2044083d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Giovanna Rossati.webp": {
+    "title": "File:Giovanna Rossati icon.png",
+    "url": "https://arknights.wiki.gg/images/Giovanna_Rossati_icon.png?37943a",
+    "wikiSha1": "37943a65e493a2f2413ae6d60731bb3c29d4abe7",
+    "sha256": "89280cbcca15c25c0a74cd443cef5d759e928f51e1048ef894303eed4910197e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Golding.webp": {
+    "title": "File:Golding icon.png",
+    "url": "https://arknights.wiki.gg/images/Golding_icon.png?3c67d6",
+    "wikiSha1": "3c67d6309e3397df93e7cb6e4af6c0a310f0a3ef",
+    "sha256": "78702cfc90617ea54d4b9365f4d56393b196a44dbe098f8b6809efe747c68a19",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Grand Commandant.webp": {
+    "title": "File:Grand Commandant icon.png",
+    "url": "https://arknights.wiki.gg/images/Grand_Commandant_icon.png?97fca3",
+    "wikiSha1": "97fca384216923479dc1a58a99ad25d59bc613e4",
+    "sha256": "481e69ada657ab003d8b1c77f1fb43b735dacc6f8a2ab80d26c854081d5d85c9",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Grand Tutor.webp": {
+    "title": "File:Grand Tutor icon.png",
+    "url": "https://arknights.wiki.gg/images/Grand_Tutor_icon.png?b419c9",
+    "wikiSha1": "b419c901228e06eee3949d3727cab8cb772a44b9",
+    "sha256": "90603e9bfefa949d8b63ebb99b6cae5eec84ab72db958f2b0021baaf288ccd4e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Great Elder.webp": {
+    "title": "File:Great Elder icon.png",
+    "url": "https://arknights.wiki.gg/images/Great_Elder_icon.png?3ba606",
+    "wikiSha1": "3ba606ffa408fe65fdd5ba7640342d310fecf139",
+    "sha256": "556c63d7a59bfd24365d38dd101794bf2321986f6c605eb33caf78d162266685",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Greta Stone.webp": {
+    "title": "File:Greta Stone icon.png",
+    "url": "https://arknights.wiki.gg/images/Greta_Stone_icon.png?e374c7",
+    "wikiSha1": "e374c7b1219a85a39105d6e02ae52343d0fb2259",
+    "sha256": "ee68659b2c189bda6352f0bf4974970222a838ab3bac0bef74da596a7285a26d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Gromov.webp": {
+    "title": "File:Gromov icon.png",
+    "url": "https://arknights.wiki.gg/images/Gromov_icon.png?15bc55",
+    "wikiSha1": "15bc5515fd1e88153dc962a7ae1e762e566c5677",
+    "sha256": "c0d052152eba9713db10ae3f61bab98988f153eb7130c82777f707687c5cea36",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Gu Quan.webp": {
+    "title": "File:Gu Quan icon.png",
+    "url": "https://arknights.wiki.gg/images/Gu_Quan_icon.png?653f0a",
+    "wikiSha1": "653f0aba593f190e7adbe88b32c2aaba7dd93835",
+    "sha256": "e81da1b0c116752af486fc8d5e1304c77d16b50a348782679b3d8b0a81ff55cf",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Guard (NPC).webp": {
+    "title": "File:Guard (NPC) icon.png",
+    "url": "https://arknights.wiki.gg/images/Guard_%28NPC%29_icon.png?66f128",
+    "wikiSha1": "066f128a5111e30d6f879dde4bfb7bcb7c0bba01",
+    "sha256": "c99928fc7bfb896982ce65c68ea7477e8974728d387509f4e8a44046dc4237e8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Gulo.webp": {
+    "title": "File:Gulo icon.png",
+    "url": "https://arknights.wiki.gg/images/Gulo_icon.png?a00571",
+    "wikiSha1": "a005716641dc053a1e44135af6c7ef792a665fad",
+    "sha256": "f3828fed4dac07ddb667e0e4895c1fd98801b1cb7b1d8cfabfbe4e7a8a5ef1e8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Gustave.webp": {
+    "title": "File:Gustave icon.png",
+    "url": "https://arknights.wiki.gg/images/Gustave_icon.png?b4737d",
+    "wikiSha1": "b4737d71234d041254e376f87863e75c54bce1eb",
+    "sha256": "a2341767722908c896281acd95e68eed08e9d7271a0ae8496e754482c4e4d7eb",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Hamilton.webp": {
+    "title": "File:Hamilton icon.png",
+    "url": "https://arknights.wiki.gg/images/Hamilton_icon.png?144d35",
+    "wikiSha1": "144d350d485a273baa26cef08fad0f0429fd1126",
+    "sha256": "7043622bb9c11ae43ba26954a361abe016587b2e0d6b926cadd443fa6ddb48d3",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Harley.webp": {
+    "title": "File:Harley icon.png",
+    "url": "https://arknights.wiki.gg/images/Harley_icon.png?285fa8",
+    "wikiSha1": "285fa8345e6a30b21818724199dd6cb03184b42b",
+    "sha256": "683a110171ce1950d82fba29b568e9d2b804cc3bf3cba7f941e650c3748f71c1",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Hekádemos.webp": {
+    "title": "File:Hekádemos icon.png",
+    "url": "https://arknights.wiki.gg/images/Hek%C3%A1demos_icon.png?e6efe6",
+    "wikiSha1": "e6efe6cf2c61ecdfdeae21e230921a370d04c731",
+    "sha256": "2b2f7724f55a19d05b4772ef8cd75b4c82d0912d0d14f93544eb1efc5c14fd37",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Herman Doykos.webp": {
+    "title": "File:Herman Doykos icon.png",
+    "url": "https://arknights.wiki.gg/images/Herman_Doykos_icon.png?ad5acb",
+    "wikiSha1": "ad5acb610106c3b72d1f42e8061b68fd6f337885",
+    "sha256": "6359c36317f42a45dbe931d9688304bc4380930d0c4175780ea68db1a68eb7ba",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Hierda.webp": {
+    "title": "File:Hierda icon.png",
+    "url": "https://arknights.wiki.gg/images/Hierda_icon.png?d80ddd",
+    "wikiSha1": "d80ddd2a50504c30a91b42bbd14b4e2322b7dd90",
+    "sha256": "ec192f4c946c34021f3643d804f5180ed523ca273485cc36f16670d45de23bac",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/High Priest.webp": {
+    "title": "File:High Priest icon.png",
+    "url": "https://arknights.wiki.gg/images/High_Priest_icon.png?28402d",
+    "wikiSha1": "28402d20bd1d15d0b34ee2c0824f67dd938cb820",
+    "sha256": "6c9610e50eb8c980db5bb61f82267ffba87828e3614beb91e2b6c25a5f14e023",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Hofukaru.webp": {
+    "title": "File:Hofukaru icon.png",
+    "url": "https://arknights.wiki.gg/images/Hofukaru_icon.png?74c890",
+    "wikiSha1": "74c8901974f38f3874dba6325275412bc8da63ba",
+    "sha256": "030d05973ecc6cf6805ef1d7ec4e7f82ca9bac2b4d53ac1eb08fcba98a66be04",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Horatia.webp": {
+    "title": "File:Horatia icon.png",
+    "url": "https://arknights.wiki.gg/images/Horatia_icon.png?fa8c12",
+    "wikiSha1": "fa8c12972330f769f76807e76b5ac1fe010a7021",
+    "sha256": "1e901ca3280d0719c30df2daec163d6702df8a4bc4c0cf2c4ae0db27db37844c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Hou.webp": {
+    "title": "File:Hou icon.png",
+    "url": "https://arknights.wiki.gg/images/Hou_icon.png?f71c1c",
+    "wikiSha1": "f71c1c561a70856080d6e6dc5f48933b725fc4ad",
+    "sha256": "7544c7945f05e97ce83f24dfa60ece5ade32d87475477b249df681682d70141f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Huai Tianpei.webp": {
+    "title": "File:Huai Tianpei icon.png",
+    "url": "https://arknights.wiki.gg/images/Huai_Tianpei_icon.png?3e5866",
+    "wikiSha1": "3e586609a2e41365869833ac3091c839b3bbc70e",
+    "sha256": "6042a5a681622723327ff1a436412f6c530f993a98c1748f5c206e690682f62b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Hyman.webp": {
+    "title": "File:Hyman icon.png",
+    "url": "https://arknights.wiki.gg/images/Hyman_icon.png?79a981",
+    "wikiSha1": "79a9817de00ce35ecf971661465bd9647d2a0742",
+    "sha256": "7c85967e2f915642600096bb1fa19c642d908884b07f24d057603b495ea07459",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Inam.webp": {
+    "title": "File:Inam icon.png",
+    "url": "https://arknights.wiki.gg/images/Inam_icon.png?87abbf",
+    "wikiSha1": "87abbf332b07cfd41898763d194ea116d1402b38",
+    "sha256": "f1f64328d2daef0d6085b152ed8327f99120b8b1c856470d74c70d6d040b3df5",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ioleta Russell.webp": {
+    "title": "File:Ioleta Russell icon.png",
+    "url": "https://arknights.wiki.gg/images/Ioleta_Russell_icon.png?42a6ca",
+    "wikiSha1": "42a6cae5eca09af3899519902dbca28a4303c4bf",
+    "sha256": "8fe0481ad84c9f623cb95c74b5ab0a5ec032861a3899b8271a8468397ef0b424",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Islam Witte.webp": {
+    "title": "File:Islam Witte icon.png",
+    "url": "https://arknights.wiki.gg/images/Islam_Witte_icon.png?aeb863",
+    "wikiSha1": "aeb8637a7ac478569d3e077a63fc7069dd8bcc95",
+    "sha256": "293547202c3aaba2f5d5009f261bc4596b65b74b6360dc0f722898000f546f8d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Jara Wilson.webp": {
+    "title": "File:Jara Wilson icon.png",
+    "url": "https://arknights.wiki.gg/images/Jara_Wilson_icon.png?1513ac",
+    "wikiSha1": "1513ace0c1ad673ebb283cf26cdb57ce63f6766c",
+    "sha256": "b4d8a832e0c5c22aa7726608e14454d7ed9070011f9b4e32fcba11f2f5f4285e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Javier.webp": {
+    "title": "File:Javier icon.png",
+    "url": "https://arknights.wiki.gg/images/Javier_icon.png?c886f6",
+    "wikiSha1": "c886f6d2b20ea9b0dc2c30cef8d84bc9d3c6e044",
+    "sha256": "b8553b2d82a758182d1992d4c0ae6e40c3ad92177c18735b6561c55dd0261120",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Jerry.webp": {
+    "title": "File:Jerry icon.png",
+    "url": "https://arknights.wiki.gg/images/Jerry_icon.png?991a3d",
+    "wikiSha1": "991a3d104ca3429bffc2ade5465d1a63de86de6d",
+    "sha256": "135d5476488d40dd4442c8d8a98bfe6bb1cb1d6d3370dce63f9308452245bc41",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ji.webp": {
+    "title": "File:Ji icon.png",
+    "url": "https://arknights.wiki.gg/images/Ji_icon.png?b20252",
+    "wikiSha1": "b202523fdc04bfccf3b81c3a3642396c89696e46",
+    "sha256": "38d78c42f07efdde8ec2c3e5a82fe22facc682ed1c353ca0de7016aee64ec53f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Jiang.webp": {
+    "title": "File:Jiang icon.png",
+    "url": "https://arknights.wiki.gg/images/Jiang_icon.png?bbeba0",
+    "wikiSha1": "bbeba0e610f7f9f7fa5f587cf82145a711114a15",
+    "sha256": "5a2d88154e558eab014792ac8f4e595251d7255e04287578228ae294d296928c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Jie Zhen.webp": {
+    "title": "File:Jie Zhen icon.png",
+    "url": "https://arknights.wiki.gg/images/Jie_Zhen_icon.png?23b8bf",
+    "wikiSha1": "23b8bf88e52442d3655b3d5ca76b4d9cb55d6dee",
+    "sha256": "869da42796d60b4da494ee550e45105773f488b4756c290020308ea6c911eb12",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Jie.webp": {
+    "title": "File:Jie icon.png",
+    "url": "https://arknights.wiki.gg/images/Jie_icon.png?e5b871",
+    "wikiSha1": "e5b871713029b109606ee8d5c3ae840a9e79d164",
+    "sha256": "1ee4e3f8a068da991a1aa09afc98d0b52f50324a6a302b90251c85cf9ca7df65",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Juana.webp": {
+    "title": "File:Juana icon.png",
+    "url": "https://arknights.wiki.gg/images/Juana_icon.png?f666ea",
+    "wikiSha1": "f666ea897e122c861084554d9a76747f29eaaa1e",
+    "sha256": "0d1d65a2efceb3133e192d009bbe6d291df8a60550b6b12a2298165f369d699f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Julie.webp": {
+    "title": "File:Julie icon.png",
+    "url": "https://arknights.wiki.gg/images/Julie_icon.png?c92fca",
+    "wikiSha1": "c92fcae4107f93aa4446f078f6f02a49172d1730",
+    "sha256": "841ae73bc2ce88eec0b0aeacfd302b0e1d5f0b96576529e7abd8056776123d2f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Jun.webp": {
+    "title": "File:Jun icon.png",
+    "url": "https://arknights.wiki.gg/images/Jun_icon.png?305f83",
+    "wikiSha1": "305f83dc1819c773ee35c71e3593faad58d29866",
+    "sha256": "0770b95496cd5767cf1bd62441b357382a32d888e071a4a341617b51dfa80479",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Justin Fitzroy Jr..webp": {
+    "title": "File:Justin Fitzroy Jr. icon.png",
+    "url": "https://arknights.wiki.gg/images/Justin_Fitzroy_Jr._icon.png?3cc845",
+    "wikiSha1": "3cc84539126075a88128a2dc5ff181d0f68a7357",
+    "sha256": "76613610479f7d9e6c3e5b47f4fb57d819fc22b6e8a1916175f2b138c5108032",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Kahn.webp": {
+    "title": "File:Kahn icon.png",
+    "url": "https://arknights.wiki.gg/images/Kahn_icon.png?7f6d81",
+    "wikiSha1": "7f6d81a993dea6153c90b004d3486c71b1317d11",
+    "sha256": "3b7c5edc25a63febd4da220f0c03b6e01486379b49d88e6beb489f88d0087e45",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Kassandra.webp": {
+    "title": "File:Kassandra icon.png",
+    "url": "https://arknights.wiki.gg/images/Kassandra_icon.png?133f34",
+    "wikiSha1": "133f34e0db811e47f408112e7ca28895a383266f",
+    "sha256": "775f7655649de0fec77b2e3de391c34b5825ee131fb908b5bdb308d1e5df7c83",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Kevin.webp": {
+    "title": "File:Kevin icon.png",
+    "url": "https://arknights.wiki.gg/images/Kevin_icon.png?31ef34",
+    "wikiSha1": "31ef34ab4272f9e50e2a2806da221106beec065b",
+    "sha256": "f5623ccd7fb9e3d44540b2bfb14045b1c5ac42b385239c9cb7aada25ce752555",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Klim Valuev.webp": {
+    "title": "File:Klim Valuev icon.png",
+    "url": "https://arknights.wiki.gg/images/Klim_Valuev_icon.png?774e17",
+    "wikiSha1": "774e17d0d626600ee4889075970880115dfba335",
+    "sha256": "b6197d32d3730a1ebfb1e6f262e6070fc7c5a0835be1102027b0e0ccebcdf54c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Koretou.webp": {
+    "title": "File:Koretou icon.png",
+    "url": "https://arknights.wiki.gg/images/Koretou_icon.png?942159",
+    "wikiSha1": "9421598abc6f16cfe46bda29f07f13f6c8d265d9",
+    "sha256": "d730bd3ca80267c56f6bfe64a61516d2acc05144d7e475558a03bff9f9326356",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Kouhei Mifune.webp": {
+    "title": "File:Kouhei Mifune icon.png",
+    "url": "https://arknights.wiki.gg/images/Kouhei_Mifune_icon.png?661b01",
+    "wikiSha1": "661b01465200e2f740910928ffd9133d0dbe2c6c",
+    "sha256": "05d4f5b1f24f3407ea5ab19b814e41c34e9ebeb0832f2e18129c2da18c77f9ab",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Kowal.webp": {
+    "title": "File:Kowal icon.png",
+    "url": "https://arknights.wiki.gg/images/Kowal_icon.png?9f226d",
+    "wikiSha1": "9f226d7d4d77f7121b5af520adf76fbf59afdfee",
+    "sha256": "cb999221b942cef4474b2fa9249ccc8f5991188c6e9b6d0a545cb727f2f1bf82",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Kreide.webp": {
+    "title": "File:Kreide icon.png",
+    "url": "https://arknights.wiki.gg/images/Kreide_icon.png?f1f886",
+    "wikiSha1": "f1f886abe594a031aae1ea30c5bd1dec2606139c",
+    "sha256": "72806d4d3331c518e9292983cd4be8e9d6bcaa195cf103bacf0a166c67540f15",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Kristen Wright.webp": {
+    "title": "File:Kristen Wright icon.png",
+    "url": "https://arknights.wiki.gg/images/Kristen_Wright_icon.png?c9fe88",
+    "wikiSha1": "c9fe889f9e4350efbb094b3ec4364750c22a481d",
+    "sha256": "66e10eb7122dcdab698cb8c3703d63d2e17ea2937727f7f4ea25c1ebf2a89499",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Labhréathach.webp": {
+    "title": "File:Labhréathach icon.png",
+    "url": "https://arknights.wiki.gg/images/Labhr%C3%A9athach_icon.png?4591db",
+    "wikiSha1": "4591db3163193f4cce54390227598569b452d2ef",
+    "sha256": "df7056bbc3f5c82357a10b15b47d82bcd702acd08a88a790d01cc67ff960718b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Lachmann.webp": {
+    "title": "File:Lachmann icon.png",
+    "url": "https://arknights.wiki.gg/images/Lachmann_icon.png?889d34",
+    "wikiSha1": "889d34b3056043de368793b1597bb110916f717f",
+    "sha256": "d4b3c6817003fb5dff9ab8f870432222048fb23ba18c6149a1c304b9339b90f3",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Laqeramaline.webp": {
+    "title": "File:Laqeramaline icon.png",
+    "url": "https://arknights.wiki.gg/images/Laqeramaline_icon.png?deaada",
+    "wikiSha1": "deaada01b01ad7f284f2daab045529d7458444f7",
+    "sha256": "74642d12ce700234fb22e465db1cfdcd50afffd20a6a7b3d4006c99148240e51",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Leone Theremin.webp": {
+    "title": "File:Leone Theremin icon.png",
+    "url": "https://arknights.wiki.gg/images/Leone_Theremin_icon.png?eb0d9a",
+    "wikiSha1": "eb0d9a059e699e022344d088e18130ba9e20f18a",
+    "sha256": "34670d2f75a087dd998ade0e718b40f79d7ee225c5c6bbe2c7cc32be0c973bd4",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Lettou.webp": {
+    "title": "File:Lettou icon.png",
+    "url": "https://arknights.wiki.gg/images/Lettou_icon.png?62a450",
+    "wikiSha1": "62a4505db4fcc69480742a90c3f2270debdfdbc1",
+    "sha256": "aae5d905a34360cf35606277514cd1db0b91102a8051e425fc8186c1e307229e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Levi Klitschko.webp": {
+    "title": "File:Levi Klitschko icon.png",
+    "url": "https://arknights.wiki.gg/images/Levi_Klitschko_icon.png?b04bd3",
+    "wikiSha1": "b04bd3b9c10cf8f0ab8b834b507bc25c7c90b773",
+    "sha256": "845749733e5d13674cd7b790d6de5598a7795a2d8fcba75a8d018431d6623f8b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Liang Xun.webp": {
+    "title": "File:Liang Xun icon.png",
+    "url": "https://arknights.wiki.gg/images/Liang_Xun_icon.png?7653f9",
+    "wikiSha1": "7653f93508ff175be9c11a0d075db87b61e01cc1",
+    "sha256": "98efa24251f306094620dc09b90a0c83b92720e5d511a2f618ff194b391072a8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Lillia.webp": {
+    "title": "File:Lillia icon.png",
+    "url": "https://arknights.wiki.gg/images/Lillia_icon.png?c870eb",
+    "wikiSha1": "c870eb45b1048ec132941eb077f9a3ef57ca7e1b",
+    "sha256": "58b7941d17ffa2cfa8add83af80fce9e07530806753cd0fb93fae37b3bfbe7ca",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Loken Williams.webp": {
+    "title": "File:Loken Williams icon.png",
+    "url": "https://arknights.wiki.gg/images/Loken_Williams_icon.png?86790d",
+    "wikiSha1": "86790df16ceddaec2bd58c47a7a1fac0b9cb608e",
+    "sha256": "801e8cdf313b36588ec20c70d521ea324315bae975f371455b703c5c7da96880",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Loris Bordin.webp": {
+    "title": "File:Loris Bordin icon.png",
+    "url": "https://arknights.wiki.gg/images/Loris_Bordin_icon.png?dcb450",
+    "wikiSha1": "dcb450bd0bb0a0481c4d8709945cafd6c48678bd",
+    "sha256": "0f9692455de0128d321bfbac4db1b27406a3a96b542fbcd3520f27491653cbca",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Louis Kelly.webp": {
+    "title": "File:Louis Kelly icon.png",
+    "url": "https://arknights.wiki.gg/images/Louis_Kelly_icon.png?94ba98",
+    "wikiSha1": "94ba981a2fa38fb48c3fa43be41d479423ffb4f0",
+    "sha256": "3565688ddadcad9109d38738acb297721c18103adb225cae68ce8228838320e8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Luo Xiaobai.webp": {
+    "title": "File:Luo Xiaobai icon.png",
+    "url": "https://arknights.wiki.gg/images/Luo_Xiaobai_icon.png?266b21",
+    "wikiSha1": "266b21a706e3aa955063803bbcbdbf95cd49033f",
+    "sha256": "7123ece49849ec95b07a0222c2f82ffa6c5f09abaad4446787ea137be0936cde",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Lupina.webp": {
+    "title": "File:Lupina icon.png",
+    "url": "https://arknights.wiki.gg/images/Lupina_icon.png?f938b8",
+    "wikiSha1": "f938b8ddcb12ca4c5cde1cb1adf6ebbe300f2d15",
+    "sha256": "3bb8fd7e29f01622b774c12a76b6159e519fc1f7e3ea6e71e6229af575cb8617",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Lydia.webp": {
+    "title": "File:Lydia icon.png",
+    "url": "https://arknights.wiki.gg/images/Lydia_icon.png?ab61ca",
+    "wikiSha1": "ab61cad285bf8899ef2c228842254b5b0096bb0f",
+    "sha256": "f3e5e1d19a0a7fc07478c7f38f8934bad4c4a132908b6387457cf9c75139e36c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Lykeion.webp": {
+    "title": "File:Lykeion icon.png",
+    "url": "https://arknights.wiki.gg/images/Lykeion_icon.png?cad099",
+    "wikiSha1": "cad099c8b1328a566a71fa1fb26081606a086027",
+    "sha256": "a7b8a394abb8996e1c887081b9786c49d1f87c78b499c74fc587f17c62f75970",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Malkiewicz.webp": {
+    "title": "File:Malkiewicz icon.png",
+    "url": "https://arknights.wiki.gg/images/Malkiewicz_icon.png?aeb97f",
+    "wikiSha1": "aeb97fa83f0b5a0f08e53007a9fe5f5a547b79a9",
+    "sha256": "c61519f4868b9ed1fe7fd9eaf6939881d0de0f222761f05ca04581a802af03d0",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mandragora.webp": {
+    "title": "File:Mandragora icon.png",
+    "url": "https://arknights.wiki.gg/images/Mandragora_icon.png?fa2d56",
+    "wikiSha1": "fa2d5653f9fef2b1c7e2c671bc1340d8257ca580",
+    "sha256": "219051b0efdf1d3e52cc8cadaeb315ea333ed37c0922d5efb985f0cf0f9501b7",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Manfred.webp": {
+    "title": "File:Manfred icon.png",
+    "url": "https://arknights.wiki.gg/images/Manfred_icon.png?4f3267",
+    "wikiSha1": "4f32671da54fe1d18afb10ee71e2edb00371f700",
+    "sha256": "d43c2788dd06f061ccd0f215fb73d4e23e1b02297f558d08617de10666f0b6ac",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Marcin.webp": {
+    "title": "File:Marcin icon.png",
+    "url": "https://arknights.wiki.gg/images/Marcin_icon.png?8bf710",
+    "wikiSha1": "8bf71074bf94fb3d3bdce28bc8a8d0a004f1a283",
+    "sha256": "adfd22af41d66a923930e8ffb2a3d8b1bb13a78158798ef40fbbe53a5013f871",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mark Max.webp": {
+    "title": "File:Mark Max icon.png",
+    "url": "https://arknights.wiki.gg/images/Mark_Max_icon.png?dd66ec",
+    "wikiSha1": "dd66ecd0f15a618a4b91bf59e736c71eb7b3ab47",
+    "sha256": "7ef009180f6e74d6f4bbaa7f1db584ad28c3140c7791e99cd146ca3369c29d12",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mary Banner.webp": {
+    "title": "File:Mary Banner icon.png",
+    "url": "https://arknights.wiki.gg/images/Mary_Banner_icon.png?81f16d",
+    "wikiSha1": "081f16db2af146e934ea8984871dff983bb8654b",
+    "sha256": "62ecf894f2cbe005c3c93a01046e16d9a4a12a3d934e59bbb51ef3942d864f9a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mateo.webp": {
+    "title": "File:Mateo icon.png",
+    "url": "https://arknights.wiki.gg/images/Mateo_icon.png?4f9fa9",
+    "wikiSha1": "4f9fa909fed4b01187f34c06b5cedd3561692315",
+    "sha256": "eae7c318960d27ec054fd823a05aa39f59e922d1ac20c0df0fed6ddecb254feb",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Matvey.webp": {
+    "title": "File:Matvey icon.png",
+    "url": "https://arknights.wiki.gg/images/Matvey_icon.png?c44c1b",
+    "wikiSha1": "0c44c1b11cec1e43374f1c3d68757c01c5e00383",
+    "sha256": "1e26185f40a3aa2e23d2f4293906dd157923a156b166d5b9d2ed50a6d5e9832d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/McKee.webp": {
+    "title": "File:McKee icon.png",
+    "url": "https://arknights.wiki.gg/images/McKee_icon.png?2d3888",
+    "wikiSha1": "2d38880488f920f1f7d9e5e1888c6777a452f970",
+    "sha256": "567079b3c859fc7805a063e22ed5f187b4eabc0667e8eddc9d9882a2304f336a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Melanie Rutherford.webp": {
+    "title": "File:Melanie Rutherford icon.png",
+    "url": "https://arknights.wiki.gg/images/Melanie_Rutherford_icon.png?225152",
+    "wikiSha1": "2251526c0999d187dffb1b3d9c05d5233973ab4b",
+    "sha256": "615d906f5c841973690988f81225753f4fe53e5f620869e350c29036b8aa8614",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Meng Tieyi.webp": {
+    "title": "File:Meng Tieyi icon.png",
+    "url": "https://arknights.wiki.gg/images/Meng_Tieyi_icon.png?2fe81c",
+    "wikiSha1": "2fe81c3e73947625f8e55de37a1ee0fbeaea37be",
+    "sha256": "b03e8b6900f5a5b34e7e1d40bc71a54a65e22a22b74f32947d5fb2e979aa3154",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mephisto.webp": {
+    "title": "File:Mephisto icon.png",
+    "url": "https://arknights.wiki.gg/images/Mephisto_icon.png?1cbfca",
+    "wikiSha1": "1cbfcaa5c39afba2bf1033ac2f137dac81bd431d",
+    "sha256": "02e589e3d332cc2c7806b77dafb9d09cd7ab622631e11039c6957a337a005c2e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mercia Selene.webp": {
+    "title": "File:Mercia Selene icon.png",
+    "url": "https://arknights.wiki.gg/images/Mercia_Selene_icon.png?627183",
+    "wikiSha1": "62718393fff009b024fa76c7560030d3496b82e2",
+    "sha256": "5da0f1b05efae00303b1c2e038aa6a14ce674eee19c088f210f073befc0e9ca5",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Miarow.webp": {
+    "title": "File:Miarow icon.png",
+    "url": "https://arknights.wiki.gg/images/Miarow_icon.png?7555bc",
+    "wikiSha1": "7555bc1d14a9c6002c44ba214c39ec2908af2a4b",
+    "sha256": "f35bd209fa64fcb1154a071276cf3310ce2104ae6f01043de339f94da0a7cb90",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Midnight (Houei).webp": {
+    "title": "File:Midnight (Houei) icon.png",
+    "url": "https://arknights.wiki.gg/images/Midnight_%28Houei%29_icon.png?8ee96e",
+    "wikiSha1": "8ee96eb8f28b12340f1164f4a9a71995586b53cf",
+    "sha256": "995bf0c3f1b10ccde2daa78083e465dc9ca689101963ab06af0b93d1003c116e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Miles.webp": {
+    "title": "File:Miles icon.png",
+    "url": "https://arknights.wiki.gg/images/Miles_icon.png?784818",
+    "wikiSha1": "784818c1ab31fb29c38089fe315978b183d2bcee",
+    "sha256": "e9d9628aa79f74d2e76c43020a212555e3b081f9da82006eeadd651d06492777",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mio (Ato).webp": {
+    "title": "File:Mio (Ato) icon.png",
+    "url": "https://arknights.wiki.gg/images/Mio_%28Ato%29_icon.png?ad0fdb",
+    "wikiSha1": "ad0fdb98bab3d6023f5be5f8ea8764b8c6f7f611",
+    "sha256": "6c921fb0b34104830878d0f93c24d7550dc087206d036abb03ab7cba72233620",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mio.webp": {
+    "title": "File:Mio icon.png",
+    "url": "https://arknights.wiki.gg/images/Mio_icon.png?ffbeea",
+    "wikiSha1": "ffbeea26bf2ec5df86cd3849007c52fa0be054f5",
+    "sha256": "4c5e3c0964acbb19cf26a641d5daa473a6fd70325f963b564c3a305ab37c78f8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mirai Takii.webp": {
+    "title": "File:Mirai Takii icon.png",
+    "url": "https://arknights.wiki.gg/images/Mirai_Takii_icon.png?58e8e1",
+    "wikiSha1": "58e8e1abec7bea14e66b4f4f08bd85e8d3146ee6",
+    "sha256": "3ad03c3b5e18915dcacaaad6bf06cde362876268e1e283be4e3f5082e0b5522c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
   "npc-icons/Misery.webp": {
     "source": "https://github.com/yuanyan3060/ArknightsGameResource/blob/9bf239661e37766fba585806fb9fa67e79bb679e/avatar/char_615_acspec.png",
     "sha256": "9faf83078530415b61175f0f1684503d33375f0e71ec756cd393dcad147390e3",
     "processing": "encoded as the mirror sync encodes avatars (180x180 WebP)"
+  },
+  "npc-icons/Misha.webp": {
+    "title": "File:Misha icon.png",
+    "url": "https://arknights.wiki.gg/images/Misha_icon.png?4d88bf",
+    "wikiSha1": "4d88bfda4266aa79382877bd1b15464e4bdeefb4",
+    "sha256": "db522fcc21f1d7a9b5b4bc752de39016fcf331aac58f53de79b23f2730849a39",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Miłosz.webp": {
+    "title": "File:Miłosz icon.png",
+    "url": "https://arknights.wiki.gg/images/Mi%C5%82osz_icon.png?bb264e",
+    "wikiSha1": "0bb264ee9e11cf35fd9b36e80dc3b7a4b607007f",
+    "sha256": "cba4c587dbe444f3c45d4fb9fac5debf57e3ef57cfbf9e484784f0047f474f07",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mo Bufu.webp": {
+    "title": "File:Mo Bufu icon.png",
+    "url": "https://arknights.wiki.gg/images/Mo_Bufu_icon.png?8b7eef",
+    "wikiSha1": "8b7eef96787f3d58cfc1fa60d4b15b2fd7fcdb6c",
+    "sha256": "6a8dbda54cfefc85b712605b9a5978cf8c8b39c553599e494ad9364555c9e1d0",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mo Yi.webp": {
+    "title": "File:Mo Yi icon.png",
+    "url": "https://arknights.wiki.gg/images/Mo_Yi_icon.png?bfd946",
+    "wikiSha1": "bfd94624ebed128af0bc0a6363ed789715aea02a",
+    "sha256": "3b3dc8f3b90626b7e95c12e9dc10a7f286de60e69c6cc58fca4febd183d8cd36",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mob.webp": {
+    "title": "File:Mob icon.png",
+    "url": "https://arknights.wiki.gg/images/Mob_icon.png?6f60fb",
+    "wikiSha1": "6f60fbe5bf157e5cb61c1469823f632f7a0a447b",
+    "sha256": "480c78fe86a0f3f93f10f1e8e08e6b05617d656ec2c3f2fb0269a2fe54e8b26a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Moira.webp": {
+    "title": "File:Moira icon.png",
+    "url": "https://arknights.wiki.gg/images/Moira_icon.png?80f75a",
+    "wikiSha1": "80f75a9ce7a1ecf3f490066afb113622b14d8516",
+    "sha256": "4ef0eb97bb4a9f2592bcdd2416363420002842c976107373f829aceab8ac87b9",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Molly.webp": {
+    "title": "File:Molly icon.png",
+    "url": "https://arknights.wiki.gg/images/Molly_icon.png?2bddd0",
+    "wikiSha1": "2bddd0957cafbad0bc1a7560a79b37d6943e95d1",
+    "sha256": "07398beac9857afe48fcd62a2d3a25adcd8f42486f50fc31c0c32eb2762b4309",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Monch.webp": {
+    "title": "File:Monch icon.png",
+    "url": "https://arknights.wiki.gg/images/Monch_icon.png?e932d6",
+    "wikiSha1": "e932d6231186873ee62430331ba98d2f01cc9c02",
+    "sha256": "a803ed3c421b0b7bf823a3c623896d9fff326ba90dc0177ca7299ddb2b76263d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Monique.webp": {
+    "title": "File:Monique icon.png",
+    "url": "https://arknights.wiki.gg/images/Monique_icon.png?74c24c",
+    "wikiSha1": "74c24c548198934b66cdfabb1d7604974ff23151",
+    "sha256": "310cd70de3ebee9c4faa524d243e4e1f136355c7d01cdc1bd8f2b8973c117834",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Moran.webp": {
+    "title": "File:Moran icon.png",
+    "url": "https://arknights.wiki.gg/images/Moran_icon.png?53a017",
+    "wikiSha1": "53a017831f6d61fbe7ea2579e3b295ae56fef2a2",
+    "sha256": "f2ea51e6bd925b97224925b7db8172a75bb77ea995b5d87c9b01247ab9711a68",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mr. Pu.webp": {
+    "title": "File:Mr. Pu icon.png",
+    "url": "https://arknights.wiki.gg/images/Mr._Pu_icon.png?555e39",
+    "wikiSha1": "555e391960876c8477590769e497d0d6a359c6c4",
+    "sha256": "993ef6698294757d59ce09ac57a9f8a53162c95672d959690913fc0116aa741c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Mártus.webp": {
+    "title": "File:Mártus icon.png",
+    "url": "https://arknights.wiki.gg/images/M%C3%A1rtus_icon.png?137779",
+    "wikiSha1": "1377793c5ae04d8132d60397ffae58949e8b6526",
+    "sha256": "3c8cb6ad3401f12c49266ab6b2fa99ee7b15999689d56c4e70aabbeaa7f892aa",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Nadine.webp": {
+    "title": "File:Nadine icon.png",
+    "url": "https://arknights.wiki.gg/images/Nadine_icon.png?48660e",
+    "wikiSha1": "048660ed797b30f0c37c36d0b78a66aa4a35969d",
+    "sha256": "b42a7941858890276558f046de10ef568d6866ed40eb8e7d272470a7718bc995",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Nemos.webp": {
+    "title": "File:Nemos icon.png",
+    "url": "https://arknights.wiki.gg/images/Nemos_icon.png?3dd024",
+    "wikiSha1": "3dd0241ea06592eada76b4626f0f728fef616458",
+    "sha256": "fbcd643d27c0bba7c28fd12503fb30071dac0e1c66dcd66b75d9be5af10874a6",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Nezzsalem.webp": {
+    "title": "File:Nezzsalem icon.png",
+    "url": "https://arknights.wiki.gg/images/Nezzsalem_icon.png?a22c2c",
+    "wikiSha1": "a22c2c8ca6d455a1d74a8f2a46cfe15894bcfdd3",
+    "sha256": "1daf7865ecafb8cacd2123011d9ff720626cfdd7dbc5bb455898cf047bd2d0a2",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Nikto.webp": {
+    "title": "File:Nikto icon.png",
+    "url": "https://arknights.wiki.gg/images/Nikto_icon.png?cd4043",
+    "wikiSha1": "cd40430603eacc8f1e4f6e4101169379e169c23d",
+    "sha256": "81f4c9519f6b26cd942506d0f9aa5f4c70a4a8add8bc5cf217df90e3d81df07f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Nine.webp": {
+    "title": "File:Nine icon.png",
+    "url": "https://arknights.wiki.gg/images/Nine_icon.png?b0fa2c",
+    "wikiSha1": "b0fa2ce130718f5865db3253cdb9591e822812bc",
+    "sha256": "07c49d862872729350d73c925f007d143b1917dabfb6f2c9a85ac821e56bef77",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ning Ciqiu.webp": {
+    "title": "File:Ning Ciqiu icon.png",
+    "url": "https://arknights.wiki.gg/images/Ning_Ciqiu_icon.png?4e5f14",
+    "wikiSha1": "4e5f14bf546a952bc4fb003891e5d69bf5b7facf",
+    "sha256": "618c66c6c4c69a7b0d3c16c51699a401df9bf29d59a0f7e6206c70233c21a134",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ning Shu.webp": {
+    "title": "File:Ning Shu icon.png",
+    "url": "https://arknights.wiki.gg/images/Ning_Shu_icon.png?6b5274",
+    "wikiSha1": "06b5274af087ad85253de9fd059b8eddc036c3f3",
+    "sha256": "19dadfb22c12d425448d96cdb8b88a896b0ccc090550d03306d0d21d45478453",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Oakcup.webp": {
+    "title": "File:Oakcup icon.png",
+    "url": "https://arknights.wiki.gg/images/Oakcup_icon.png?12fa77",
+    "wikiSha1": "12fa77ddf621668f7b7da47cc92d9c368a64d2cb",
+    "sha256": "13cf5f20d8420768dbaec43169893295032fc459ad0d6392557318bf29492ac6",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Old Isin.webp": {
+    "title": "File:Old Isin icon.png",
+    "url": "https://arknights.wiki.gg/images/Old_Isin_icon.png?9bbf5c",
+    "wikiSha1": "9bbf5c4bff491af9c9dfe80c99a9eb17b4b9e107",
+    "sha256": "fb4ad94eaefc19c2141ce5f23862d922ca67b6990d9a38639ceca12d3b831917",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Olmer Ingra.webp": {
+    "title": "File:Olmer Ingra icon.png",
+    "url": "https://arknights.wiki.gg/images/Olmer_Ingra_icon.png?b90e1a",
+    "wikiSha1": "b90e1a022f44d32865cdb48eb63c46872becb0f5",
+    "sha256": "f1877b4e06ecf15fc1672fa92a065a07d4d08cc4ca907ad6a748885005c48db5",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Oren Argiolas.webp": {
+    "title": "File:Oren Argiolas icon.png",
+    "url": "https://arknights.wiki.gg/images/Oren_Argiolas_icon.png?eb25c0",
+    "wikiSha1": "eb25c01a84bba3f9d8d6b2be3e1c98a88d9841fd",
+    "sha256": "544ee3e6c37f18d615201bf010ee3a263c816b61b78a62ca11bcdcff02d84480",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Outcast.webp": {
+    "title": "File:Outcast icon.png",
+    "url": "https://arknights.wiki.gg/images/Outcast_icon.png?f9bc1c",
+    "wikiSha1": "f9bc1c3f7df2f27a37fea2d238b0e2c4c79170a4",
+    "sha256": "0db52456a6ceaaf4687419d6fd2b959bfd75b3f23840d1f6a1fc68cf87ffab89",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Paganini.webp": {
+    "title": "File:Paganini icon.png",
+    "url": "https://arknights.wiki.gg/images/Paganini_icon.png?7aaf0b",
+    "wikiSha1": "7aaf0be2018fe0eb62a9e3a0436e894b853a3019",
+    "sha256": "b110ca4ec40d5a23582ad6c845edbb3035858d8c958bbb7d2572550000e1ee54",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Pancho Salas.webp": {
+    "title": "File:Pancho Salas icon.png",
+    "url": "https://arknights.wiki.gg/images/Pancho_Salas_icon.png?88ff50",
+    "wikiSha1": "88ff50fbee58a4e7241accd38cda4abcc97d1d8d",
+    "sha256": "541031dec58fe50674effa20882223f3de5096c2c57c401cee838c7619ebb21f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Patia.webp": {
+    "title": "File:Patia icon.png",
+    "url": "https://arknights.wiki.gg/images/Patia_icon.png?4c3a56",
+    "wikiSha1": "4c3a56ee094cdbf3043dc5044171530e455e3fef",
+    "sha256": "4f47869588d1d19190010a486f9f4121168528f8092219daaf146211181b2a5c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
   },
   "npc-icons/Patriot.webp": {
     "source": "https://github.com/yuanyan3060/ArknightsGameResource/blob/9bf239661e37766fba585806fb9fa67e79bb679e/avatar/npc_025_patriot.png",
     "sha256": "021252629fd417234a2418ea3afcc6f72b5e05cb5f46b17a82203a3467323371",
     "processing": "encoded as the mirror sync encodes avatars (180x180 WebP)"
   },
+  "npc-icons/Pavlovich.webp": {
+    "title": "File:Pavlovich icon.png",
+    "url": "https://arknights.wiki.gg/images/Pavlovich_icon.png?fc94e5",
+    "wikiSha1": "fc94e55de8584d032643de6de54ac8dc48267ce5",
+    "sha256": "1b6f2b50601d47907868280c52fcd300705afde88020e17c93666c42549caebe",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Pelipper Brown.webp": {
+    "title": "File:Pelipper Brown icon.png",
+    "url": "https://arknights.wiki.gg/images/Pelipper_Brown_icon.png?1b0b4d",
+    "wikiSha1": "1b0b4d9bea84509733fdf37741afd089d16b434b",
+    "sha256": "6814e04bd63b9a49db4f52e3d42c7cf5f9c32737d069c7f7f23e102720ca774a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Percival.webp": {
+    "title": "File:Percival icon.png",
+    "url": "https://arknights.wiki.gg/images/Percival_icon.png?e4b11d",
+    "wikiSha1": "e4b11ddd47999501877e35afbc19f492567b355e",
+    "sha256": "22e3bc567aee88b4431f107ec2728fea320e9a48cd4a221fda9a55a0cf514fc7",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Períandros.webp": {
+    "title": "File:Períandros icon.png",
+    "url": "https://arknights.wiki.gg/images/Per%C3%ADandros_icon.png?1b901f",
+    "wikiSha1": "1b901f2bb2c3340f1e12c934e3232d7faea4da8d",
+    "sha256": "9ae7f0100a5829369afef2cc3562a51205352ec59fa073f55b86b65176a2c704",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Phal.webp": {
+    "title": "File:Phal icon.png",
+    "url": "https://arknights.wiki.gg/images/Phal_icon.png?e4ec39",
+    "wikiSha1": "e4ec394da9626cb8658f55579a323b4ff50047f9",
+    "sha256": "5b1bd00481e40ba4984a4db755677cf97674b0e5fb47e2d54d503a05b9fab943",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Playwright.webp": {
+    "title": "File:Playwright icon.png",
+    "url": "https://arknights.wiki.gg/images/Playwright_icon.png?d2f927",
+    "wikiSha1": "d2f927a60fc872d1ef8025cb09edbed25fdd08f3",
+    "sha256": "48044db291ac0ac433a6c0d939dadb0a75866b0494c8faf4d9c5ef9fb226afe8",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Priestess.webp": {
+    "title": "File:Priestess icon.png",
+    "url": "https://arknights.wiki.gg/images/Priestess_icon.png?485d44",
+    "wikiSha1": "485d443d45f026e89ff768c87134af47ac297142",
+    "sha256": "6eb7549f012a630d43e3000843ef24e5c39a8484c37cbe86086cf21865c14043",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Qalaiša.webp": {
+    "title": "File:Qalaiša icon.png",
+    "url": "https://arknights.wiki.gg/images/Qalai%C5%A1a_icon.png?b429d5",
+    "wikiSha1": "b429d54c735b2c2674a9c0ba690a71b22c2a94e2",
+    "sha256": "7c8280c80ead061631be8365d22f97c7a65aba017c94f29084c379cfe8a42e3f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Qalid'čoa.webp": {
+    "title": "File:Qalid'čoa icon.png",
+    "url": "https://arknights.wiki.gg/images/Qalid%27%C4%8Doa_icon.png?4e392b",
+    "wikiSha1": "4e392b11b840e246368b203a08e360c4c44a632d",
+    "sha256": "6811f5b7d3b2c2d30f9e48f92893220bd97caf419b9b4538048971884cf567ea",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Qui'sartuštaj.webp": {
+    "title": "File:Qui'sartuštaj icon.png",
+    "url": "https://arknights.wiki.gg/images/Qui%27sartu%C5%A1taj_icon.png?599ca9",
+    "wikiSha1": "599ca90b0dbd3d1e907173443f93c7288cace9d4",
+    "sha256": "8a08df73f6b113b7830520cf0db9ffc58215858c78ac02b8acec6b5a172093f1",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Quintus.webp": {
+    "title": "File:Quintus icon.png",
+    "url": "https://arknights.wiki.gg/images/Quintus_icon.png?8927e7",
+    "wikiSha1": "8927e756c01afd37ed7c2019578f8c9ce73f93d4",
+    "sha256": "dab6d33ba3d51addbfcaee93f30c3b879ccbfc358651f33a7bef3c6b8be6c3f2",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Raimund.webp": {
+    "title": "File:Raimund icon.png",
+    "url": "https://arknights.wiki.gg/images/Raimund_icon.png?c18f2b",
+    "wikiSha1": "c18f2bba02ba4b2627e84d3ac2843a18875965ee",
+    "sha256": "1693973d5c6c91b556375cacca31dc84836e643ce3aa806764cfea0733a2b4e2",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Rankin.webp": {
+    "title": "File:Rankin icon.png",
+    "url": "https://arknights.wiki.gg/images/Rankin_icon.png?93deca",
+    "wikiSha1": "093decad261ddb341aa3a1fb4b37362ce93bbeba",
+    "sha256": "6a43674df40d42d785ae59e44718b8a49ef05b0dcd56e6029f1d32fce2e566e9",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
   "npc-icons/Rat King.webp": {
     "source": "https://github.com/yuanyan3060/ArknightsGameResource/blob/9bf239661e37766fba585806fb9fa67e79bb679e/avatar/npc_111_mousek.png",
     "sha256": "bc6938c3c98fa38183a5ddb77b3d963f526be35609346a60dc0d55fe613175be",
     "processing": "encoded as the mirror sync encodes avatars (180x180 WebP)"
   },
+  "npc-icons/Ratatos Browntail.webp": {
+    "title": "File:Ratatos Browntail icon.png",
+    "url": "https://arknights.wiki.gg/images/Ratatos_Browntail_icon.png?820830",
+    "wikiSha1": "820830be7f97abbfb76af42c066fa116480a555f",
+    "sha256": "117e700d7c4e89f5e13efbef0800893b8a3df32b19fc8ade808f8cf09233e8f3",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Rathalos.webp": {
+    "title": "File:Rathalos icon.png",
+    "url": "https://arknights.wiki.gg/images/Rathalos_icon.png?48130c",
+    "wikiSha1": "048130cd846398c7a0ffd2ea7419b7aaa26d7053",
+    "sha256": "22b2aa9d9ed45daba93df0f931f93efcb7f12d2a78a48402bfc3cfe164d1a7f1",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Red (NPC).webp": {
+    "title": "File:Red (NPC) icon.png",
+    "url": "https://arknights.wiki.gg/images/Red_%28NPC%29_icon.png?b35488",
+    "wikiSha1": "b354888ac7106085391b4192326aa571d0d1290d",
+    "sha256": "a47883986eb5190094b8c3be4e9acc713830be72a7d83812c48ac8b88a00a4a2",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Reynell Kowalski.webp": {
+    "title": "File:Reynell Kowalski icon.png",
+    "url": "https://arknights.wiki.gg/images/Reynell_Kowalski_icon.png?618318",
+    "wikiSha1": "618318181e2b7d72f61f4ec38a752f2e7f7fda09",
+    "sha256": "668c48a50424eb00741eda1ec484b49ac8acd718919b375baeee4fc7be5f027d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Rocinante.webp": {
+    "title": "File:Rocinante icon.png",
+    "url": "https://arknights.wiki.gg/images/Rocinante_icon.png?978cac",
+    "wikiSha1": "978cacb3683ded5f0a80aaf1a799d23253384b75",
+    "sha256": "63d1448babb75359b512f9084864d7615e7dea11801699f80c34406b3d5fe185",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Rong Wanqing.webp": {
+    "title": "File:Rong Wanqing icon.png",
+    "url": "https://arknights.wiki.gg/images/Rong_Wanqing_icon.png?cc9243",
+    "wikiSha1": "cc9243f74da9578cacb596e8bf4428f67703d946",
+    "sha256": "0102ead0552ba7798926baba4141bec6d33f19c0cfc6c53c947f84d8a1c857c3",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Roy.webp": {
+    "title": "File:Roy icon.png",
+    "url": "https://arknights.wiki.gg/images/Roy_icon.png?20f7b5",
+    "wikiSha1": "020f7b5b8f713d6e4e3f2b11bda31e0c5c02d2d4",
+    "sha256": "d2c8bb2f82fa478b3ecba6c099258a38360ee736c99005f18a0e69b61b7b7961",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Rubio.webp": {
+    "title": "File:Rubio icon.png",
+    "url": "https://arknights.wiki.gg/images/Rubio_icon.png?bb6909",
+    "wikiSha1": "bb6909707ad0976d59d1859671310db46b433f57",
+    "sha256": "01ba55b713f8e330bcb15ba19e4a94b7768c5e902462d611ce74c0cadc469b2c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Salus.webp": {
+    "title": "File:Salus icon.png",
+    "url": "https://arknights.wiki.gg/images/Salus_icon.png?a2a01f",
+    "wikiSha1": "a2a01fbdcba723c6c0020f6fe9ca1d2a598f2933",
+    "sha256": "b949f5f04523a3649bfd2d91df54433f2b89eecf7c6dcdff226e166807478227",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Sarasa Nishigori.webp": {
+    "title": "File:Sarasa Nishigori icon.png",
+    "url": "https://arknights.wiki.gg/images/Sarasa_Nishigori_icon.png?122f8e",
+    "wikiSha1": "122f8e05853ed20f767d9b21267610b1e2899f14",
+    "sha256": "3b55f0e37b2aeff13200e2f79162eb2319def24e3c77ba8206650565799cfa29",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Scareye.webp": {
+    "title": "File:Scareye icon.png",
+    "url": "https://arknights.wiki.gg/images/Scareye_icon.png?c39d07",
+    "wikiSha1": "c39d0761e281f8453d7c590fe4c0f8f024be085e",
+    "sha256": "33a172506ee4c74466dd6c2f59f7c22660247f030b531f7047eeb022e85b14a6",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Sciurus Browntail.webp": {
+    "title": "File:Sciurus Browntail icon.png",
+    "url": "https://arknights.wiki.gg/images/Sciurus_Browntail_icon.png?7a40d1",
+    "wikiSha1": "7a40d19d8406045d297650e327e6feb01538d7c5",
+    "sha256": "ce28b36e3d0229cdc8c52ffca73ed1f2ebb8adbff8eccfe1ed1779f1048bc4a5",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Scout.webp": {
+    "title": "File:Scout icon.png",
+    "url": "https://arknights.wiki.gg/images/Scout_icon.png?b5d99e",
+    "wikiSha1": "b5d99e0bdc31c4b6403403427b0fdcb70cbd9e18",
+    "sha256": "1f4c12023535325efbc52484d3acb4ccfdf856d11ef1fcb63fa3637f98252aaf",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Seamus Williams.webp": {
+    "title": "File:Seamus Williams icon.png",
+    "url": "https://arknights.wiki.gg/images/Seamus_Williams_icon.png?48e706",
+    "wikiSha1": "48e706f35265d277282852964834191dc811942c",
+    "sha256": "85a0e99708fa41a704a7ac4defad17c05bc7ce11a152b615001a66adb1f5eb1b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Selmon.webp": {
+    "title": "File:Selmon icon.png",
+    "url": "https://arknights.wiki.gg/images/Selmon_icon.png?a798b0",
+    "wikiSha1": "a798b012bc88e198f1aea219d093a94063e4185e",
+    "sha256": "fcfcf9bb870ac68d45ea6853ea54090734530b1e4dd5c74b498f6ffcfcf6598b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Severin Hawthorn.webp": {
+    "title": "File:Severin Hawthorn icon.png",
+    "url": "https://arknights.wiki.gg/images/Severin_Hawthorn_icon.png?df536b",
+    "wikiSha1": "df536b4315fb93a2fdf7eb04e0cbe7b7499673fb",
+    "sha256": "c4b7bc0ee46e401f93d7d528a7c39d06ea67d20f7fca9e4fcc5fd626212fb619",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Shang Zhong.webp": {
+    "title": "File:Shang Zhong icon.png",
+    "url": "https://arknights.wiki.gg/images/Shang_Zhong_icon.png?fc3bcc",
+    "wikiSha1": "0fc3bcc6a7d9cbb507f7dae5ddd005b844b531bb",
+    "sha256": "8ccdbf350096ee72e9f69e136a2a04bd66fd7be2290f0f783798b97d44742541",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
   "npc-icons/Sharp.webp": {
     "source": "https://github.com/yuanyan3060/ArknightsGameResource/blob/9bf239661e37766fba585806fb9fa67e79bb679e/avatar/char_508_aguard.png",
     "sha256": "969e8fa3bc9c48347915e31526cead9a0a183584480e26c8c0584738172f5edf",
     "processing": "encoded as the mirror sync encodes avatars (180x180 WebP)"
+  },
+  "npc-icons/Shearer.webp": {
+    "title": "File:Shearer icon.png",
+    "url": "https://arknights.wiki.gg/images/Shearer_icon.png?d34416",
+    "wikiSha1": "d34416ec2217f7ce9eb56055e1f46959cb1de40c",
+    "sha256": "ec0f5463c6d3afbf20b307636735ae8c9ffc8bab80e5c95839b7f81340b3e03d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Shen Lou.webp": {
+    "title": "File:Shen Lou icon.png",
+    "url": "https://arknights.wiki.gg/images/Shen_Lou_icon.png?7047c5",
+    "wikiSha1": "7047c5df1ddd38a40e3679b2dc00536a60d56288",
+    "sha256": "bbb62d5202ecc8f2b76fdaaf4e04159fe367f0051f051fa10ba854ac085d16ad",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Shennong.webp": {
+    "title": "File:Shennong icon.png",
+    "url": "https://arknights.wiki.gg/images/Shennong_icon.png?7b2cd4",
+    "wikiSha1": "07b2cd45ab551c8ea40b7210ad3d192b3f9756ff",
+    "sha256": "ee71804d11b6c86eb8ed15cacaaea5e251647ef3401e52253d9b69e715d849da",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Signora Sicilia.webp": {
+    "title": "File:Signora Sicilia icon.png",
+    "url": "https://arknights.wiki.gg/images/Signora_Sicilia_icon.png?5704ff",
+    "wikiSha1": "5704ff8a6e599d1029054611c10c9d0bcd42c67d",
+    "sha256": "9f77fd4edbf3a328de650c4331187f55f9c40006d356b4e0fa0546c571c60c87",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Silver.webp": {
+    "title": "File:Silver icon.png",
+    "url": "https://arknights.wiki.gg/images/Silver_icon.png?e7bd76",
+    "wikiSha1": "e7bd764cabed4b1eb976cf60137a4e52a05e31a4",
+    "sha256": "d93d052fd81b064e933b3dbf7b206ca824e43fe0d39aa0839b1430abfb1aecc1",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Sirka.webp": {
+    "title": "File:Sirka icon.png",
+    "url": "https://arknights.wiki.gg/images/Sirka_icon.png?43265b",
+    "wikiSha1": "43265b133a7e89c10f39d84fa2671c2a499ea558",
+    "sha256": "823fc3db73332716f1c84172ca86bd2784e54e072cb11e5de7d8607cb22a1467",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Skullshatterer.webp": {
+    "title": "File:Skullshatterer icon.png",
+    "url": "https://arknights.wiki.gg/images/Skullshatterer_icon.png?c28874",
+    "wikiSha1": "c28874621b1592ec1234b2d80759f260472f2e4e",
+    "sha256": "452eeab277e49f6d64551834b537d6ade4fa75cc3ca632dba1bcd8101591ad40",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Sky Jagger.webp": {
+    "title": "File:Sky Jagger icon.png",
+    "url": "https://arknights.wiki.gg/images/Sky_Jagger_icon.png?ff7411",
+    "wikiSha1": "ff7411a9e8b8b3bf8eac11bb98d90a5416bf5d01",
+    "sha256": "34e9671f40c4f058830fbe320629d0929c7cce813df08067a3e52c9321ef84c3",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Sommer.webp": {
+    "title": "File:Sommer icon.png",
+    "url": "https://arknights.wiki.gg/images/Sommer_icon.png?8892f8",
+    "wikiSha1": "08892f8d1366f0daa0f16e216c0c2e32ff880340",
+    "sha256": "abece94314618cb40fa27755303112cc2be7951eead00d0a5f2e59f47d47ea2a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Sonny Romano.webp": {
+    "title": "File:Sonny Romano icon.png",
+    "url": "https://arknights.wiki.gg/images/Sonny_Romano_icon.png?759cd3",
+    "wikiSha1": "759cd3ec43ec37fa27b17c999e96c974aff53ea8",
+    "sha256": "635d4d02a971457ded14bd0d6ec07c4dd93652121814f5a435cad9ec3fb29393",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Stefano Torregrossa.webp": {
+    "title": "File:Stefano Torregrossa icon.png",
+    "url": "https://arknights.wiki.gg/images/Stefano_Torregrossa_icon.png?a599c7",
+    "wikiSha1": "a599c706db554768b249e6d0b25c7d1c13642a86",
+    "sha256": "9dc0baecaa7f39a63a6fef10d5206ca49311be95759c1348dc5e3e8b610fc393",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Steven Quay.webp": {
+    "title": "File:Steven Quay icon.png",
+    "url": "https://arknights.wiki.gg/images/Steven_Quay_icon.png?1dec22",
+    "wikiSha1": "1dec2293861cf8e5d10cc0d497c7ff8398ef948b",
+    "sha256": "1c1b1ea273d019c95a017eb4f388462a5cdbe08ba54ffca50d8b1cb5e42a0eef",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Sui.webp": {
+    "title": "File:Sui icon.png",
+    "url": "https://arknights.wiki.gg/images/Sui_icon.png?5172c1",
+    "wikiSha1": "5172c15bd99e6fbfca96656976e31028fb998a15",
+    "sha256": "47df60138a0d3bfbbb49f5d8f88d6642e44053cf7930bebabb57ac4643e5060a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Suponosuke.webp": {
+    "title": "File:Suponosuke icon.png",
+    "url": "https://arknights.wiki.gg/images/Suponosuke_icon.png?da19c4",
+    "wikiSha1": "da19c46e7da48c9ca85cd6858166a27a33e598e5",
+    "sha256": "9d62c11aef7f5281983c92aa5e1a92ac8023d4bac7ff1646a74d1816d08a5d03",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Svetlana Ulyanova.webp": {
+    "title": "File:Svetlana Ulyanova icon.png",
+    "url": "https://arknights.wiki.gg/images/Svetlana_Ulyanova_icon.png?3518a4",
+    "wikiSha1": "3518a451ba8376cc5cab97c10fb1583b84325888",
+    "sha256": "d57904613624ffa3699dd36171f0354599fe5a4ee89c703952d0df445df35c09",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Sylvia.webp": {
+    "title": "File:Sylvia icon.png",
+    "url": "https://arknights.wiki.gg/images/Sylvia_icon.png?6fa9b3",
+    "wikiSha1": "6fa9b3dc55894f933c77dc30127c738a3771500a",
+    "sha256": "33f487d2be36804a082651c41165afe13692c6c566ca060a534ba215c96fbcda",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Szewczyk.webp": {
+    "title": "File:Szewczyk icon.png",
+    "url": "https://arknights.wiki.gg/images/Szewczyk_icon.png?c30694",
+    "wikiSha1": "0c3069491470276f5b96538bec4028e480734e08",
+    "sha256": "7d3b78b4ed001cf69873099836e228dba7230a6b270f7f1b2166ab09a7b8d3e0",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Taihe.webp": {
+    "title": "File:Taihe icon.png",
+    "url": "https://arknights.wiki.gg/images/Taihe_icon.png?631d11",
+    "wikiSha1": "631d11e7eee92443012ab986d39a663e544fb292",
+    "sha256": "4bb56e6a8439dceef34a109f7c1d00123da5859a8009e7ff0ba6f0416eb56242",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Tatjana.webp": {
+    "title": "File:Tatjana icon.png",
+    "url": "https://arknights.wiki.gg/images/Tatjana_icon.png?6d9080",
+    "wikiSha1": "6d9080517c2bb0bf6f5eacba51cc4bc703ce4a82",
+    "sha256": "fca6b89edb731f15fad17cbede1b2d0e7c36da2bffeb30d35629fc443c972a29",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Tatyana Larina.webp": {
+    "title": "File:Tatyana Larina icon.png",
+    "url": "https://arknights.wiki.gg/images/Tatyana_Larina_icon.png?639b2c",
+    "wikiSha1": "0639b2ce2f0506cae14094a5d1bb6c4f106f98f0",
+    "sha256": "e21261ac492ce9a1171a3fad68e97d1afa32e72093404382adc1346e0b2e6d35",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Tessai.webp": {
+    "title": "File:Tessai icon.png",
+    "url": "https://arknights.wiki.gg/images/Tessai_icon.png?7cd4ce",
+    "wikiSha1": "7cd4ce5c8219e9e98c3399b8f9e3be0956c87dd3",
+    "sha256": "428c3658374742799169c138b8c310dfb78e10ee8187ee5684fc9d36ea24566f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Tetsuya Sorimachi.webp": {
+    "title": "File:Tetsuya Sorimachi icon.png",
+    "url": "https://arknights.wiki.gg/images/Tetsuya_Sorimachi_icon.png?de6279",
+    "wikiSha1": "0de6279ab701ef0599ffd0d116114115b46377ab",
+    "sha256": "15f49e7501862c503521fdb474d129f1e5493fc943f8ed51746c61671ad11d66",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/The Brigadier.webp": {
+    "title": "File:The Brigadier icon.png",
+    "url": "https://arknights.wiki.gg/images/The_Brigadier_icon.png?539b4b",
+    "wikiSha1": "539b4bc9440cb33f10e17a0dafe866ee3e35b4a5",
+    "sha256": "4a11a715f8d3416873999c788f42725836b70b4bd1f0f9f364b31b4dcf275093",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/The Endspeaker.webp": {
+    "title": "File:The Endspeaker icon.png",
+    "url": "https://arknights.wiki.gg/images/The_Endspeaker_icon.png?2ea953",
+    "wikiSha1": "2ea953b6877e3a24159a5a57239ca5f62fc0a91d",
+    "sha256": "789e619c9c7695956e854c121c4bb045b3e9f44682bcb52ddb3fa775bc2f6de7",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/The First Saint.webp": {
+    "title": "File:The First Saint icon.png",
+    "url": "https://arknights.wiki.gg/images/The_First_Saint_icon.png?4be56c",
+    "wikiSha1": "4be56cbf5a319093de862f76f4c556e7a701330a",
+    "sha256": "916a3cd19419dae92fe58556ce6977167414136c916a7387c1b8c8c63e8aaea5",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/The First To Talk.webp": {
+    "title": "File:The First To Talk icon.png",
+    "url": "https://arknights.wiki.gg/images/The_First_To_Talk_icon.png?eef634",
+    "wikiSha1": "eef634e43a8675ae5cc19bfbef1a751278cfc95b",
+    "sha256": "e62f4cb11e67f7c4a90f028599e77bc3a48fd91c638043470603668786360e65",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/The Last Knight.webp": {
+    "title": "File:The Last Knight icon.png",
+    "url": "https://arknights.wiki.gg/images/The_Last_Knight_icon.png?632338",
+    "wikiSha1": "632338bb52f332e292b519d4a5649c8b504fa8bb",
+    "sha256": "2444acd7f8e11168d8149cf61f0185e8fa5f2a2e5b093617140eb9a2ed373892",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/The Liaison.webp": {
+    "title": "File:The Liaison icon.png",
+    "url": "https://arknights.wiki.gg/images/The_Liaison_icon.png?1c65a7",
+    "wikiSha1": "1c65a7cbc569c46ab891940d6be5c1d513a3b347",
+    "sha256": "8809c0a15c7d52aa14aa1b73013de3a2ef144e16d95c87a07e8dd01a7603a7fd",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/The Treasure Hunter.webp": {
+    "title": "File:The Treasure Hunter icon.png",
+    "url": "https://arknights.wiki.gg/images/The_Treasure_Hunter_icon.png?d3456e",
+    "wikiSha1": "d3456ed349e9dbf9f05912166c0bff22a2a4b3a8",
+    "sha256": "e7cf6a6e5801f0a25ab4cc5a4abe6d080230acc087dcf1957ded60452a52425a",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
   },
   "npc-icons/Theresa.webp": {
     "source": "https://github.com/yuanyan3060/ArknightsGameResource/blob/9bf239661e37766fba585806fb9fa67e79bb679e/avatar/npc_1296_tersia.png",
@@ -67,9 +2153,296 @@
     "sha256": "6c5e1078ef193fc9e0918e9e284ff6f1b141506acf7fb5135e86647349e76146",
     "processing": "encoded as the mirror sync encodes avatars (180x180 WebP)"
   },
+  "npc-icons/Thiago.webp": {
+    "title": "File:Thiago icon.png",
+    "url": "https://arknights.wiki.gg/images/Thiago_icon.png?42d5ca",
+    "wikiSha1": "42d5ca739ac4a61e02676534384242fd2abd9ce0",
+    "sha256": "5e83626d202aa23f489ece0d0d6c711706b86181dfc01ba56d707a31c75d385f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Tola.webp": {
+    "title": "File:Tola icon.png",
+    "url": "https://arknights.wiki.gg/images/Tola_icon.png?176e4f",
+    "wikiSha1": "176e4f980411ef9cfbb87cdf891e3b414dd7ad0f",
+    "sha256": "c30f4aac288d3a95f2a940e820ed7be4f5fd86fcdd2a8c8717aaeb572963ca6e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Toland Cash.webp": {
+    "title": "File:Toland Cash icon.png",
+    "url": "https://arknights.wiki.gg/images/Toland_Cash_icon.png?fa46ec",
+    "wikiSha1": "fa46ec1d4abffe6dd3f56aba848f53dce019dccd",
+    "sha256": "1ba92ae78decd445f4539dcdd19be88c5b1092a8ccefc46ad542a0a44977a2c0",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Tosia.webp": {
+    "title": "File:Tosia icon.png",
+    "url": "https://arknights.wiki.gg/images/Tosia_icon.png?bcbc3b",
+    "wikiSha1": "bcbc3b6b206b3fa608b26a4611fe18f11ad8d676",
+    "sha256": "9241e479ad6f32cacea21010767bcf047024912513eeef7b91644966fe2478b6",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
   "npc-icons/Touch.webp": {
     "source": "https://github.com/yuanyan3060/ArknightsGameResource/blob/9bf239661e37766fba585806fb9fa67e79bb679e/avatar/char_510_amedic.png",
     "sha256": "dcd867a52c23066a4af20af6c3b2b9130e372a775597065106898b8785742b66",
     "processing": "encoded as the mirror sync encodes avatars (180x180 WebP)"
+  },
+  "npc-icons/Tragodia (NPC).webp": {
+    "title": "File:Tragodia (NPC) icon.png",
+    "url": "https://arknights.wiki.gg/images/Tragodia_%28NPC%29_icon.png?338f6f",
+    "wikiSha1": "338f6fb66a5632e2a5d19a8463027c64d1d9596a",
+    "sha256": "080b989e235d7603335fda08d114b02d44ff042433f6b98f1503ca4f8b761ab5",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Troupe Mouthpiece.webp": {
+    "title": "File:Troupe Mouthpiece icon.png",
+    "url": "https://arknights.wiki.gg/images/Troupe_Mouthpiece_icon.png?1cacb9",
+    "wikiSha1": "1cacb9b82b743314dcab4c01dc90f6769c9297dd",
+    "sha256": "a066439e957ddd2e00eb459979798b48715d1e3590d5e416863a8c1299eb4601",
+    "processing": "arknights.wiki.gg NPC icon (182x182) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Tytus Topola.webp": {
+    "title": "File:Tytus Topola icon.png",
+    "url": "https://arknights.wiki.gg/images/Tytus_Topola_icon.png?4111ae",
+    "wikiSha1": "4111aecfb3bad3bcbb8facb79096c52b5f3e7628",
+    "sha256": "da191fcb12370600754e582e32a070f2d3ec7b603cca0688df12aa1587a23493",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ulšulah.webp": {
+    "title": "File:Ulšulah icon.png",
+    "url": "https://arknights.wiki.gg/images/Ul%C5%A1ulah_icon.png?533057",
+    "wikiSha1": "5330575acac10c0da70b17a08488c1452dfc7b23",
+    "sha256": "c22453034b3bb748c6682873d6cb99758e98b7f3ec8b9e04245888935f5fe30b",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Umberto de Montano.webp": {
+    "title": "File:Umberto de Montano icon.png",
+    "url": "https://arknights.wiki.gg/images/Umberto_de_Montano_icon.png?88de21",
+    "wikiSha1": "88de21099f21a94c0b8d4511a98afd7b869d4366",
+    "sha256": "c66e72516918f66d9fb4b2e1f30cc9e84b9a30de78ae136096108a7accdd4bc1",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Valais.webp": {
+    "title": "File:Valais icon.png",
+    "url": "https://arknights.wiki.gg/images/Valais_icon.png?589cf3",
+    "wikiSha1": "589cf3ac7a593818d37ee9e31cb8ffff08d870ce",
+    "sha256": "eb1e6ec24f217a4c1ee4db254eb31b5d5985eb09a56a46415ea3debc02edcf53",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Vannini.webp": {
+    "title": "File:Vannini icon.png",
+    "url": "https://arknights.wiki.gg/images/Vannini_icon.png?c067bd",
+    "wikiSha1": "c067bdb1645cb189fb8fe3b8c13287d0afcc6e6b",
+    "sha256": "160ec2a495875a4800212c26555e5c2ba369a2a6e062610c1cf84343c0952503",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Vanya.webp": {
+    "title": "File:Vanya icon.png",
+    "url": "https://arknights.wiki.gg/images/Vanya_icon.png?7fff30",
+    "wikiSha1": "7fff30d1387b450ff2b98e527cef49cd64e3c16c",
+    "sha256": "d655b34c024410fe13a489aeed2ea8eeb19d7543d17c4dc4a0ef7c26e290cb93",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Vargo.webp": {
+    "title": "File:Vargo icon.png",
+    "url": "https://arknights.wiki.gg/images/Vargo_icon.png?9cb68c",
+    "wikiSha1": "9cb68c482d10f6b53ee17908109654649374db40",
+    "sha256": "e770037415233960ae2c6e249762d0506f563fc79f4a0a24e025aee469bdc482",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Vasily Gorchikov.webp": {
+    "title": "File:Vasily Gorchikov icon.png",
+    "url": "https://arknights.wiki.gg/images/Vasily_Gorchikov_icon.png?e33183",
+    "wikiSha1": "e3318393c2814ce404c8671a0e90ab81e7dd0cee",
+    "sha256": "cd44c5bb4b47933659c8cc4dc3d4171193e3b024e1a8c1e554232b2427edfb39",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Velliv.webp": {
+    "title": "File:Velliv icon.png",
+    "url": "https://arknights.wiki.gg/images/Velliv_icon.png?e01ee9",
+    "wikiSha1": "e01ee93bfde1d9e8d62699e48c073dadfa94a239",
+    "sha256": "d0c8e6098ec921012f9e2ed632d637ef4f6c2e6bb415e7488a7ce8560ad515ff",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Vincent.webp": {
+    "title": "File:Vincent icon.png",
+    "url": "https://arknights.wiki.gg/images/Vincent_icon.png?8b40a0",
+    "wikiSha1": "8b40a0d997f1d138f6c8e3af89e32533e96450d2",
+    "sha256": "9ccbb56fd78b5fa6b92a90bb90e6f4f591faeb4f9fada7ad6ee646dd6a21cea4",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Vogelweide.webp": {
+    "title": "File:Vogelweide icon.png",
+    "url": "https://arknights.wiki.gg/images/Vogelweide_icon.png?5e8afb",
+    "wikiSha1": "5e8afbcbc126168e3858945d75b5a7977852d43f",
+    "sha256": "7e117203d3821d42f725f07c87cc79873befda6db5bfa7793da1291d183dac8e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Væla.webp": {
+    "title": "File:Væla icon.png",
+    "url": "https://arknights.wiki.gg/images/V%C3%A6la_icon.png?a7742d",
+    "wikiSha1": "a7742dda61106fa52dbf3cc2cd291ccdc5c7912e",
+    "sha256": "35fda5b3785b3ec9ec9386bf17749f1e630d752567c2b236237741e544c96e94",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Wallach.webp": {
+    "title": "File:Wallach icon.png",
+    "url": "https://arknights.wiki.gg/images/Wallach_icon.png?dbc92a",
+    "wikiSha1": "0dbc92a8bdd3537d024d84c8b97953210f2cb279",
+    "sha256": "533228f1c88921b600676d2ca8f0a10659c721b080a4b1802e43413022ecf18c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Wan Qincheng.webp": {
+    "title": "File:Wan Qincheng icon.png",
+    "url": "https://arknights.wiki.gg/images/Wan_Qincheng_icon.png?6c2afe",
+    "wikiSha1": "6c2afe8aed6e79464cc67a79c4ae176d0daa401e",
+    "sha256": "8587407cea36320d1d2370b449b53dc00b284bd775015f2584b6d66821100923",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Wei Yenwu.webp": {
+    "title": "File:Wei Yenwu icon.png",
+    "url": "https://arknights.wiki.gg/images/Wei_Yenwu_icon.png?9222ca",
+    "wikiSha1": "9222ca87066e6193cb0d2c808ab6c1a804429838",
+    "sha256": "a8afe205c7d08f0eed457cdde79539b99f54dfd179e50e86a7e84526fe799fe3",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Witch King.webp": {
+    "title": "File:Witch King icon.png",
+    "url": "https://arknights.wiki.gg/images/Witch_King_icon.png?a768ae",
+    "wikiSha1": "a768aeab69baf15d00dae6d5d0d54c08a62e5b98",
+    "sha256": "32b34df34fc123e25873907f107280ef36fd78f437519a6718f1605883048fab",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Withered Knight.webp": {
+    "title": "File:Withered Knight icon.png",
+    "url": "https://arknights.wiki.gg/images/Withered_Knight_icon.png?9c7cf6",
+    "wikiSha1": "9c7cf6d829e20548574cd04d92514fc50a4bf9d6",
+    "sha256": "80649ef99111eb28eea9c1e7e688429d51449f2eb1def12cc970bb6795e8804e",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Woodrow Bianchi.webp": {
+    "title": "File:Woodrow Bianchi icon.png",
+    "url": "https://arknights.wiki.gg/images/Woodrow_Bianchi_icon.png?cd5713",
+    "wikiSha1": "cd57136724a4559415e55ec6d769620e7a026a25",
+    "sha256": "db68ccefdcf256db0c4f9493018b84dc7ee8a1bb12e6cfe557233c749ebf8ba1",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Woof.webp": {
+    "title": "File:Woof icon.png",
+    "url": "https://arknights.wiki.gg/images/Woof_icon.png?4abf0c",
+    "wikiSha1": "4abf0c845a7665946f611e016c6eef106da6b207",
+    "sha256": "1263919324831232640256b0d790af10eba9be3e213fd39c44bcbdd6cb8b6844",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Ya.webp": {
+    "title": "File:Ya icon.png",
+    "url": "https://arknights.wiki.gg/images/Ya_icon.png?51706f",
+    "wikiSha1": "51706f068a66b25f536de5cd7b4fa20fa04b0d88",
+    "sha256": "21caf289a16315530deb4baa5be2df18ef81c8648f162914b398ff3d8e3f9137",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Yan Li.webp": {
+    "title": "File:Yan Li icon.png",
+    "url": "https://arknights.wiki.gg/images/Yan_Li_icon.png?174b3b",
+    "wikiSha1": "174b3b44f10fb46ca60638b5f5b378765259d5a8",
+    "sha256": "ac3e20b6d5c1b61d9411e895923c73d15ab72a2c087b9722cdbde88d89552c85",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Yi.webp": {
+    "title": "File:Yi icon.png",
+    "url": "https://arknights.wiki.gg/images/Yi_icon.png?a01515",
+    "wikiSha1": "a0151517d4db4f7724268386059ab8b9dc7ff552",
+    "sha256": "3feeb3b8e8101e657347227959fb500f1c2e9c6dee0e3c8cfb949c17b0b20fd9",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Yith.webp": {
+    "title": "File:Yith icon.png",
+    "url": "https://arknights.wiki.gg/images/Yith_icon.png?bab6d0",
+    "wikiSha1": "bab6d02b744a1f9b603a05f617d0c2b03134a21f",
+    "sha256": "e9815e0783b32ecc1f2b4e3c6fbe5933d532e86ee5f48522469b46b1b34a4388",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Yoshitaka Kashiwau.webp": {
+    "title": "File:Yoshitaka Kashiwau icon.png",
+    "url": "https://arknights.wiki.gg/images/Yoshitaka_Kashiwau_icon.png?6941ec",
+    "wikiSha1": "6941ec5d3d12e2a5c470da739f59ce4622024193",
+    "sha256": "8399b12e5cb7d96e4765d8032562f244bf450efa4a5862258e22dc679227d6fc",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Yu Cheng.webp": {
+    "title": "File:Yu Cheng icon.png",
+    "url": "https://arknights.wiki.gg/images/Yu_Cheng_icon.png?4e4ae6",
+    "wikiSha1": "4e4ae63135128821ea9c0e08d11b529f40fd9428",
+    "sha256": "70f1370354ecf4a347864606d949044d86edac8680650875e73b4820f5ce924d",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Yucatan.webp": {
+    "title": "File:Yucatan icon.png",
+    "url": "https://arknights.wiki.gg/images/Yucatan_icon.png?35f5a6",
+    "wikiSha1": "35f5a65a712da47966e446f0a35a269170b9f154",
+    "sha256": "e9c2dfb7104982a7876713bdb5dc5005fe8ac9f0532184fbd8c163cd276a2245",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Yulia Schüler.webp": {
+    "title": "File:Yulia Schüler icon.png",
+    "url": "https://arknights.wiki.gg/images/Yulia_Sch%C3%BCler_icon.png?3de213",
+    "wikiSha1": "3de213c6b418f1d473f7605a856bad2f874f0e36",
+    "sha256": "7e89a9e41aa69ff306833cf4e6d3946d137d9c910b9d31df793ab65f5e0c790f",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Yurodstvo.webp": {
+    "title": "File:Yurodstvo icon.png",
+    "url": "https://arknights.wiki.gg/images/Yurodstvo_icon.png?7e3060",
+    "wikiSha1": "7e30609eec09d480b9ff930c8090a332b8273871",
+    "sha256": "e2ddc86de738542c034bbb84412769788d39424012a120f348b9a4df19368684",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Yvangelista XI.webp": {
+    "title": "File:Yvangelista XI icon.png",
+    "url": "https://arknights.wiki.gg/images/Yvangelista_XI_icon.png?fa951d",
+    "wikiSha1": "fa951def68e0106c58983775721af533f44bc3bf",
+    "sha256": "e59fbd5afbe2e13ce6774de4a9dc44e26b1443d138c40ca5c7a133bc44df9dae",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Zaaro.webp": {
+    "title": "File:Zaaro icon.png",
+    "url": "https://arknights.wiki.gg/images/Zaaro_icon.png?4311c3",
+    "wikiSha1": "4311c3ae2b0594728b0606b6dad70b37bdbb0d9b",
+    "sha256": "03c9abfe65f705b35c6a4f6f694ac84cfd8de27c5087181533ebb4ee036bb4ec",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Zheng Qingyue.webp": {
+    "title": "File:Zheng Qingyue icon.png",
+    "url": "https://arknights.wiki.gg/images/Zheng_Qingyue_icon.png?169306",
+    "wikiSha1": "169306b15f9b79d2881ac59f444e348ed9711822",
+    "sha256": "7e83695cd15cfbd484dffc0edcef29bcd4e548de7f72f6b28b336bb545f34100",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Zhou Shun.webp": {
+    "title": "File:Zhou Shun icon.png",
+    "url": "https://arknights.wiki.gg/images/Zhou_Shun_icon.png?f5431c",
+    "wikiSha1": "f5431c770d8254af93cec6963161cdb2c1d2da71",
+    "sha256": "ecb1460dba652597d447364e9faaae15dcc428842d1006fe8639f45c2a7b827c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Zinogre.webp": {
+    "title": "File:Zinogre icon.png",
+    "url": "https://arknights.wiki.gg/images/Zinogre_icon.png?3aa39b",
+    "wikiSha1": "3aa39b514835798f803943de7cc884f8728d336a",
+    "sha256": "5eef4c2379b968cc1f6818128af088877176e6a3f9418234c718c78420b65e09",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Zubayr.webp": {
+    "title": "File:Zubayr icon.png",
+    "url": "https://arknights.wiki.gg/images/Zubayr_icon.png?ba0a5a",
+    "wikiSha1": "ba0a5ade6a3296e6cfd9af8f95344447627d94a5",
+    "sha256": "5be02935148775b5d67e8698d4c7727f0a3f4c86a9a2c14a3705da0d10eb0f63",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
+  },
+  "npc-icons/Zuo Xuanliao.webp": {
+    "title": "File:Zuo Xuanliao icon.png",
+    "url": "https://arknights.wiki.gg/images/Zuo_Xuanliao_icon.png?787556",
+    "wikiSha1": "787556fae1fdc949ef898be2bcbbcfa29a422495",
+    "sha256": "1e84320cab9112eb4e2c012da834804b10963566a4d124d8999ec325a041157c",
+    "processing": "arknights.wiki.gg NPC icon (180x180) scaled to 180x180 RGBA WebP"
   }
 }

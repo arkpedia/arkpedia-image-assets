@@ -1,0 +1,541 @@
+{
+  "endfield/bosses/Alleikhreos.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0125_fdcentur.png",
+    "sha256": "2a9ce67f2bafcf8e2687813bacd963a742f2b068cb6c41d5e8e2513d6526787e",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/bosses/Blitzcrash Blightshade.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0120_klbear.png",
+    "sha256": "12988a69156b1fc66fe8aca74c6380adaace491670294dc7997971d6db55f5b1",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/bosses/Craghowler.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0114_jzmking.png",
+    "sha256": "7402c296c41d53b32f7277e82773093d45fdc8d6638008e6cc44d1abfe12a074",
+    "processing": "555me/EndfieldAssets (230x249) -> 230x249 WebP"
+  },
+  "endfield/bosses/Fungal King Lvl 999.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0159_mushman.png",
+    "sha256": "85fa822a5107e3776bf97f15e86dddba03914fa8845f0ed4af33503c6168faee",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/bosses/Gloomwald's Rage.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0127_bigents.png",
+    "sha256": "c839b3fe0d8fc22b532e176480e539d043ccf1382f975a3d3e264e1829a8a7be",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/bosses/Marble Aggelomoirai.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0052_palesent.png",
+    "sha256": "0ab760b13e6c148d5a8b51133852eb6d580cf5307dbe61ef4761c90f134754c9",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/bosses/Nefarith.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0078_nefarp1.png",
+    "sha256": "2a3d9878521df03f22230905d1b67a7b02fc0710227882393fd228f78f1b3d1e",
+    "processing": "555me/EndfieldAssets (254x252) -> 254x252 WebP"
+  },
+  "endfield/bosses/Rhodagn.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0051_rodin.png",
+    "sha256": "0566122a63050a2aa110c163554de498fdba7064d3d3c2d39d5343773e74c896",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/bosses/Ruan Yi.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0081_ruanyi.png",
+    "sha256": "8276ac341b790fc9a59ff87e44f8f295f6efcf3d83ef184d951d52af9c021105",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/bosses/Si.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0134_jsspsi.png",
+    "sha256": "79670ddc0e7fdd1d5e6c42996af3960c4c1947a9f117db963db83b85b2b3135a",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/bosses/Triaggelos.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/monstericonbig/eny_0045_agtrinit.png",
+    "sha256": "acee28103725f1cdc46c0183d0d3213f94454cc1673359be9b92aefcf4cb2415",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/character-stories/Argent Flow.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_ymh_01.png",
+    "sha256": "5fc2a631c908eb024f70a00e6bb5d4c9ba0ba6897ef418a98ffa7097b4e119fc",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/character-stories/Camille.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_kamiu_01.png",
+    "sha256": "bb247fe15711387e57bb0a51da9256a2980e5e27b3ce6c3ac90cd0dd80555583",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/character-stories/Gilberta.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_aglina_01.png",
+    "sha256": "37f36c6e0b39a133cda04319f4953ed0910f1ba8043ab4c7d28a589bf76e2493",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/character-stories/Kay.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_sweetpie.png",
+    "sha256": "c1606efa7ac6d99df59629e1c47c82a520cd6df97495b26ec834ff2ee0c8a8e4",
+    "processing": "555me/EndfieldAssets (2048x1260) -> 1200x738 WebP"
+  },
+  "endfield/character-stories/Laevatain.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_laevat_01.png",
+    "sha256": "447923b7f668bfe4117c2f0cd8893e704dbb0d13060cc41ca2da3930ef6da5b7",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/character-stories/Liino.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_lino_01.png",
+    "sha256": "5102a81dc0adc1bc307a6ba6307d25a51bd517b9ac5a28b6c68c9cb1362e8ab1",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/character-stories/Mi Fu.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_mifu_01.png",
+    "sha256": "d3bf92f39fa2782d939f054a1bc297d2ab133f4bef9e4b0d3b4474d8111b356d",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/character-stories/Rossi.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_wulfa_01.png",
+    "sha256": "fe639420ad302235bc095b957709e2d5ac8ba7f33934f7dd894069c925b00367",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/character-stories/Typhoeus.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_typhoea_01.png",
+    "sha256": "7e00dec4a00c5ccd10cac8fe9aa6181d94e0b3550ea986a9d523bc77f7b1747a",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/character-stories/Wulfgard.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_wolfgd_01.png",
+    "sha256": "38752e08729fc1bd8e1ded3d6442f38329f2f033b14b451abf05b429992d3d7c",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/character-stories/Yvonne.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_yvonne_01.png",
+    "sha256": "d05723d71d9d6447a7599e4fcbbcde263e04c1d3a319f58966180e229061e5d3",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/gamemodes/AIC Factory.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_factory_map01_1.png",
+    "sha256": "6a720fed8a6b2c3c488e06b18f6db36d1dd02454bbf888aa353e4cef97fcbedf",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/gamemodes/Contingency Contract.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_contract_1_01.png",
+    "sha256": "aa98c5f24952d57b3e206022c518ceee4effd7caaf1e9bd3194d015ac883ca58",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/gamemodes/Etchspace Salvage.webp": {
+    "title": "File:Etchspace Salvage banner.png",
+    "url": "https://endfield.wiki.gg/images/Etchspace_Salvage_banner.png?a6cd5e",
+    "wikiSha1": "a6cd5e31fc4274198d8c4651577a2607e4654349",
+    "sha256": "1b7950a7f5d44e2dcd99c3eb19a4b23798d5efa52ec5122d31712700f4cd57df",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Racing Dungeon.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_racingdungeon.png",
+    "sha256": "d1ef6d7f7f60ed444cce0ac8a67463768603e7458b4bfca6c4cdd86e49d35ee9",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/gamemodes/Season Tower.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_seasontower.png",
+    "sha256": "55b167b240a8a6300b6f89921bc5f45b2543312d0e425c968d2c694f8c53627f",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/gamemodes/Trial of Swordmancy.webp": {
+    "title": "File:Trial of Swordmancy banner.png",
+    "url": "https://endfield.wiki.gg/images/Trial_of_Swordmancy_banner.png?3e9669",
+    "wikiSha1": "3e96696c6ae0f016502d1837e6aa9b118151bb86",
+    "sha256": "fa964b1de23f9e38d4db82d0f9a967995ecc6617a9e0604b6ee0d0a347716e61",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Umbral Monument.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_bg_highdifficulty.png",
+    "sha256": "b52b87fb937eda06a8b6f5520063942951788bf599d65c72a8faf3a1b00ce913",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Dijiang.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dijiang_1.png",
+    "sha256": "81cc3ecd725d55eb0d23cb97b82c0894c6524a6ff37c52bca2fbff664941d892",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Jingyu Valley.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv001_1.png",
+    "sha256": "2908e990b660d733bc67a083a27b30073f6aade03ae94fd6efc922c9e8fc1ca3",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Marker Stone.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv004_1.png",
+    "sha256": "3a1dbdf17db66709ce6d3296ee20434c5b500999ccb086ad70d50f8848476c3f",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/North Wuling Exclusion Zone.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv008_1.png",
+    "sha256": "634dadbf6d62220a1641019ad1fd640722ebc4d69b7eb543fe472f9d9dae877e",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Old Dam.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv011_1.png",
+    "sha256": "b46ba80c977e616d7e39df18881d7ba5fbb035b05d65ab698a76874b3b908d3a",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Origin Lodespring.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv006_1.png",
+    "sha256": "3fdd8be6b63ba449c1d1a181505faa0483bce4bfd27aa112a80665b70339856a",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Originium Science Park.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv005_1.png",
+    "sha256": "915bc24617a6bd0d2036e3fad105aeb0311a06c69864607fa7c1830d4d20b125",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Power Plateau.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv007_1.png",
+    "sha256": "d6d58bdd6c3139402150eeaa4e6b7b8644fc5ee3b56b70033c406a16ce8d3bc5",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Qingbo Stockade.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv003_1.png",
+    "sha256": "1ccc42d8dfbc48851ab16e4dfc64b183bdc36864a668bf6d87ae2ffb15ab2d8c",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Si's Painting.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv010_1.png",
+    "sha256": "650b8ccc35eb1718184139ef9c040c235b27037df7ed6cc90401f96e8662683b",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Snowy Forest.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv009_1.png",
+    "sha256": "429f048f44fc51ee7465a13affa1bea94fab47b25de065f14c8927f348c3d147",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Suiming.webp": {
+    "title": "File:Suiming.png",
+    "url": "https://endfield.wiki.gg/images/Suiming.png?78b223",
+    "wikiSha1": "78b2236d036c213816b0d3564c6b909cc8139cec",
+    "sha256": "0f9e321fa15264e3e8dcb0b4d8416c48972e176d4d7d174755f1d6c6fbcda0fa",
+    "processing": "endfield.wiki.gg (2640x1920) -> 1200x873 WebP"
+  },
+  "endfield/maps/Sword Vault Dale.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv006_1.png",
+    "sha256": "a7d11cb4788b07e22d6810e08ca59fee60d15364163917cada0f9e95c560647b",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Test Area.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv005_1.png",
+    "sha256": "bdf614872e9173fc0cca86f8549c55f3b90a06be95b4a7e8100e9380ba915baa",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/The Hub.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv001_1.png",
+    "sha256": "9b2250cb3941d695c558e05bbbb00ccbd9285f347b0cbf00903da768f2c76876",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/The Quarry.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv003_1.png",
+    "sha256": "3418e95ed4b78d5042562f7fa213b6218bc53fa4cf1b88f07731d4956f6f8f82",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Valley Pass.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv002_1.png",
+    "sha256": "c2b2cb1ecabedf2043a7636f306c42c6e94e17508ac6b69487392a1d1d2f40d0",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Wuling City.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv002_1.png",
+    "sha256": "a849baa3f3c62cb54bb60f49a4e8d0cc48a2af01df4e2d568ecc0b63dd573fbf",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/maps/Yinglung Pass.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv007_1.png",
+    "sha256": "8639d5438419369a61e936d160b7d3b55d3c29adc3014570168003bbbb6ce382",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/operators/Akekuri.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0019_karin.png",
+    "sha256": "f063a5a886b1eb929258f78264cc78e2c02c3ddc95cd9c0767d670e05ee9c470",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Alesh.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0024_deepfin.png",
+    "sha256": "856d227a831434270a6e498516e204dfae042b6ea8f199e462123cd3cbaf7b7a",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Antal.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0023_antal.png",
+    "sha256": "dbdde659c6993417299c1b9204da22b6b913a2ca34a3fbe9f09d8863ca2b9c04",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Arcane.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0032_lizhiyan.png",
+    "sha256": "d7b34a8b6f7a58a8ca68404292a189bfcef4928fc7210b7ec16c5262e37e25ef",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Arclight.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0007_ikut.png",
+    "sha256": "49c48ed54d46e3b1da4ecd3104d9bda41ebfea30b2b6e6eb9540d9dad6afda46",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Ardelia.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0025_ardelia.png",
+    "sha256": "13102491fddbf2cfe1ac12d49552c2b361e8b65c832de372df803791b06fcd08",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Argent Flow.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0037_minghe.png",
+    "sha256": "fdfac2b24c046ebaeff4ac53bc49e7915766b62e2df0f6b91b810d20431b5e38",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Avywenna.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0012_avywen.png",
+    "sha256": "96518857e2ac6bb8a6d29dd9a75936cf9163afdb6bed8c4f223034531a70f4b0",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Camille.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0033_camille.png",
+    "sha256": "0aa642eb21a6091f21b3d03011fa538eaa8e8440564f2451a076a3d9e0116598",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Catcher.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0020_meurs.png",
+    "sha256": "c75011749e47b0503c45d51d91fb2f20caac899369495a14574e3c8803ccc62b",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Chen Qianyu.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0005_chen.png",
+    "sha256": "04f9b61c2c5056cab2df3b2b0fca4ce936062a41fd1351d52eb292baf5f114f5",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Da Pan.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0018_dapan.png",
+    "sha256": "648381ef4cc3a8b0f9a4127c8f41a476833aeaa5cf33baa5db29a4efa087c317",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Ember.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0009_azrila.png",
+    "sha256": "6efd92a8faf3f6c6078964ecd5c39b30e7ef11d7dd63154f5e2352af796cf334",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Endministrator (Female).webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0003_endminf.png",
+    "sha256": "0ec9547d862f326a6c89151a7c4c8a272c53fcaf587a6d2cd0ecdc33b2161810",
+    "processing": "555me/EndfieldAssets (150x206) -> 150x206 WebP"
+  },
+  "endfield/operators/Endministrator (Male).webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0002_endminm.png",
+    "sha256": "56404debaf0fb2bd8b1d3ba7157802974be584d9e99edd9a465569319c59145b",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Estella.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0021_whiten.png",
+    "sha256": "77e79c687d3385d2af09c10b98d86914560017d7ef9920da49e09028991a92e3",
+    "processing": "555me/EndfieldAssets (150x209) -> 150x209 WebP"
+  },
+  "endfield/operators/Fluorite.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0022_bounda.png",
+    "sha256": "b36ee0d69c723035e8bdb4ba58fdfdc16e3ee67efc483b2525a1bd3f4cc3efea",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Gilberta.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0013_aglina.png",
+    "sha256": "ce2aa8b1674515a98ebddcc032a3e46223ba3246d4dfc72e2ad5b07d26309915",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Kay.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0040_sweetpie.png",
+    "sha256": "57fe47523c5c82304e6e19807823f7880c590dc31c21c3a02b1af60e9ce0cdf4",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Laevatain.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0016_laevat.png",
+    "sha256": "fe7b83e6b428b40514e73f9c23aa66152ce2d4589dd800ed6053dcc666147e05",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Last Rite.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0026_lastrite.png",
+    "sha256": "494296b99e81efc0f9f19f809f0d7eed3e00c9c89aa9e225da878fc8e79c048b",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Lifeng.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0015_lifeng.png",
+    "sha256": "e3d1c64e707bae80867b5b5eaa452349326e28b08c939e112ec7d8d9d8b4d54a",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Liino.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0035_liino.png",
+    "sha256": "bd2ab4b7527a3fe255b72acee7328f6e1dff416ed46c2b429614456ab745689a",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Mi Fu.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0031_mifu.png",
+    "sha256": "462a6da5d3f07c96db716cc45a499b5a61650d67e37374b2bc6278f89277bb83",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Perlica.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0004_pelica.png",
+    "sha256": "33575b25b5988088a396edfebd3fbbb41b6991eceda3c71c0ae266b482b4b85a",
+    "processing": "555me/EndfieldAssets (150x208) -> 150x208 WebP"
+  },
+  "endfield/operators/Pogranichnik.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0029_pograni.png",
+    "sha256": "0cef8ae44394961ed084598b24b57f05c0e43c98ef110812c391fbda4bd09a6c",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Purrchena.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0038_purrche.png",
+    "sha256": "626e4d1a7b1a5cadd65953cdf3273dfd7c543dedd3091a83f85abe48f2fb9174",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Rossi.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0028_wulfa.png",
+    "sha256": "4dbeac5fd074f77a5facaa21d53feff30cd9d575dd4105f177f0cd24d67f31ec",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Si.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0036_jsspsi.png",
+    "sha256": "aad183afdd7b38d98ad6ef9ba3b63a7d9654d375a40cdf3d8649e5f5f4e0ac66",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Snowshine.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0014_aurora.png",
+    "sha256": "f4c051d6c568be19877b587894ae26cb8ec7b474b72e83cc0cbdf92c16eed38d",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Tangtang.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0027_tangtang.png",
+    "sha256": "e19394f97b319700b87c114f3bb1ef293ecc2770cf2914e522794b39392cb95d",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Typhoeus.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0034_typhoea.png",
+    "sha256": "b9ee7e2d879f96574b88f77927e49934abb3f61d41b6560cab57c651220b21ee",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Wulfgard.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0006_wolfgd.png",
+    "sha256": "7caecd110d275ca3a456dccf76caa4021df61bc2c014fab14f7c9c935b3ecf22",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Xaihi.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0011_seraph.png",
+    "sha256": "915cc1d9c6b52f2d31d48ceb522624189cb222da4f8e74099f4b5d618a64a17c",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Yvonne.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0017_yvonne.png",
+    "sha256": "2bea83e8a3c332ff79539d4544ee77b32a52d7dd5897276b11f3ec5581cda7f9",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/operators/Zhuang Fangyi.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0030_zhuangfy.png",
+    "sha256": "2eecd1e4471a32637115faca9afd0477c7b052c543f06047b7eebdef67dc98be",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
+  "endfield/patches/1.0-zeroth-directive.webp": {
+    "title": "File:Zeroth Directive version.png",
+    "url": "https://endfield.wiki.gg/images/Zeroth_Directive_version.png?831cfc",
+    "wikiSha1": "831cfc410abab8f7393edbed269e9c6fd404f34b",
+    "sha256": "3c2c0fa4ad178e4a42b25d1445de4b479b9bba58208b0e0b4d4849b080940f2b",
+    "processing": "endfield.wiki.gg (2780x1795) -> 1200x775 WebP"
+  },
+  "endfield/patches/1.1-old-deep-water-dies.webp": {
+    "title": "File:Old Deep Water Dies, by Rising Tide It is Denied version.png",
+    "url": "https://endfield.wiki.gg/images/Old_Deep_Water_Dies%2C_by_Rising_Tide_It_is_Denied_version.png?4cb4cc",
+    "wikiSha1": "04cb4cc1a760091e2c1524b1fc2184acb74ce7a3",
+    "sha256": "17c329000931134594d2d79989e6a60aa470f2c2e2db705bbabbd5cc930b9ddf",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1200x675 WebP"
+  },
+  "endfield/patches/1.2-at-the-wake-of-spring.webp": {
+    "title": "File:At the Wake of Spring version.png",
+    "url": "https://endfield.wiki.gg/images/At_the_Wake_of_Spring_version.png?1be156",
+    "wikiSha1": "1be15652e0e1afd845fc3e4db507ada17c9cda7c",
+    "sha256": "7feba24d6d5e356a4e6eeaa97c9fb5ad3d6bcbb5e62a81a06fc1c64b29824c89",
+    "processing": "endfield.wiki.gg (3840x2160) -> 1200x675 WebP"
+  },
+  "endfield/patches/1.3-sketches-of-lost-heirlooms.webp": {
+    "title": "File:Sketches of Lost Heirlooms version.png",
+    "url": "https://endfield.wiki.gg/images/Sketches_of_Lost_Heirlooms_version.png?7acb19",
+    "wikiSha1": "7acb19387423dc64c8eea3950e814e724d49ea6a",
+    "sha256": "a1a55da4b1fdeb88ae8137fb856e4c2f97db760f16017c49e61248d8fbfff7df",
+    "processing": "endfield.wiki.gg (3840x2160) -> 1200x675 WebP"
+  },
+  "endfield/patches/1.4-homecoming.webp": {
+    "title": "File:Homecoming version.png",
+    "url": "https://endfield.wiki.gg/images/Homecoming_version.png?f9a9d8",
+    "wikiSha1": "f9a9d83cb5ba541666f6af1fe483206aacf59323",
+    "sha256": "357551109a1870f61a0c1bd229a40735eb8f6c340fdf5f1d71bb16457646d917",
+    "processing": "endfield.wiki.gg (3840x2160) -> 1200x675 WebP"
+  },
+  "endfield/patches/1.5-dreamscape-of-wind-and-snow.webp": {
+    "title": "File:Dreamscape of Wind and Snow version.png",
+    "url": "https://endfield.wiki.gg/images/Dreamscape_of_Wind_and_Snow_version.png?5b76cc",
+    "wikiSha1": "5b76cc4cafe4a672f03a66e30ccd87be3a1dd1ab",
+    "sha256": "e9b0b52bc592aa82ec2927e27214a3a5cde6fa2625641df7dc45aefab73ef0db",
+    "processing": "endfield.wiki.gg (3840x2160) -> 1200x675 WebP"
+  },
+  "endfield/patches/1.6-sanctuary-of-ink.webp": {
+    "title": "File:Sanctuary of Ink version.png",
+    "url": "https://endfield.wiki.gg/images/Sanctuary_of_Ink_version.png?3b09fc",
+    "wikiSha1": "3b09fc71d05c155f48f707b7a62b0098cfdec50e",
+    "sha256": "f94e807a89872c46af5fd8dc29d2791afc55323f9dd62898e5e21e60ce628abf",
+    "processing": "endfield.wiki.gg (3840x2160) -> 1200x675 WebP"
+  },
+  "endfield/patches/1.7-meeting-you-in-the-world-o-shrooms.webp": {
+    "title": "File:Meeting You in the World o'Shrooms version.png",
+    "url": "https://endfield.wiki.gg/images/Meeting_You_in_the_World_o%27Shrooms_version.png?b81402",
+    "wikiSha1": "b81402c760f4cf13a02aadd9133c7693b5cb848c",
+    "sha256": "ffb8d3ca692777aa72d375d84ca98a0f85fc73103196a5c194d2d0132abb461a",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1200x675 WebP"
+  },
+  "endfield/stories/1.0-valley-iv.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map01_lv001_1.png",
+    "sha256": "9b2250cb3941d695c558e05bbbb00ccbd9285f347b0cbf00903da768f2c76876",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/stories/1.0-wuling.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv002_2.png",
+    "sha256": "635b640459a792bf93f726273a566961c06bbf591e4cd52d623bb1bf157263f1",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/stories/1.1-qingbo-stockade.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv003_1.png",
+    "sha256": "1ccc42d8dfbc48851ab16e4dfc64b183bdc36864a668bf6d87ae2ffb15ab2d8c",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/stories/1.2-marker-stone.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv004_1.png",
+    "sha256": "3a1dbdf17db66709ce6d3296ee20434c5b500999ccb086ad70d50f8848476c3f",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/stories/1.2-test-area.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv005_1.png",
+    "sha256": "bdf614872e9173fc0cca86f8549c55f3b90a06be95b4a7e8100e9380ba915baa",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/stories/1.3-sword-vault-dale.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv006_1.png",
+    "sha256": "a7d11cb4788b07e22d6810e08ca59fee60d15364163917cada0f9e95c560647b",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/stories/1.4-yinglung-pass-north-wuling.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv007_1.png",
+    "sha256": "8639d5438419369a61e936d160b7d3b55d3c29adc3014570168003bbbb6ce382",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/stories/1.5-snowy-forest.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv009_1.png",
+    "sha256": "429f048f44fc51ee7465a13affa1bea94fab47b25de065f14c8927f348c3d147",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/stories/1.5-suiming.webp": {
+    "title": "File:Suiming.png",
+    "url": "https://endfield.wiki.gg/images/Suiming.png?78b223",
+    "wikiSha1": "78b2236d036c213816b0d3564c6b909cc8139cec",
+    "sha256": "0f9e321fa15264e3e8dcb0b4d8416c48972e176d4d7d174755f1d6c6fbcda0fa",
+    "processing": "endfield.wiki.gg (2640x1920) -> 1200x873 WebP"
+  },
+  "endfield/stories/1.6-sis-painting.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv010_1.png",
+    "sha256": "650b8ccc35eb1718184139ef9c040c235b27037df7ed6cc90401f96e8662683b",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  },
+  "endfield/stories/1.7-old-dam.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_map02_lv011_2.png",
+    "sha256": "99cf1ae08da6613f1192c6ffac38e6625366751eaef795756799a15e97bcfbbc",
+    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+  }
+}
