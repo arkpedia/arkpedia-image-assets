@@ -27431,6 +27431,11 @@
       "sourcePath": "item/p_char_4241_renatu.png",
       "sourceBlob": "dda34f6c17c5c3ddd4ee9f618db1757b0e52b143",
       "maxWidth": 183
+    },
+    "five-star-icons/Skybox - 探天.webp": {
+      "sourcePath": "avatar/char_4213_skybx_epoque#62.png",
+      "sourceBlob": "247c7c4a4f736fff17d828225fb5ac8c587a9a4a",
+      "maxWidth": 180
     }
   },
   "namingSource": {
