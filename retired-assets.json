@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "paths": {
+    "endfield/gamemodes/Racing Dungeon.webp": {
+      "reason": "Internal datamine folder name (racingdungeon) with no official EN gamemode title or banner"
+    },
+    "endfield/gamemodes/Season Tower.webp": {
+      "reason": "Internal datamine name (seasontower); replaced by official EN mode name endfield/gamemodes/Echoes of War.webp"
+    },
     "headhunting-banner-images/Joint Operation 22.webp": {
       "reason": "CN art (Chinese text, CN's dates and operators); the site shows nothing of CN's for Joint Operations until Global carries them",
       "removed": "#32"

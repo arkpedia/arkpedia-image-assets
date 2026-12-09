@@ -55,59 +55,81 @@
     "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
   },
   "endfield/character-stories/Argent Flow.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_ymh_01.png",
-    "sha256": "5fc2a631c908eb024f70a00e6bb5d4c9ba0ba6897ef418a98ffa7097b4e119fc",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Argent Flow Banner.png",
+    "url": "https://endfield.wiki.gg/images/Argent_Flow_Banner.png?f95b5d",
+    "wikiSha1": "f95b5daf53e8c9951ce0b1f4961a74d508ac9eba",
+    "sha256": "f75524764de59813cba8466405d063adfd884469b75607de03b5f2722af88571",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Camille.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_kamiu_01.png",
-    "sha256": "bb247fe15711387e57bb0a51da9256a2980e5e27b3ce6c3ac90cd0dd80555583",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Camille Banner.png",
+    "url": "https://endfield.wiki.gg/images/Camille_Banner.png?dbc33c",
+    "wikiSha1": "dbc33c2cb9de0301300856f1298d2e24c3c52a6e",
+    "sha256": "67ceb2901dace7d32bbb70d98865fb56f750d5cdf48fae9f5342fafe249239dd",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Gilberta.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_aglina_01.png",
-    "sha256": "37f36c6e0b39a133cda04319f4953ed0910f1ba8043ab4c7d28a589bf76e2493",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Gilberta Banner.png",
+    "url": "https://endfield.wiki.gg/images/Gilberta_Banner.png?7b7fb6",
+    "wikiSha1": "7b7fb6d10456030ff5f31d6b8f74e1c3abc44755",
+    "sha256": "3e7825512d600f42c74e41c478c3e650c5457e9e20cda4365841a8489530a687",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Kay.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_sweetpie.png",
-    "sha256": "c1606efa7ac6d99df59629e1c47c82a520cd6df97495b26ec834ff2ee0c8a8e4",
-    "processing": "555me/EndfieldAssets (2048x1260) -> 1200x738 WebP"
+    "title": "File:Kay Banner.png",
+    "url": "https://endfield.wiki.gg/images/Kay_Banner.png?3c812b",
+    "wikiSha1": "3c812b67cb3c426b4bb04d34f121216645f267cd",
+    "sha256": "99050fec1111efa01ca51c3114ffbdb8ea293f901154eba09f176917e5a1eef4",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Laevatain.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_laevat_01.png",
-    "sha256": "447923b7f668bfe4117c2f0cd8893e704dbb0d13060cc41ca2da3930ef6da5b7",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Laevatain Banner.png",
+    "url": "https://endfield.wiki.gg/images/Laevatain_Banner.png?fb387c",
+    "wikiSha1": "fb387c6498ce0437bcdd7994be8901900da2041c",
+    "sha256": "b92f4c4873d255d2e5a169c2786f3d7ba69b100727beb85d5945324e8df9b81c",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Liino.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_lino_01.png",
-    "sha256": "5102a81dc0adc1bc307a6ba6307d25a51bd517b9ac5a28b6c68c9cb1362e8ab1",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Liino Banner.png",
+    "url": "https://endfield.wiki.gg/images/Liino_Banner.png?2b2f4d",
+    "wikiSha1": "2b2f4d7e193dbe5a9fbbee6f3da8b5051615c94b",
+    "sha256": "8c4ed6410026d5b4c278b81f45486f492e53735dc66e055d80827abb79380771",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Mi Fu.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_mifu_01.png",
-    "sha256": "d3bf92f39fa2782d939f054a1bc297d2ab133f4bef9e4b0d3b4474d8111b356d",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Mi Fu Banner.png",
+    "url": "https://endfield.wiki.gg/images/Mi_Fu_Banner.png?487dff",
+    "wikiSha1": "487dffb27c1c05a2943841ac3b347aa436e8aa83",
+    "sha256": "f4dfcb4a8420c5beaf41ff50d923879a9b6a2bbbcb3907de8f547f09c2548c11",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Rossi.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_wulfa_01.png",
-    "sha256": "fe639420ad302235bc095b957709e2d5ac8ba7f33934f7dd894069c925b00367",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Rossi Banner.png",
+    "url": "https://endfield.wiki.gg/images/Rossi_Banner.png?5ba997",
+    "wikiSha1": "5ba997bffb65139ed652e4cda241e2771607636d",
+    "sha256": "130c724eb1875ab5b3d00aff3829aac68df3a962963e9d9bb16ae5d9effb5661",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Typhoeus.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_typhoea_01.png",
-    "sha256": "7e00dec4a00c5ccd10cac8fe9aa6181d94e0b3550ea986a9d523bc77f7b1747a",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Typhoeus Banner.png",
+    "url": "https://endfield.wiki.gg/images/Typhoeus_Banner.png?47a26c",
+    "wikiSha1": "047a26c95e7424bdcc1f8b22e68b2647018aac65",
+    "sha256": "02e9dd6e6ac188d67d37e51f7757a98a55acda0a61960994475d6d5a77361022",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Wulfgard.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_wolfgd_01.png",
-    "sha256": "38752e08729fc1bd8e1ded3d6442f38329f2f033b14b451abf05b429992d3d7c",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Wulfgard Banner.png",
+    "url": "https://endfield.wiki.gg/images/Wulfgard_Banner.png?701777",
+    "wikiSha1": "7017772b1ef9434ce9485c7f077a8959932df1e3",
+    "sha256": "c99a97ce9998460a4490a7973f505cd43c74b8820e35c379b988bce9468d702d",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/character-stories/Yvonne.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_yvonne_01.png",
-    "sha256": "d05723d71d9d6447a7599e4fcbbcde263e04c1d3a319f58966180e229061e5d3",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Yvonne Banner.png",
+    "url": "https://endfield.wiki.gg/images/Yvonne_Banner.png?2e0d1f",
+    "wikiSha1": "2e0d1fbe867acd36cc50a564f97dd2e218c471b5",
+    "sha256": "0923d84a4ad39fb03eb32d431bc098c0ba4c496732ac3b7671728d60fbcc527d",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
   "endfield/gamemodes/AIC Factory.webp": {
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_factory_map01_1.png",
@@ -115,9 +137,18 @@
     "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
   },
   "endfield/gamemodes/Contingency Contract.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_contract_1_01.png",
-    "sha256": "aa98c5f24952d57b3e206022c518ceee4effd7caaf1e9bd3194d015ac883ca58",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Contingency Contract Re-Ignition Experimental Operation event big.png",
+    "url": "https://endfield.wiki.gg/images/Contingency_Contract_Re-Ignition_Experimental_Operation_event_big.png?b8138a",
+    "wikiSha1": "b8138a49e8e93d3883fc011cfdcfba5701a3ca85",
+    "sha256": "70e9ee08b7a408e8663e91cbaaf5232274260ca53877476a33747042a32c0cd8",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Echoes of War.webp": {
+    "title": "File:Echoes of War banner.png",
+    "url": "https://endfield.wiki.gg/images/Echoes_of_War_banner.png?54385e",
+    "wikiSha1": "54385eb338c09ff8f7c2b177b1942ecb8f6cb9a4",
+    "sha256": "81c9be85bba8c1c3703990b9da7dfb03f0e9c950c9a3ccb8ccb4583a0f14921f",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
   },
   "endfield/gamemodes/Etchspace Salvage.webp": {
     "title": "File:Etchspace Salvage banner.png",
@@ -125,16 +156,6 @@
     "wikiSha1": "a6cd5e31fc4274198d8c4651577a2607e4654349",
     "sha256": "1b7950a7f5d44e2dcd99c3eb19a4b23798d5efa52ec5122d31712700f4cd57df",
     "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
-  },
-  "endfield/gamemodes/Racing Dungeon.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_racingdungeon.png",
-    "sha256": "d1ef6d7f7f60ed444cce0ac8a67463768603e7458b4bfca6c4cdd86e49d35ee9",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
-  },
-  "endfield/gamemodes/Season Tower.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dung_seasontower.png",
-    "sha256": "55b167b240a8a6300b6f89921bc5f45b2543312d0e425c968d2c694f8c53627f",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
   },
   "endfield/gamemodes/Trial of Swordmancy.webp": {
     "title": "File:Trial of Swordmancy banner.png",
@@ -144,9 +165,11 @@
     "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
   },
   "endfield/gamemodes/Umbral Monument.webp": {
-    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_bg_highdifficulty.png",
-    "sha256": "b52b87fb937eda06a8b6f5520063942951788bf599d65c72a8faf3a1b00ce913",
-    "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
+    "title": "File:Umbral Monument banner.png",
+    "url": "https://endfield.wiki.gg/images/Umbral_Monument_banner.png?8e8978",
+    "wikiSha1": "8e8978270baf78f28738c27f6cc34a9b696658b0",
+    "sha256": "24296b76926ffd18e40d8b60633049244ce5e3df45dce5240f74d74244f79cc9",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
   },
   "endfield/maps/Dijiang.webp": {
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dijiang_1.png",
