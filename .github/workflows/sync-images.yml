@@ -249,3 +249,45 @@ jobs:
           git config user.email 'arkpedia-bot@users.noreply.github.com'
           git commit -m 'Sync validated public image assets'
           git push
+  endfield-art:
+    needs: operators
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.ref }}
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            sources
+            .github
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - name: Load Endfield tier-list records
+        run: |
+          git clone --filter=blob:none --no-checkout --depth 1 \
+            https://github.com/arkpedia/arkpedia-data.git "$RUNNER_TEMP/arkpedia-data"
+          git -C "$RUNNER_TEMP/arkpedia-data" sparse-checkout init --no-cone
+          git -C "$RUNNER_TEMP/arkpedia-data" sparse-checkout set /source/data/endfield-tier-list.json
+          git -C "$RUNNER_TEMP/arkpedia-data" checkout
+      - name: Test Endfield asset sync
+        run: python -m unittest discover -s scripts -p 'test_endfield_assets.py'
+      - name: Sync missing Endfield tier-list assets
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/sync_endfield_assets.py --data-file "$RUNNER_TEMP/arkpedia-data/source/data/endfield-tier-list.json" --stage
+      - name: Validate changed media and complete inventory
+        run: python scripts/validate_images.py --staged
+      - name: Publish validated Endfield assets
+        run: |
+          git diff --cached --quiet && exit 0
+          git config user.name 'arkpedia-bot'
+          git config user.email 'arkpedia-bot@users.noreply.github.com'
+          git commit -m 'Sync validated Endfield image assets'
+          git push
