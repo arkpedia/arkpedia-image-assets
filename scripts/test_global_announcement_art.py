@@ -204,5 +204,37 @@ class AnnouncementArtTests(unittest.TestCase):
             self.assertIn('retired-assets.json', git_args)
             self.assertIn(jo22, git_args)
 
+    def test_ccb_event_matches_season_and_battleplan_heading(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            data = root / 'source/data'
+            (data / 'events').mkdir(parents=True)
+            (data / 'official-news/global').mkdir(parents=True)
+            source = 'https://www.arknights.global/news/5299'
+            poster = 'event-poster/Contingency Contract Obliteration.webp'
+            poster_url = 'https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/07/RjWVyiLi.png'
+            (data / 'events/events_2026.json').write_text(json.dumps([{
+                'name': 'Contingency Contract Obliteration',
+                'poster': '/' + poster,
+                'global': {'dateRange': '2026/12/10–2026/12/24', 'timingSource': source},
+            }]))
+            (data / 'headhunting_banners.json').write_text('[]')
+            (data / 'official-news/global/5299.json').write_text(json.dumps({
+                'url': source,
+                'title': 'CONTINGENCY CONTRACT: SEASON #5 BATTLEPLAN OBLITERATION OPEN',
+                'publishTime': 1796698253706,
+                'lines': [
+                    '01 CONTINGENCY CONTRACT: SEASON #5 BATTLEPLAN OBLITERATION OPEN',
+                    'DURATION: December 10, 2026, 08:00 – December 24, 2026, 03:59 (UTC-7)',
+                ],
+                'art': [{'url': poster_url, 'line': 0}],
+            }))
+            found = announcement_images(root, dt.date(2026, 12, 10))
+            self.assertEqual(found, {poster: {
+                'url': poster_url,
+                'sourcePage': source,
+                'title': 'CONTINGENCY CONTRACT: SEASON #5 BATTLEPLAN OBLITERATION OPEN',
+            }})
+
 if __name__ == '__main__':
     unittest.main()

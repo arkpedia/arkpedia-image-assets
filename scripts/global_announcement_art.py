@@ -36,6 +36,10 @@ def heading_match_key(name, kind):
     return key
 
 
+def folded_heading_text(heading):
+    return re.sub(r'contingencycontract(?:season\d+)?(?:operation|battleplan)', 'contingencycontract', folded(heading))
+
+
 def announcement_images(root, today):
     data = data_path(root)
     records = [(b.get('name', ''), b.get('banner_image'), (b.get('global_window') or {}).get('timingSource'), 'banner')
@@ -68,7 +72,7 @@ def announcement_images(root, today):
             if not isinstance(line, int) or not 0 <= line < len(lines):
                 continue
             heading = lines[line]
-            if not re.match(r'^\d{2}\s', heading) or heading_match_key(name, kind) not in folded(heading):
+            if not re.match(r'^\d{2}\s', heading) or heading_match_key(name, kind) not in folded_heading_text(heading):
                 continue
             if kind == 'event' and line != 0 or kind == 'banner' and not re.search(r'HEADHUNTING', heading, re.I):
                 continue
