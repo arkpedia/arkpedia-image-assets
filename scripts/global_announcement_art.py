@@ -29,6 +29,13 @@ def folded(value):
     return ''.join(c for c in unicodedata.normalize('NFKD', value).lower() if c.isalnum())
 
 
+def heading_match_key(name, kind):
+    key = folded(name)
+    if kind == 'banner':
+        return re.sub(r'^(jointoperation|orienteering)\d+$', r'\1', key)
+    return key
+
+
 def announcement_images(root, today):
     data = data_path(root)
     records = [(b.get('name', ''), b.get('banner_image'), (b.get('global_window') or {}).get('timingSource'), 'banner')
@@ -61,7 +68,7 @@ def announcement_images(root, today):
             if not isinstance(line, int) or not 0 <= line < len(lines):
                 continue
             heading = lines[line]
-            if not re.match(r'^\d{2}\s', heading) or folded(name) not in folded(heading):
+            if not re.match(r'^\d{2}\s', heading) or heading_match_key(name, kind) not in folded(heading):
                 continue
             if kind == 'event' and line != 0 or kind == 'banner' and not re.search(r'HEADHUNTING', heading, re.I):
                 continue
