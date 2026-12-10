@@ -150,7 +150,19 @@ def main():
         sources_path.write_text(json.dumps(dict(sorted(sources.items())), ensure_ascii=False, indent=2) + '\n')
         manifest['files'] = dict(sorted(manifest['files'].items()))
         manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, separators=(',', ':')) + '\n')
-        subprocess.run(['git', 'add', '--sparse', '--', 'asset-manifest.json', str(sources_path.relative_to(ROOT)), *changed], cwd=ROOT, check=True)
+        extra_add = []
+        retired_path = ROOT / 'retired-assets.json'
+        if retired_path.exists():
+            retired = json.loads(retired_path.read_text())
+            paths = retired.get('paths') or {}
+            removed = [target for target in changed if target in paths]
+            if removed:
+                for target in removed:
+                    paths.pop(target, None)
+                retired['paths'] = dict(sorted(paths.items()))
+                retired_path.write_text(json.dumps(retired, ensure_ascii=False, indent=2) + '\n')
+                extra_add.append('retired-assets.json')
+        subprocess.run(['git', 'add', '--sparse', '--', 'asset-manifest.json', str(sources_path.relative_to(ROOT)), *extra_add, *changed], cwd=ROOT, check=True)
     report = f'Updated {len(changed)} Global event/banner images; {len(waiting)} EN uploads still unavailable.'
     print(report)
     for name in waiting:

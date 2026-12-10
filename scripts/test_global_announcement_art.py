@@ -158,5 +158,51 @@ class AnnouncementArtTests(unittest.TestCase):
             (data / 'official-news/global/5299.json').write_text(json.dumps(post))
             self.assertEqual(announcement_images(root, day), {})
 
+    def test_official_art_unretires_published_target_and_preserves_other_retired_paths(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            data = root / 'source/data'
+            (data / 'events').mkdir(parents=True)
+            (data / 'official-news/global').mkdir(parents=True)
+            (root / 'sources').mkdir()
+            (root / 'asset-manifest.json').write_text(json.dumps({'files': {}}))
+            jo22 = 'headhunting-banner-images/Joint Operation 22.webp'
+            jo23 = 'headhunting-banner-images/Joint Operation 23.webp'
+            (root / 'retired-assets.json').write_text(json.dumps({
+                'schemaVersion': 1,
+                'paths': {
+                    jo22: {'reason': 'CN art until Global carries it', 'removed': '#32'},
+                    jo23: {'reason': 'CN art until Global carries it', 'removed': '#32'},
+                },
+            }))
+            jo_source = 'https://www.arknights.global/news/5299'
+            (data / 'headhunting_banners.json').write_text(json.dumps([{
+                'name': '[jo] Joint Operation 22',
+                'banner_image': '/' + jo22,
+                'global_date': '2026/12/10–2026/12/24',
+                'global_date_estimated': False,
+                'global_window': {'timingSource': jo_source},
+            }]))
+            (data / 'official-news/global/5299.json').write_text(json.dumps({
+                'url': jo_source,
+                'title': 'CONTINGENCY CONTRACT: SEASON #5 BATTLEPLAN OBLITERATION OPEN',
+                'publishTime': 1796698253706,
+                'lines': ['02 TARGETED OPERATOR HEADHUNTING OPEN: JOINT OPERATION'],
+                'art': [{'url': BASE + 'Puq_FBQm.png', 'line': 0}],
+            }))
+            image = io.BytesIO(); Image.new('RGB', (1560, 500), 'teal').save(image, 'PNG')
+            with patch.object(sync, 'ROOT', root), patch.dict(os.environ, {'ARKPEDIA_DATA_ROOT': str(root)}), \
+                 patch.object(sync.dt, 'date', wraps=dt.date) as date, patch.object(sync, 'fetch', return_value=image.getvalue()), \
+                 patch.object(sync.subprocess, 'run') as git, patch.object(sync.sys, 'argv', ['sync', '--official-only']):
+                date.today.return_value = dt.date(2026, 12, 10)
+                sync.main()
+            retired = json.loads((root / 'retired-assets.json').read_text())
+            self.assertNotIn(jo22, retired['paths'])
+            self.assertIn(jo23, retired['paths'])
+            self.assertTrue((root / jo22).exists())
+            git_args = git.call_args.args[0]
+            self.assertIn('retired-assets.json', git_args)
+            self.assertIn(jo22, git_args)
+
 if __name__ == '__main__':
     unittest.main()
