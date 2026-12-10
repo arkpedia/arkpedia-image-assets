@@ -103,5 +103,60 @@ class AnnouncementArtTests(unittest.TestCase):
             self.assertEqual((root/'asset-manifest.json').read_text(),manifest)
             self.assertFalse((root/POSTER).exists())
 
+    def test_joint_operation_matches_unnumbered_official_heading(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            data = root / 'source/data'
+            (data / 'events').mkdir(parents=True)
+            (data / 'official-news/global').mkdir(parents=True)
+            jo_source = 'https://www.arknights.global/news/5299'
+            jo_target = 'headhunting-banner-images/Joint Operation 22.webp'
+            jo_url = 'https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/07/Puq_FBQm.png'
+            banners = [{
+                'name': '[jo] Joint Operation 22',
+                'banner_image': '/' + jo_target,
+                'global_date': '2026/12/10–2026/12/24',
+                'global_date_estimated': False,
+                'global_window': {'timingSource': jo_source},
+            }]
+            post = {
+                'url': jo_source,
+                'title': 'CONTINGENCY CONTRACT: SEASON #5 BATTLEPLAN OBLITERATION OPEN',
+                'publishTime': 1796698253706,
+                'lines': [
+                    '01 CONTINGENCY CONTRACT: SEASON #5 BATTLEPLAN OBLITERATION OPEN',
+                    'DURATION: December 10, 2026, 08:00 – December 24, 2026, 03:59 (UTC-7)',
+                    'UNLOCK REQUIREMENT: Clear Main Storyline 2-10',
+                    'SEASON DETAILS: Test details',
+                    'Crystallization Sanctuary',
+                    'DURATION: December 10, 2026, 08:00 – December 24, 2026, 03:59 (UTC-7)',
+                    'DETAILS: Test shop',
+                    'MAIN REWARDS: Module Materials',
+                    '02 TARGETED OPERATOR HEADHUNTING OPEN: JOINT OPERATION',
+                    'DURATION: December 10, 2026, 08:00 – December 24, 2026, 03:59 (UTC-7)',
+                ],
+                'art': [
+                    {'url': BASE + 'cc.png', 'line': 0},
+                    {'url': jo_url, 'line': 8},
+                ],
+            }
+            (data / 'headhunting_banners.json').write_text(json.dumps(banners))
+            (data / 'official-news/global/5299.json').write_text(json.dumps(post))
+
+            day = dt.date(2026, 12, 10)
+            found = announcement_images(root, day)
+            self.assertEqual(found, {jo_target: {'url': jo_url, 'sourcePage': jo_source, 'title': post['title']}})
+
+            # Still rejects when estimated or when multiple images sit on that heading line.
+            banners[0]['global_date_estimated'] = True
+            (data / 'headhunting_banners.json').write_text(json.dumps(banners))
+            self.assertEqual(announcement_images(root, day), {})
+
+            banners[0]['global_date_estimated'] = False
+            (data / 'headhunting_banners.json').write_text(json.dumps(banners))
+            post['art'].append({'url': BASE + 'extra.png', 'line': 8})
+            (data / 'official-news/global/5299.json').write_text(json.dumps(post))
+            self.assertEqual(announcement_images(root, day), {})
+
 if __name__ == '__main__':
     unittest.main()
