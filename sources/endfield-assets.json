@@ -136,6 +136,55 @@
     "sha256": "6a720fed8a6b2c3c488e06b18f6db36d1dd02454bbf888aa353e4cef97fcbedf",
     "processing": "555me/EndfieldAssets (2048x1489) -> 1200x872 WebP"
   },
+  "endfield/gamemodes/AIC Support - Chubby Lung Attacks.webp": {
+    "title": "File:AIC Support Chubby Lung Attacks event big.png",
+    "url": "https://endfield.wiki.gg/images/AIC_Support_Chubby_Lung_Attacks_event_big.png?e370fe",
+    "wikiSha1": "e370fea900fbd1659e3863f3c68af5efde702387",
+    "sha256": "8f2f829fa5736f0225efb6a8277fc7b8636e416831724f17c563bfcc24339140",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/AIC Support - Palm-Top Savior.webp": {
+    "title": "File:AIC Support Palm-Top Savior event big.png",
+    "url": "https://endfield.wiki.gg/images/AIC_Support_Palm-Top_Savior_event_big.png?b90a34",
+    "wikiSha1": "b90a34aae8bb62c825a89a72d777199904874805",
+    "sha256": "a63e11479228322b430d75f4c56a832962225ba6d6130f0e0aa203d622d0526a",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Arena of Games.webp": {
+    "title": "File:Arena of Games event big.png",
+    "url": "https://endfield.wiki.gg/images/Arena_of_Games_event_big.png?ed1eec",
+    "wikiSha1": "ed1eec89c45339f77df004f82240f84602a43152",
+    "sha256": "6698333c81303686405408e28ca3915d24108b4ecd7b3a558b3eb6d4a832aaf4",
+    "processing": "endfield.wiki.gg (1456x820) -> 1200x676 WebP"
+  },
+  "endfield/gamemodes/Carly's Fairytale of Wuling.webp": {
+    "title": "File:Carly's Fairytale of Wuling event big.png",
+    "url": "https://endfield.wiki.gg/images/Carly%27s_Fairytale_of_Wuling_event_big.png?b1628a",
+    "wikiSha1": "b1628a93585a5c552133d3c34a0042c643bd6fc8",
+    "sha256": "f9e3d6b76ef213034b58cecd9bfe29fb3c3225519b5d0e3c57171ecaa6e6c42c",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Carly's Fairytale of the Valley.webp": {
+    "title": "File:Carly's Fairytale of the Valley event big.png",
+    "url": "https://endfield.wiki.gg/images/Carly%27s_Fairytale_of_the_Valley_event_big.png?50b35d",
+    "wikiSha1": "50b35deee12e73acf8676322ed89f9f9d7eac23e",
+    "sha256": "cba69a6d05776c94f96155dd57926633e404923a904b82ef3c6e36353fa74985",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Carly's Verdant Anthology.webp": {
+    "title": "File:Carly's Verdant Anthology event big.png",
+    "url": "https://endfield.wiki.gg/images/Carly%27s_Verdant_Anthology_event_big.png?c5483b",
+    "wikiSha1": "c5483b84ff264cf3649d29dd7e193a988601d447",
+    "sha256": "e8e4083602c1eb428c41586f100c032856d4f2df2b33f9488000669760e29f83",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Cleanse and Rinse.webp": {
+    "title": "File:Cleanse and Rinse event big.png",
+    "url": "https://endfield.wiki.gg/images/Cleanse_and_Rinse_event_big.png?c903db",
+    "wikiSha1": "c903dbee28cd5dc7a0ca5fed83e20578fe80d61d",
+    "sha256": "8c87d59f09d9c5199dffab55784c5e0c3cb7c07f45669e7c3dd78106ea1e1826",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1200x675 WebP"
+  },
   "endfield/gamemodes/Contingency Contract.webp": {
     "title": "File:Contingency Contract Re-Ignition Experimental Operation event big.png",
     "url": "https://endfield.wiki.gg/images/Contingency_Contract_Re-Ignition_Experimental_Operation_event_big.png?b8138a",
@@ -143,11 +192,25 @@
     "sha256": "70e9ee08b7a408e8663e91cbaaf5232274260ca53877476a33747042a32c0cd8",
     "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
   },
+  "endfield/gamemodes/Delver of the Cryptic.webp": {
+    "title": "File:Delver of the Cryptic banner.png",
+    "url": "https://endfield.wiki.gg/images/Delver_of_the_Cryptic_banner.png?a25903",
+    "wikiSha1": "a259032cde04a5b9480e98932a6195d2bf91456c",
+    "sha256": "7fad3f2d7163e7c38752de88a921a33f2770e0a93c1539b6910f5be22777c216",
+    "processing": "endfield.wiki.gg (1200x675) -> 1200x675 WebP"
+  },
   "endfield/gamemodes/Echoes of War.webp": {
     "title": "File:Echoes of War banner.png",
     "url": "https://endfield.wiki.gg/images/Echoes_of_War_banner.png?54385e",
     "wikiSha1": "54385eb338c09ff8f7c2b177b1942ecb8f6cb9a4",
     "sha256": "81c9be85bba8c1c3703990b9da7dfb03f0e9c950c9a3ccb8ccb4583a0f14921f",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Etchings of Our Cosmic Dreams.webp": {
+    "title": "File:Etchings of Our Cosmic Dreams event big.png",
+    "url": "https://endfield.wiki.gg/images/Etchings_of_Our_Cosmic_Dreams_event_big.png?76111c",
+    "wikiSha1": "76111c90dd1e2852ff06569e24333b5ef18afa3f",
+    "sha256": "d9267a8b232581dbaff6f3588dfd5eee38560ca7c83f2b4510686fb76c0961e3",
     "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
   },
   "endfield/gamemodes/Etchspace Salvage.webp": {
@@ -157,11 +220,81 @@
     "sha256": "1b7950a7f5d44e2dcd99c3eb19a4b23798d5efa52ec5122d31712700f4cd57df",
     "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
   },
+  "endfield/gamemodes/HEAT RAGE! MEGA ARENA!.webp": {
+    "title": "File:HEAT RAGE! MEGA ARENA! event big.png",
+    "url": "https://endfield.wiki.gg/images/HEAT_RAGE%21_MEGA_ARENA%21_event_big.png?130871",
+    "wikiSha1": "130871b3e4af13d6d2adf2ce043f4b845c432d48",
+    "sha256": "97ff69d1363fd2a2fcfd3022ebb128c79055a0f5f37c8c3e294616fc3dcb82fa",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/New Era for the Myriad Souls.webp": {
+    "title": "File:New Era for the Myriad Souls event big.png",
+    "url": "https://endfield.wiki.gg/images/New_Era_for_the_Myriad_Souls_event_big.png?57c080",
+    "wikiSha1": "057c08004e69670f80520136b08878bccf336fcf",
+    "sha256": "874421fdc9509da110353b41fcf6d1566f9dcc3eb66b9f320be3703da430c2c3",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/OrbiPom! MERGE!.webp": {
+    "title": "File:OrbiPom! MERGE! event big.png",
+    "url": "https://endfield.wiki.gg/images/OrbiPom%21_MERGE%21_event_big.png?7a17b7",
+    "wikiSha1": "7a17b71021941a1dbdbe4508e1189f9fab528fbd",
+    "sha256": "f94bb8cf53d0a0284de1f27893de835c81ffb99a6abd701afc309b610a447ca3",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Party Together.webp": {
+    "title": "File:Party Together Pastry Tower event big.png",
+    "url": "https://endfield.wiki.gg/images/Party_Together_Pastry_Tower_event_big.png?749a96",
+    "wikiSha1": "749a96453b0c5d11f3acb0eb74614743a9867e4d",
+    "sha256": "5859b4183456973db1d4fbe1e065bde09b38975b39c8c9b58ae1b9a3c6c8d370",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Runners' Steeplechase.webp": {
+    "title": "File:Runners' Steeplechase event big.png",
+    "url": "https://endfield.wiki.gg/images/Runners%27_Steeplechase_event_big.png?14a094",
+    "wikiSha1": "14a09466124c5cafbf801e68dee461fcd17de0c5",
+    "sha256": "5f856b07a9d6db9dba12f7ac27108dc30a7493152588719dbc10093f4f2e3a76",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Supply - Exploration Day.webp": {
+    "title": "File:Supply Exploration Day event big.png",
+    "url": "https://endfield.wiki.gg/images/Supply_Exploration_Day_event_big.png?4bc532",
+    "wikiSha1": "4bc5328e8f1769fbbe327329afe3df8e15ad09b4",
+    "sha256": "d90069bc1e3e0362731e82d296118ed04c5dc2282a428efe529c63669ef3c780",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Supply - Wuling Super Chef.webp": {
+    "title": "File:Supply Wuling Super Chef event big.png",
+    "url": "https://endfield.wiki.gg/images/Supply_Wuling_Super_Chef_event_big.png?9d7b53",
+    "wikiSha1": "9d7b53417612016cbe5ce8f2038e097130a3d187",
+    "sha256": "4907b42a7d40585576200037d0d88c5cea77470a17280369a47947747dd1670b",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Survival Training.webp": {
+    "title": "File:Survival Training event big.png",
+    "url": "https://endfield.wiki.gg/images/Survival_Training_event_big.png?da08b7",
+    "wikiSha1": "da08b7f4390b0e68c9f8def4c3c86612d32c58f2",
+    "sha256": "7a0641ee7891f96d14703e21807f6f18b03643e1ac15d575640e2c1e00de349b",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/The Rooted Realm.webp": {
+    "title": "File:The Rooted Realm event big.png",
+    "url": "https://endfield.wiki.gg/images/The_Rooted_Realm_event_big.png?394fc2",
+    "wikiSha1": "394fc2ed43b9c33d4aae8fbe145eb1eeb51f46cb",
+    "sha256": "6b0563e1521b80b48fbfe0c95a90166360152359542a2808d7d502b169552799",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
   "endfield/gamemodes/Trial of Swordmancy.webp": {
     "title": "File:Trial of Swordmancy banner.png",
     "url": "https://endfield.wiki.gg/images/Trial_of_Swordmancy_banner.png?3e9669",
     "wikiSha1": "3e96696c6ae0f016502d1837e6aa9b118151bb86",
     "sha256": "fa964b1de23f9e38d4db82d0f9a967995ecc6617a9e0604b6ee0d0a347716e61",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Trial of the Bow.webp": {
+    "title": "File:Trial of the Bow event big.png",
+    "url": "https://endfield.wiki.gg/images/Trial_of_the_Bow_event_big.png?98614f",
+    "wikiSha1": "98614fa202e426030f6542727c612a07f5644ea5",
+    "sha256": "b3b3076fec1b7850ba211517e1ed3cbc37980cb6a2accabd075de31f35766d4c",
     "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
   },
   "endfield/gamemodes/Umbral Monument.webp": {
@@ -170,6 +303,13 @@
     "wikiSha1": "8e8978270baf78f28738c27f6cc34a9b696658b0",
     "sha256": "24296b76926ffd18e40d8b60633049244ce5e3df45dce5240f74d74244f79cc9",
     "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/gamemodes/Yuanyuan's Blazing Stoves.webp": {
+    "title": "File:Yuanyuan's Blazing Stoves event big.png",
+    "url": "https://endfield.wiki.gg/images/Yuanyuan%27s_Blazing_Stoves_event_big.png?df17fc",
+    "wikiSha1": "df17fcdd401ccea09a9541eb22473aa87ff63386",
+    "sha256": "087c40f1c89b984f7af115c5d7599ab054cd91930fa5a3843b48f63914ff114b",
+    "processing": "endfield.wiki.gg (1456x820) -> 1200x676 WebP"
   },
   "endfield/maps/Dijiang.webp": {
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_dijiang_1.png",
