@@ -9613,5 +9613,15 @@
   "five-star-icons/Skybox - 探天.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/bc93aa6d49aa4303594c4802c9475b3a696f7ae5/avatar/char_4213_skybx_epoque%2362.png",
     "sha256": "8668206d37693d7e8a944d2a8c4e8c0f77d2b5f14a896c4a2405074436720a38"
+  },
+  "content-art/pack-promo-b13fc7e08ae4af3f6d030f6d.webp": {
+    "url": "https://webusstatic.yo-star.com/uy0news/ae/eb636831ff3319330278ae03c723f286.jpg",
+    "sha256": "ab177e206da23cf613907f3ab8da9aced419bc28e5dd43eb23adec186d9634ea",
+    "importer": "pack-art"
+  },
+  "content-art/pack-promo-b597678240ae26b018891c5f.webp": {
+    "url": "https://webusstatic.yo-star.com/uy0news/ae/a8fe4f32ce6949d54563194022f97638.jpg",
+    "sha256": "86c555f6f19e896f6280b3a50f5258c0cca56b27b8eda1ecd05ececbc9afb102",
+    "importer": "pack-art"
   }
 }
