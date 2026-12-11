@@ -9623,5 +9623,30 @@
     "url": "https://webusstatic.yo-star.com/uy0news/ae/a8fe4f32ce6949d54563194022f97638.jpg",
     "sha256": "86c555f6f19e896f6280b3a50f5258c0cca56b27b8eda1ecd05ececbc9afb102",
     "importer": "pack-art"
+  },
+  "content-art/furni_set_elite-cn.webp": {
+    "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/921d292cc6f9d9c202e0d54198baf09e498a0960/assets/dyn/arts/ui/furnithemes/furni_set_elite.png",
+    "sha256": "66605c5a99041b9095778ac360da10f371a59529af13b7db41f19fc642def9e3",
+    "importer": "furniture-art"
+  },
+  "content-art/furni_set_elite-en.webp": {
+    "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/dcb037b1e9750a87965f00297fd060ca0e64763e/assets/dyn/arts/ui/furnithemes/furni_set_elite.png",
+    "sha256": "66605c5a99041b9095778ac360da10f371a59529af13b7db41f19fc642def9e3",
+    "importer": "furniture-art"
+  },
+  "content-art/furni_set_office-cn.webp": {
+    "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/921d292cc6f9d9c202e0d54198baf09e498a0960/assets/dyn/arts/ui/furnithemes/furni_set_office.png",
+    "sha256": "8f2f5fd36fc471afe41ecc0a92355be21662497cbee333f9290579291535af41",
+    "importer": "furniture-art"
+  },
+  "content-art/furni_set_office-en.webp": {
+    "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/dcb037b1e9750a87965f00297fd060ca0e64763e/assets/dyn/arts/ui/furnithemes/furni_set_office.png",
+    "sha256": "8f2f5fd36fc471afe41ecc0a92355be21662497cbee333f9290579291535af41",
+    "importer": "furniture-art"
+  },
+  "material-icons/Obliteration Banner.webp": {
+    "url": "https://torappu.prts.wiki/assets/furniture/furni_contract2_s5_01.png",
+    "sha256": "b77c8d413ad4c80f0eb504ed81866ade34af128d4bbe9b3c0d108a490e9c4364",
+    "importer": "reward-icons"
   }
 }
