@@ -59,6 +59,16 @@
       "bytes": 1714828
     }
   },
+  "regional-board-art/jp/48987f299cfd7d97fecdf6b6b79a34c72554e4ce.webp": {
+    "server": "jp",
+    "subject": "[jo] Joint Operation 22",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261207/ec6c39267b19f8dca8a4fe4f5b6ef1bf.png",
+    "sha1": "48987f299cfd7d97fecdf6b6b79a34c72554e4ce",
+    "downloaded": {
+      "sha1": "54588f6fef077911b10842707d4aaedb4c46860f",
+      "bytes": 2244632
+    }
+  },
   "regional-board-art/jp/50e8551e8d6857bf1a0ea6ae3d0dd99a95df9f9e.webp": {
     "server": "jp",
     "subject": "Standard Pool #177 (Global)",
@@ -177,6 +187,16 @@
     "downloaded": {
       "sha1": "c0516bf108fdb7973a88108892b5732bba00d1b0",
       "bytes": 1262777
+    }
+  },
+  "regional-board-art/kr/333f92627fa6ab8283cd390296d4433e2e089271.webp": {
+    "server": "kr",
+    "subject": "[jo] Joint Operation 22",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261209/228887c2ddf60761e2d071d1197324ea.jpg",
+    "sha1": "333f92627fa6ab8283cd390296d4433e2e089271",
+    "downloaded": {
+      "sha1": "18408e0ba8f2f594af60adeaa02692909059f977",
+      "bytes": 1284055
     }
   },
   "regional-board-art/kr/45cab51d0f62d88986ba3dad646e73a131b7d3d6.webp": {
