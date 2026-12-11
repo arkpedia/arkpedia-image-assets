@@ -27,8 +27,8 @@
       "sourceBlob": "01dfbf1c38c922099306bf36479198a279f5461d"
     },
     "content-art/contingency-contract/mapareabg/map_columbia_mobileplotstreet.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/mapareabg/map_columbia_mobileplotstreet.png",
       "sourceBlob": "541617171e4c13b53682e98a622c32ed5191d40a"
     },
@@ -87,8 +87,8 @@
       "sourceBlob": "1afde3f5b7b8e43c4fb99e58a7e8f33c3a53a8e1"
     },
     "content-art/contingency-contract/mapareabg/map_ursus_miningarea.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/mapareabg/map_ursus_miningarea.png",
       "sourceBlob": "838eb29e3d98653aa22b639057986547748be3ec"
     },
@@ -117,8 +117,8 @@
       "sourceBlob": "26a5bba2bead8d30ba6e9fcb22374b2c480a868d"
     },
     "content-art/contingency-contract/mapareabg/map_yan_shuge.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/mapareabg/map_yan_shuge.png",
       "sourceBlob": "12450976312598c639ce206ca00ee9f02cbab60d"
     },
@@ -321,14 +321,14 @@
       "sourceBlob": "3609110c732b1a5e500a17ee979ef5b47aad85f1"
     },
     "content-art/contingency-contract/runeicon/g_char_cost_guard_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_char_cost_guard_1.png",
       "sourceBlob": "806e061e11ebee91d78d51229bae01b058aa459e"
     },
     "content-art/contingency-contract/runeicon/g_char_cost_guardsupporter_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_char_cost_guardsupporter_1.png",
       "sourceBlob": "33d824c35dcb0b714af5ed36762626e1db957834"
     },
@@ -345,8 +345,8 @@
       "sourceBlob": "01dcd25090d00c692d7fc92b5e3b518ed5c27e5c"
     },
     "content-art/contingency-contract/runeicon/g_char_cost_mage_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_char_cost_mage_1.png",
       "sourceBlob": "10fd2a9abd183ed536b0138fa8fa77552b298afb"
     },
@@ -429,8 +429,8 @@
       "sourceBlob": "bbfc66c893e958f0aa7ac4825b9c423365d12d94"
     },
     "content-art/contingency-contract/runeicon/g_char_deploy_bleed_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_char_deploy_bleed_1.png",
       "sourceBlob": "bef6b2fc7f74193db35251ff3387d68385c9df06"
     },
@@ -447,8 +447,8 @@
       "sourceBlob": "8ef65152349e1d93d5bcc987c1c35e370ab2af78"
     },
     "content-art/contingency-contract/runeicon/g_char_deploy_stun_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_char_deploy_stun_1.png",
       "sourceBlob": "6b420d4d984bdc7160028b78f0a4937296403479"
     },
@@ -549,20 +549,20 @@
       "sourceBlob": "acc954ae9adb66d6985cc0fbdbd7515148ea6da0"
     },
     "content-art/contingency-contract/runeicon/g_char_sp_reduce_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_char_sp_reduce_1.png",
       "sourceBlob": "06c3d4da0a8ec0711af2ac14b4f91abbf1908dcc"
     },
     "content-art/contingency-contract/runeicon/g_char_tile_bing_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_char_tile_bing_1.png",
       "sourceBlob": "2a8dec0b71d1949a9694a940ae86a39dfb3977ee"
     },
     "content-art/contingency-contract/runeicon/g_char_tile_summon_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_char_tile_summon_1.png",
       "sourceBlob": "7a3f3e1735a3c436f33987a8c45d429dc7f2c77b"
     },
@@ -627,128 +627,128 @@
       "sourceBlob": "e3d513918a8be6e099554b3573f5764d1edfa8fe"
     },
     "content-art/contingency-contract/runeicon/g_crgst_extra.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crgst_extra.png",
       "sourceBlob": "08d915007b408b316b32192437cc7fd90a5db5bf"
     },
     "content-art/contingency-contract/runeicon/g_crgst_hp.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crgst_hp.png",
       "sourceBlob": "1b9354537f93d1b4603f1082bbb995386166190b"
     },
     "content-art/contingency-contract/runeicon/g_crgst_invisible.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crgst_invisible.png",
       "sourceBlob": "3aff3a6846c59d01d9e4f8374860f862188d0ff6"
     },
     "content-art/contingency-contract/runeicon/g_crgun_biggun.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crgun_biggun.png",
       "sourceBlob": "aec76baffc58830aad0226d97d0c94c701c98456"
     },
     "content-art/contingency-contract/runeicon/g_crgun_moregun.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crgun_moregun.png",
       "sourceBlob": "766167aed5a55b8f20f4c575b829ff0401d3225e"
     },
     "content-art/contingency-contract/runeicon/g_crhro_atk_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crhro_atk_1.png",
       "sourceBlob": "d184b03b1dc81937373c0171a573244ec56cfc0e"
     },
     "content-art/contingency-contract/runeicon/g_crhro_atk_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crhro_atk_2.png",
       "sourceBlob": "9291a2bb5e7deb892e1d18694ff3f634b8b350cf"
     },
     "content-art/contingency-contract/runeicon/g_crhro_extra.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crhro_extra.png",
       "sourceBlob": "afedac9ac1cdbd90bde20edcd60bc97e8a3feeba"
     },
     "content-art/contingency-contract/runeicon/g_crhro_hp_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crhro_hp_1.png",
       "sourceBlob": "d7172fa95a8a79be58279ccdddac49f9647ba2f4"
     },
     "content-art/contingency-contract/runeicon/g_crhro_hp_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crhro_hp_2.png",
       "sourceBlob": "3a738e81447ffd33abcf4475a06981078b50efb9"
     },
     "content-art/contingency-contract/runeicon/g_crprop_extra.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crprop_extra.png",
       "sourceBlob": "fa5c2186674c42c49086e1b52654afb47a144f4a"
     },
     "content-art/contingency-contract/runeicon/g_crprop_hp.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crprop_hp.png",
       "sourceBlob": "4573780d51c6e3f8f182ceff2caf344680cec6d5"
     },
     "content-art/contingency-contract/runeicon/g_crrol_movespeed.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crrol_movespeed.png",
       "sourceBlob": "8436b227fbe6618f3572fdf2ace5fe4253555cc9"
     },
     "content-art/contingency-contract/runeicon/g_crrol_tal_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crrol_tal_1.png",
       "sourceBlob": "f90019ef599df54c313b5e8ef009b1ad248eaae2"
     },
     "content-art/contingency-contract/runeicon/g_crrol_tal_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crrol_tal_2.png",
       "sourceBlob": "70ad7db3476f12824a864ff6bc9ad23db724a0b4"
     },
     "content-art/contingency-contract/runeicon/g_crshd_ep.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crshd_ep.png",
       "sourceBlob": "e2f6b849b02472e84beda1df3715ff26f93d0716"
     },
     "content-art/contingency-contract/runeicon/g_crvln_atkspeed_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crvln_atkspeed_1.png",
       "sourceBlob": "1353f3b7986779d3a302e822d9d7d10607fab7aa"
     },
     "content-art/contingency-contract/runeicon/g_crvln_atkspeed_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crvln_atkspeed_2.png",
       "sourceBlob": "f469375f3387ff9335d5ab22b8d5ae000d169a6d"
     },
     "content-art/contingency-contract/runeicon/g_crvln_hp_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crvln_hp_1.png",
       "sourceBlob": "939bc4e56552213fe21aad01ef9cddb1fbb78cad"
     },
     "content-art/contingency-contract/runeicon/g_crvln_hp_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_crvln_hp_2.png",
       "sourceBlob": "45ed7f199df0d6e37903e8f9ec54ffc79b8c870f"
     },
     "content-art/contingency-contract/runeicon/g_daily_stun_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_daily_stun_1.png",
       "sourceBlob": "6805f780507206afe037132123bdd2d1b1dc94dd"
     },
@@ -1059,20 +1059,20 @@
       "sourceBlob": "b70c20d30b6d64e9d80f4500a648e83b0fe1a9b1"
     },
     "content-art/contingency-contract/runeicon/g_enemy_adduaghst_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_enemy_adduaghst_1.png",
       "sourceBlob": "25b793905b2bbd3a1daa35e121152200921f8f19"
     },
     "content-art/contingency-contract/runeicon/g_enemy_adduaghst_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_enemy_adduaghst_2.png",
       "sourceBlob": "fa91513a849a2b7b0cdd8b98cccf80ba527fc0f1"
     },
     "content-art/contingency-contract/runeicon/g_enemy_adduasnip.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_enemy_adduasnip.png",
       "sourceBlob": "86b2ab2b2d3119b7fd27969cc6d8cfaa1da08ea1"
     },
@@ -1131,14 +1131,14 @@
       "sourceBlob": "a54ca535bc45b16cb9386132b8ca0c3aacdc1a98"
     },
     "content-art/contingency-contract/runeicon/g_enemy_cannon_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_enemy_cannon_1.png",
       "sourceBlob": "b2edf4cfd1928e3076b00d964fe0a8e21344c42e"
     },
     "content-art/contingency-contract/runeicon/g_enemy_cannon_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_enemy_cannon_2.png",
       "sourceBlob": "55c0d766852b4d0a7d004451cefa049f61ea3bee"
     },
@@ -1149,8 +1149,8 @@
       "sourceBlob": "19d04cb148503ef5a083020bdd380c7ba10a1b50"
     },
     "content-art/contingency-contract/runeicon/g_enemy_element_res_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_enemy_element_res_1.png",
       "sourceBlob": "d52568f86586187f385c5d0ce06feb8a953e68b3"
     },
@@ -1413,8 +1413,8 @@
       "sourceBlob": "c851a235cc36b8faa77882b7285026002170caf8"
     },
     "content-art/contingency-contract/runeicon/g_extra_stone.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_extra_stone.png",
       "sourceBlob": "5af4909c187ec02a9ec0d0e4be7bad5d9d2467fb"
     },
@@ -1449,32 +1449,32 @@
       "sourceBlob": "9003129a0513bdc12022006236a55054da0820da"
     },
     "content-art/contingency-contract/runeicon/g_forbid_location_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_forbid_location_1.png",
       "sourceBlob": "455785b28aeb717817108e754f4d20cc1fd5430f"
     },
     "content-art/contingency-contract/runeicon/g_forbid_location_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_forbid_location_2.png",
       "sourceBlob": "e7606d10cd328baafe3321361048310961a65e88"
     },
     "content-art/contingency-contract/runeicon/g_frog_coin_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_frog_coin_1.png",
       "sourceBlob": "77714942878bc521b5dd84c71bdb7a911cfcb55e"
     },
     "content-art/contingency-contract/runeicon/g_frog_hidden_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_frog_hidden_1.png",
       "sourceBlob": "2dca7845aeee512876cac56e20054d5890a7f8a1"
     },
     "content-art/contingency-contract/runeicon/g_frog_hp_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_frog_hp_1.png",
       "sourceBlob": "6239b090a14e8c2a211eae4e61d4d5cdc507f8ea"
     },
@@ -1533,8 +1533,8 @@
       "sourceBlob": "0f8ae6acabf54d65d0f68cfc2a4125e78beeb173"
     },
     "content-art/contingency-contract/runeicon/g_global_forbidloc_high.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_global_forbidloc_high.png",
       "sourceBlob": "26bf4521b53f3466c109e6ffaccd7392f34a313b"
     },
@@ -1545,8 +1545,8 @@
       "sourceBlob": "90ea8150ccdd8fe04f2c9b592a727a26b4e7aa1a"
     },
     "content-art/contingency-contract/runeicon/g_global_forbidloc_high_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_global_forbidloc_high_2.png",
       "sourceBlob": "18cec25f8c6691bdc53bf5622078429ae3ed1bad"
     },
@@ -1869,8 +1869,8 @@
       "sourceBlob": "67551eb6a15fdf8436a82e0563577ab09e75b7e3"
     },
     "content-art/contingency-contract/runeicon/g_highland_losthp_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_highland_losthp_1.png",
       "sourceBlob": "15a89eca8ed9f032eda7e7672d7d0c35e507db34"
     },
@@ -1893,14 +1893,14 @@
       "sourceBlob": "f6081e0c5f11aedd134a52cecebb3847a6f2f842"
     },
     "content-art/contingency-contract/runeicon/g_less_spawnp.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_less_spawnp.png",
       "sourceBlob": "f7d809cb862eb281f7842478ba0e27ea21413e21"
     },
     "content-art/contingency-contract/runeicon/g_level_enhance_miner.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_level_enhance_miner.png",
       "sourceBlob": "f50ce3869ebfd8f03540ae6636ce7d406f2947c0"
     },
@@ -2229,26 +2229,26 @@
       "sourceBlob": "ca789b3d203dd48952a1c107dc023c753a5daf30"
     },
     "content-art/contingency-contract/runeicon/g_ly_bookimmune_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_ly_bookimmune_1.png",
       "sourceBlob": "90ec5c5a1bf2a2abb1fb23bb43a5d7c90af7d627"
     },
     "content-art/contingency-contract/runeicon/g_ly_defres_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_ly_defres_1.png",
       "sourceBlob": "f61db1d36ceb0916e89969992fa828f0c8669c54"
     },
     "content-art/contingency-contract/runeicon/g_ly_hidden_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_ly_hidden_1.png",
       "sourceBlob": "9b7bc119842c51a15b6ea7e8fdfb71661bbf84fe"
     },
     "content-art/contingency-contract/runeicon/g_ly_weight_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_ly_weight_1.png",
       "sourceBlob": "7f907756fb8a9aae0093cbc4c62ed0db8427fc00"
     },
@@ -2415,20 +2415,20 @@
       "sourceBlob": "c54a65e7430cf6a89484957ef9175206d3de2200"
     },
     "content-art/contingency-contract/runeicon/g_lyfrog_atk_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_lyfrog_atk_1.png",
       "sourceBlob": "8e55b09932a7f722f38c39740dc30d9e10129a1e"
     },
     "content-art/contingency-contract/runeicon/g_lyfrog_defweight_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_lyfrog_defweight_1.png",
       "sourceBlob": "68583f896756bb97c2a8bd9ebbe46b12b1d5e166"
     },
     "content-art/contingency-contract/runeicon/g_lyfrog_hplife_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_lyfrog_hplife_1.png",
       "sourceBlob": "4a5ff81d2c7113f8cb2fff93f63f4232148598e2"
     },
@@ -2577,44 +2577,44 @@
       "sourceBlob": "1ecc8ed3db192c6446376258ea8e2e9872eef415"
     },
     "content-art/contingency-contract/runeicon/g_mirbst_atk_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_mirbst_atk_1.png",
       "sourceBlob": "1485ce411b66c969f70f1a8d0d834547beb907c5"
     },
     "content-art/contingency-contract/runeicon/g_mirbst_atk_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_mirbst_atk_2.png",
       "sourceBlob": "59d8eaf5a48ee578eab2e4448a6dd61e04606bab"
     },
     "content-art/contingency-contract/runeicon/g_mirbst_crazytime.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_mirbst_crazytime.png",
       "sourceBlob": "1834167845006ae83ac9d4e3c1982e5a60776f9e"
     },
     "content-art/contingency-contract/runeicon/g_mirbst_escape.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_mirbst_escape.png",
       "sourceBlob": "4d52cf0eb041bc603aea745be876db6db785b78c"
     },
     "content-art/contingency-contract/runeicon/g_mirbst_hp_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_mirbst_hp_1.png",
       "sourceBlob": "06e009d0900334e2c4bc42d85929409268593371"
     },
     "content-art/contingency-contract/runeicon/g_mirbst_hp_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_mirbst_hp_2.png",
       "sourceBlob": "0c58887a1d2583307633decfe6855ef9bc427d68"
     },
     "content-art/contingency-contract/runeicon/g_mirbst_immune.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_mirbst_immune.png",
       "sourceBlob": "8c8bec4325f3cad93e271c3886a2021865fbf1cb"
     },
@@ -2829,44 +2829,44 @@
       "sourceBlob": "2a0ead5dba0e9b5cbdc8e7130d7ef26bd0da12c7"
     },
     "content-art/contingency-contract/runeicon/g_rkbomb_bigbomb.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_rkbomb_bigbomb.png",
       "sourceBlob": "19908bbcb897af17e3fae63de208568a2b969319"
     },
     "content-art/contingency-contract/runeicon/g_rkbomb_hp.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_rkbomb_hp.png",
       "sourceBlob": "0228690aa7550ed1bd6442e9d0af518772cff880"
     },
     "content-art/contingency-contract/runeicon/g_rkbomb_unlimited.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_rkbomb_unlimited.png",
       "sourceBlob": "b2d96337563125912b5c93e4a027b24b97233956"
     },
     "content-art/contingency-contract/runeicon/g_shooting_area_big.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_shooting_area_big.png",
       "sourceBlob": "6414bfdfcbfce74b2ae5cf1b36a0dfc009e28f46"
     },
     "content-art/contingency-contract/runeicon/g_shooting_area_buff.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_shooting_area_buff.png",
       "sourceBlob": "b318834d67c656f4cdbd9c6a2ef83c993de0254c"
     },
     "content-art/contingency-contract/runeicon/g_shooting_area_debuff.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_shooting_area_debuff.png",
       "sourceBlob": "f7a4424cafe2633f38909f97b46c4f19966365da"
     },
     "content-art/contingency-contract/runeicon/g_shooting_area_small.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_shooting_area_small.png",
       "sourceBlob": "09f33422435731cd4f6a7b46b7c8ddfb7cae766e"
     },
@@ -2955,8 +2955,8 @@
       "sourceBlob": "81aeb6e533555af67b6aa3c98ff2a70313dc369e"
     },
     "content-art/contingency-contract/runeicon/g_snip_replace.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_snip_replace.png",
       "sourceBlob": "65d4695d200b52874a8a78c5e215ae92bd26fa36"
     },
@@ -3069,68 +3069,68 @@
       "sourceBlob": "dd9d17fe02938f0349427e27f01a0bf386fdd63c"
     },
     "content-art/contingency-contract/runeicon/g_tjgdlb_atkhp_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgdlb_atkhp_1.png",
       "sourceBlob": "81381eaa7b4bf90bcb9821193a9899dc4a0583db"
     },
     "content-art/contingency-contract/runeicon/g_tjgdlb_hidden_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgdlb_hidden_1.png",
       "sourceBlob": "afee54036769d48f7f563fe35127a7164bc50d2b"
     },
     "content-art/contingency-contract/runeicon/g_tjgdlb_immune_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgdlb_immune_1.png",
       "sourceBlob": "303f11fc24a6ddb585174684faee7d9a840c4432"
     },
     "content-art/contingency-contract/runeicon/g_tjgdlb_tankreduce_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgdlb_tankreduce_1.png",
       "sourceBlob": "7127271e7dcf84cd7a8f57626756c3ae9648dba8"
     },
     "content-art/contingency-contract/runeicon/g_tjgsd_cost_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgsd_cost_1.png",
       "sourceBlob": "65feecb0d183c5769255591d712f4382d9a9cd48"
     },
     "content-art/contingency-contract/runeicon/g_tjgsd_retreat_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgsd_retreat_1.png",
       "sourceBlob": "6496746edcef4dbd20d69a15038888980d26d41f"
     },
     "content-art/contingency-contract/runeicon/g_tjgsfj_hpatk_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgsfj_hpatk_1.png",
       "sourceBlob": "14b3beee7c9fce3379c29fd3b7b1fc80599e54f3"
     },
     "content-art/contingency-contract/runeicon/g_tjgxb_atkdef_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgxb_atkdef_1.png",
       "sourceBlob": "9c6c9799388d35257e16139da8a1a4fec0c9351a"
     },
     "content-art/contingency-contract/runeicon/g_tjgxb_cnt_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgxb_cnt_1.png",
       "sourceBlob": "2de02d54cdfe88df96361781866222ebc28a7cdb"
     },
     "content-art/contingency-contract/runeicon/g_tjgxb_hp_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgxb_hp_1.png",
       "sourceBlob": "5a2b3f9a857b4800511f4f11b7e6511d2ff54fc3"
     },
     "content-art/contingency-contract/runeicon/g_tjgxb_immune_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tjgxb_immune_1.png",
       "sourceBlob": "34f68099463f20821418aae889b5bee6490391c7"
     },
@@ -3171,50 +3171,50 @@
       "sourceBlob": "9745dd1529dc90bcb0214165a30a40c29782fb78"
     },
     "content-art/contingency-contract/runeicon/g_tsz_aftersteal_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tsz_aftersteal_1.png",
       "sourceBlob": "2d6039245e28bb495a833d9a3cc1d76986e2ead5"
     },
     "content-art/contingency-contract/runeicon/g_tsz_aftersteal_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tsz_aftersteal_2.png",
       "sourceBlob": "ba30647661597546e7cebd0961959ba0612bf54a"
     },
     "content-art/contingency-contract/runeicon/g_tsz_atk_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tsz_atk_1.png",
       "sourceBlob": "0516f80587e0fee21ff654ade4f50148764fe7ae"
     },
     "content-art/contingency-contract/runeicon/g_tsz_defres_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tsz_defres_1.png",
       "sourceBlob": "6bd03c4f791aeb7cd3483b9e02276b75210450f4"
     },
     "content-art/contingency-contract/runeicon/g_tsz_hidden_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tsz_hidden_1.png",
       "sourceBlob": "f62692372b0b26f49c5e3618138ea7bfc35b6b7e"
     },
     "content-art/contingency-contract/runeicon/g_tsz_hidden_2.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tsz_hidden_2.png",
       "sourceBlob": "cd35f843e0228cd3c82776f335c1c8a3e7b2fac8"
     },
     "content-art/contingency-contract/runeicon/g_tsz_hp_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tsz_hp_1.png",
       "sourceBlob": "a08581e71490d39e1fce3d43ca456ad2880bd8a8"
     },
     "content-art/contingency-contract/runeicon/g_tsz_hp_immune_1.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/runeicon/g_tsz_hp_immune_1.png",
       "sourceBlob": "3e425250e7657a66010f85f3d7e21d7aab8e25e5"
     },
@@ -4257,8 +4257,8 @@
       "sourceBlob": "48e50fdc998329f61a4b6070efb271f56afd4163"
     },
     "content-art/contingency-contract/stagelogo/logo_sui.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+      "sourceRegion": "en",
+      "sourceCommit": "f1e3b80d2416efc6f92a62d2fb40ed97678b06c0",
       "sourcePath": "assets/dyn/arts/ui/[uc]crisisv2/stagelogo/logo_sui.png",
       "sourceBlob": "f5dd2adc4deabe762cd3660c07767c74cea1b89a"
     },
