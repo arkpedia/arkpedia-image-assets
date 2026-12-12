@@ -119,6 +119,16 @@
       "bytes": 2500412
     }
   },
+  "regional-board-art/jp/94ac5b169eebabb0f22785d63b14fdf63c2a8320.webp": {
+    "server": "jp",
+    "subject": "Contingency Contract Obliteration",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261207/e6ff6e50e7ba159d875d64ed082957c9.png",
+    "sha1": "94ac5b169eebabb0f22785d63b14fdf63c2a8320",
+    "downloaded": {
+      "sha1": "6611453b9da6b3f7667d1f075e26119cf7b1cd38",
+      "bytes": 746269
+    }
+  },
   "regional-board-art/jp/9eecda8a64a89687a945f6b3e131d9ccdc3ee7f5.webp": {
     "server": "jp",
     "subject": "Standard Pool #180 (Global)",
@@ -277,6 +287,16 @@
     "downloaded": {
       "sha1": "cfc1e870cf79aa9112f41f01c0db730bb18e8bcb",
       "bytes": 505002
+    }
+  },
+  "regional-board-art/kr/d814f9cd088ea4e7b5464cfab59c5a44848642b5.webp": {
+    "server": "kr",
+    "subject": "Contingency Contract Obliteration",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261208/cbb234cee1cb341e16af47c486635054.jpg?imageMogr2/cut/812x261x94x1203/format/webp",
+    "sha1": "d814f9cd088ea4e7b5464cfab59c5a44848642b5",
+    "downloaded": {
+      "sha1": "d814f9cd088ea4e7b5464cfab59c5a44848642b5",
+      "bytes": 89808
     }
   },
   "regional-board-art/kr/f2629e1b4d86a7c3f3973a167eb22a058c33ca9a.webp": {
