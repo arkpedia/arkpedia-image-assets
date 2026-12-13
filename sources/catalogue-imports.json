@@ -9652,5 +9652,10 @@
   "headhunting-banner-images/CN 4912-2.webp": {
     "url": "https://web.hycdn.cn/upload/image/20261207/92c94632fd0d75a7ff78892bf6569f23.jpg",
     "sha256": "b4c356225060adcd2c5aed0941bdd853599b4a018eb0c4eb6b111908f2c6ae91"
+  },
+  "content-art/pack-promo-d759d650a246d5dd28f9cdcb.webp": {
+    "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/11/e163c77f-7a52-4476-b9b0-0ae4d51d7dcf.jpg",
+    "sha256": "1b632bd4bf58d922aa9cda62aa159d06804ce36b3f9a69ae016a4b32239cf90e",
+    "importer": "pack-art"
   }
 }
