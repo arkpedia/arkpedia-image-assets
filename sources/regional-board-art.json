@@ -129,6 +129,16 @@
       "bytes": 746269
     }
   },
+  "regional-board-art/jp/965a2a9aa095b6149b02eca3701add0710eec93b.webp": {
+    "server": "jp",
+    "subject": "[Crossover] Magic and Friendship",
+    "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/10/26/UBpSh-2r.png",
+    "sha1": "965a2a9aa095b6149b02eca3701add0710eec93b",
+    "downloaded": {
+      "sha1": "965a2a9aa095b6149b02eca3701add0710eec93b",
+      "bytes": 1102122
+    }
+  },
   "regional-board-art/jp/9eecda8a64a89687a945f6b3e131d9ccdc3ee7f5.webp": {
     "server": "jp",
     "subject": "Standard Pool #180 (Global)",
@@ -187,6 +197,16 @@
     "downloaded": {
       "sha1": "349cdeaa385be407dd59fd5cf371285b53c33f14",
       "bytes": 1947181
+    }
+  },
+  "regional-board-art/kr/1302a5344f2f00dbe0b70a58e2b8a49d0d410aa0.webp": {
+    "server": "kr",
+    "subject": "[Crossover] Magic and Friendship",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261211/6bb1d8ffbcf63cd57cccaeaa69120347.jpg?imageMogr2/cut/840x275x87x1365/format/webp",
+    "sha1": "1302a5344f2f00dbe0b70a58e2b8a49d0d410aa0",
+    "downloaded": {
+      "sha1": "1302a5344f2f00dbe0b70a58e2b8a49d0d410aa0",
+      "bytes": 65714
     }
   },
   "regional-board-art/kr/3249d3a8964864c144650d4180f9ce32dbb1ceb4.webp": {
