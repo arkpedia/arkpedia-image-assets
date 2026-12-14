@@ -9657,5 +9657,20 @@
     "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/11/e163c77f-7a52-4476-b9b0-0ae4d51d7dcf.jpg",
     "sha256": "1b632bd4bf58d922aa9cda62aa159d06804ce36b3f9a69ae016a4b32239cf90e",
     "importer": "pack-art"
+  },
+  "content-art/pack-promo-6acf9fd2754e585ffa834b80.webp": {
+    "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/14/5c0c81f6-5d94-4440-820b-8693a70cd567.png",
+    "sha256": "0157b0806af981f0f503e35ff98019c53909a9ef997417f9b28e1677be0d5d5c",
+    "importer": "pack-art"
+  },
+  "content-art/pack-promo-8a1414027a47d9c84cb53e73.webp": {
+    "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/14/c27e68c8-1c14-45f5-ab73-91f52a477fbe.png",
+    "sha256": "cd9ec93a3d988a81005ab039324615172fd4a1e522ffe002619fa093a5799b3f",
+    "importer": "pack-art"
+  },
+  "content-art/pack-promo-9ebfab8c262ba217faffa461.webp": {
+    "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/14/417697ad-0e1d-46ad-a8e9-65fe1765eec9.png",
+    "sha256": "3400ab21a2644ea269cbcddb179f90a5b5c272049314270e4da0e00f13ba3459",
+    "importer": "pack-art"
   }
 }
