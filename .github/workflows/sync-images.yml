@@ -269,16 +269,17 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: python -m pip install -r requirements.txt
-      - name: Load Endfield tier-list records
+      - name: Load Endfield tier-list and reference records
         run: |
           git clone --filter=blob:none --no-checkout --depth 1 \
             https://github.com/arkpedia/arkpedia-data.git "$RUNNER_TEMP/arkpedia-data"
           git -C "$RUNNER_TEMP/arkpedia-data" sparse-checkout init --no-cone
-          git -C "$RUNNER_TEMP/arkpedia-data" sparse-checkout set /source/data/endfield-tier-list.json
+          git -C "$RUNNER_TEMP/arkpedia-data" sparse-checkout set \
+            /source/data/endfield-tier-list.json /source/data/endfield-reference.json /source/data/upstream.lock.json
           git -C "$RUNNER_TEMP/arkpedia-data" checkout
       - name: Test Endfield asset sync
         run: python -m unittest discover -s scripts -p 'test_endfield_assets.py'
-      - name: Sync missing Endfield tier-list assets
+      - name: Sync missing Endfield assets
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/sync_endfield_assets.py --data-file "$RUNNER_TEMP/arkpedia-data/source/data/endfield-tier-list.json" --stage
