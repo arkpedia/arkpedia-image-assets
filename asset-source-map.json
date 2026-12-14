@@ -27436,6 +27436,16 @@
       "sourcePath": "avatar/char_4213_skybx_epoque#62.png",
       "sourceBlob": "247c7c4a4f736fff17d828225fb5ac8c587a9a4a",
       "maxWidth": 180
+    },
+    "material-icons/Deterministic Chaos Headhunting Permit.webp": {
+      "sourcePath": "item/SINGLE_75_0_1_GACHA.png",
+      "sourceBlob": "624a9cd111f3979db080d355d36f187b50dfed5c",
+      "maxWidth": 183
+    },
+    "material-icons/Deterministic Chaos Ten-roll Headhunting Permit.webp": {
+      "sourcePath": "item/SINGLE_75_0_1_GACHA_10.png",
+      "sourceBlob": "0e5756314d8dec50c0063a005bf1fcacdc69dc73",
+      "maxWidth": 183
     }
   },
   "namingSource": {
