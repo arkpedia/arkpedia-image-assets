@@ -9672,5 +9672,15 @@
     "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/14/417697ad-0e1d-46ad-a8e9-65fe1765eec9.png",
     "sha256": "3400ab21a2644ea269cbcddb179f90a5b5c272049314270e4da0e00f13ba3459",
     "importer": "pack-art"
+  },
+  "material-icons/Deterministic Chaos Headhunting Permit.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/a1728f46fe6a072c8a350d828d42eb3d95659d01/item/SINGLE_75_0_1_GACHA.png",
+    "sha256": "413a70486498361f39c0522432705af58d8e22ac7d89ecfa881160de904faf64",
+    "importer": "reward-icons"
+  },
+  "material-icons/Deterministic Chaos Ten-roll Headhunting Permit.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/a1728f46fe6a072c8a350d828d42eb3d95659d01/item/SINGLE_75_0_1_GACHA_10.png",
+    "sha256": "2b0dd7797a6990433a162eb4b806d3c3afae0d960a276594150e062138ac72dc",
+    "importer": "reward-icons"
   }
 }
