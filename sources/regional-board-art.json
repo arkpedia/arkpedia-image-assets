@@ -149,6 +149,16 @@
       "bytes": 2338793
     }
   },
+  "regional-board-art/jp/b076e32901d9a4b202c988c07d0f47049d63dd39.webp": {
+    "server": "jp",
+    "subject": "Kernel #67 (Global)",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261211/b9439d9f565c87cfbf273ede7530b15c.png",
+    "sha1": "b076e32901d9a4b202c988c07d0f47049d63dd39",
+    "downloaded": {
+      "sha1": "b6cee898beedb5af7a2ae316f2c51dd3461c4e0c",
+      "bytes": 1644897
+    }
+  },
   "regional-board-art/jp/c9a75d0f914e401e4113ca5d0fadc7fd58d94d12.webp": {
     "server": "jp",
     "subject": "Duel Channel: Ivy Vine",
@@ -257,6 +267,16 @@
     "downloaded": {
       "sha1": "7344b6bed4d8aa130504afe7582a076eaddcf775",
       "bytes": 975843
+    }
+  },
+  "regional-board-art/kr/7cebc2c3c886f3ad455c794796cafd50da23c720.webp": {
+    "server": "kr",
+    "subject": "Kernel #67 (Global)",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261214/b2bf7fb0d7edeabab7dd8ea70229e7a1.jpg",
+    "sha1": "7cebc2c3c886f3ad455c794796cafd50da23c720",
+    "downloaded": {
+      "sha1": "723b3c5bb48c3825dc21f1c444f50680f16ac23a",
+      "bytes": 875300
     }
   },
   "regional-board-art/kr/92ce5499c5d0678c51038e30a54ae408ca60ab25.webp": {
