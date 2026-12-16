@@ -169,6 +169,16 @@
       "bytes": 156535
     }
   },
+  "regional-board-art/jp/d4551c6498ea8946de166f88258aa0488efd4c3c.webp": {
+    "server": "jp",
+    "subject": "[Story Collection] Bolívar Diagnosed",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261211/3c71657747988c747e9c25b34e5c8553.png",
+    "sha1": "d4551c6498ea8946de166f88258aa0488efd4c3c",
+    "downloaded": {
+      "sha1": "d4551c6498ea8946de166f88258aa0488efd4c3c",
+      "bytes": 770161
+    }
+  },
   "regional-board-art/jp/eb5a1d57232f3274391829d3108ee933b6a1b458.webp": {
     "server": "jp",
     "subject": "[Celebration] Critical Phase Transition",
@@ -177,6 +187,16 @@
     "downloaded": {
       "sha1": "18956fc195263ee5cf188de3016798736f2d6b95",
       "bytes": 667953
+    }
+  },
+  "regional-board-art/jp/f2e55f5c76ce41677cf7920acb9557b421cbf6ef.webp": {
+    "server": "jp",
+    "subject": "Deterministic Chaos",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261211/786bd786630d117fb2740de70029bd8c.png",
+    "sha1": "f2e55f5c76ce41677cf7920acb9557b421cbf6ef",
+    "downloaded": {
+      "sha1": "08aa96193bc5adccf1060d7c2295c909e953b43c",
+      "bytes": 3064817
     }
   },
   "regional-board-art/kr/003845daa5887386505683d9c5968b1e0691b0a6.webp": {
@@ -217,6 +237,16 @@
     "downloaded": {
       "sha1": "1302a5344f2f00dbe0b70a58e2b8a49d0d410aa0",
       "bytes": 65714
+    }
+  },
+  "regional-board-art/kr/2de6d4dcf3527f3aa14e4c66d32d1c425dc32680.webp": {
+    "server": "kr",
+    "subject": "Deterministic Chaos",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261215/01f9bad3531895f02d5fbb4b7c5a761c.jpg",
+    "sha1": "2de6d4dcf3527f3aa14e4c66d32d1c425dc32680",
+    "downloaded": {
+      "sha1": "5a0150ccd18c9647f9543338ba50e66a9f1a2354",
+      "bytes": 1357950
     }
   },
   "regional-board-art/kr/3249d3a8964864c144650d4180f9ce32dbb1ceb4.webp": {
@@ -277,6 +307,16 @@
     "downloaded": {
       "sha1": "723b3c5bb48c3825dc21f1c444f50680f16ac23a",
       "bytes": 875300
+    }
+  },
+  "regional-board-art/kr/8d775a06018348aae16ad850d30e56d0adcd9351.webp": {
+    "server": "kr",
+    "subject": "[Story Collection] Bolívar Diagnosed",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261214/65dd6aafecc5c171414a4c1cdbe1b04e.jpg?imageMogr2/cut/811x261x94x983/format/webp",
+    "sha1": "8d775a06018348aae16ad850d30e56d0adcd9351",
+    "downloaded": {
+      "sha1": "8d775a06018348aae16ad850d30e56d0adcd9351",
+      "bytes": 94294
     }
   },
   "regional-board-art/kr/92ce5499c5d0678c51038e30a54ae408ca60ab25.webp": {
