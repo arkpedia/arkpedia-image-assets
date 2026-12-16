@@ -56,6 +56,7 @@ The player profile card's art (the `profile-*` folders) has its own job, `profil
 - player avatars and medals;
 - each card theme's background, and its head and strip panels for every variant;
 - each operator's portrait in each outfit (`charportraits/`, the `skins/` and `linkages/` copies preferred);
+- the default portraits of operators not out on Global yet, from the same repository's `cn` branch until Global has them;
 - an allow-list of the card's own sprites and the elite and potential badges.
 
 `sources/profile-art.json` records each file's upstream blob, so a file is fetched again only when the game changes it. A run starts no new file after `MAX_SECONDS` (720) or `MAX_NEW` files, and the next run carries on, so a large first sync spreads over several runs instead of overrunning the job's time limit.
