@@ -1,7 +1,7 @@
 import io
 import unittest
 from PIL import Image
-from sync_profile_art import UI_SPRITES, convert, icon_jobs, jobs, portrait_jobs, portrait_name, ui_jobs
+from sync_profile_art import UI_SPRITES, convert, icon_jobs, jobs, portrait_jobs, portrait_name, ui_jobs, unreleased_portrait_jobs
 
 
 def png(size, mode='RGBA'):
@@ -100,6 +100,15 @@ class ProfileArtTests(unittest.TestCase):
             ('profile-portraits/char_003_kalts_boc_6.webp', 'high'),
             ('profile-portraits/char_456_ash_rainbow6_1.webp', 'ash'),
         ])
+
+    def test_an_operator_not_out_on_global_takes_its_default_portraits_from_cn(self):
+        def blob(path, sha):
+            return {'path': path, 'sha': sha, 'type': 'blob'}
+        released = [blob('char_4214_cairn_1.png', 'global')]
+        cn = [blob('char_4214_cairn_1.png', 'cn'), blob('char_4229_aphris_1.png', 'base'), blob('char_4229_aphris_2.png', 'elite'),
+              blob('skins/char_4229_aphris_boc#1.png', 'outfit'), blob('char_4229_aphris_epoque_1.png', 'outfit')]
+        self.assertEqual([job[0] for job in unreleased_portrait_jobs(cn, released)],
+                         ['profile-portraits/char_4229_aphris_1.webp', 'profile-portraits/char_4229_aphris_2.webp'])
 
     def test_art_is_sized_for_the_page(self):
         self.assertEqual(convert(png((1920, 1080), 'RGB'), 'bg')[1], (1280, 720))

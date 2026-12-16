@@ -44,6 +44,10 @@ named by the outfit's skin id as portrait_name() writes it (the page writes it t
 lib/account/portraits.ts): "@" and "#" are "_", and Amiya's "1+" is "1p". The same portrait is
 in skins/ and linkages/ at a higher quality than at the top, so those copies win.
 
+An operator not out on Global yet has no portrait in the Global dump. Its default outfits' ones
+come from the CN client's dump, the same repository's cn branch, until the Global dump has them;
+other outfits wait for Global.
+
 The file names are the game's ids, so the page needs no table to find them. The dump is read
 at one commit for the whole run, and each file's git blob is recorded in
 sources/profile-art.json, so a file is fetched again only when the game changes it. There are
@@ -69,6 +73,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 REPO = 'ArknightsAssets/ArknightsAssets2'
 BRANCH = 'en'
+CN_BRANCH = 'cn'
 UI = 'assets/dyn/arts/ui'
 UA = 'Arkpedia-assets/1.0 (+https://arkpedia.net)'
 SSL = __import__('ssl').create_default_context(cafile=certifi.where())
@@ -186,6 +191,14 @@ def portrait_jobs(listing):
         yield f'profile-portraits/{name}.webp', f'{PORTRAITS}/{entry["path"]}', entry['sha'], 'portrait'
 
 
+def unreleased_portrait_jobs(cn_listing, global_listing):
+    """portrait_jobs for the default outfits ("#1", "#1+", "#2") only the CN client has."""
+    released = {job[0] for job in portrait_jobs(global_listing)}
+    for job in portrait_jobs(cn_listing):
+        if job[0] not in released and re.fullmatch(r'profile-portraits/char_\d+_[^\W_]+_(?:1p?|2)\.webp', job[0]):
+            yield job
+
+
 def icon_jobs(listing):
     """(target, source path, blob sha, kind) for every module mark and skill icon, from each
     folder's git tree: {target folder: [{path, sha, type}]}. Names are lower-cased, as the page
@@ -218,6 +231,17 @@ def convert(data, kind):
     return out.getvalue(), image.size
 
 
+def portrait_listing(commit):
+    """The portraits folder's recursive git tree at a commit."""
+    folder = next((entry for entry in api(f'repos/{REPO}/contents/{PORTRAITS.rsplit("/", 1)[0]}?ref={commit}') if entry['name'] == 'charportraits'), None)
+    if not folder:
+        raise ValueError(f'{PORTRAITS} is not in {REPO}@{commit[:12]}: the dump moved it')
+    tree = api(f'repos/{REPO}/git/trees/{folder["sha"]}?recursive=1')
+    if tree.get('truncated'):
+        raise ValueError('charportraits: the tree listing was truncated')
+    return tree['tree']
+
+
 def main():
     commit = api(f'repos/{REPO}/commits/{BRANCH}')['sha']
     folders = {entry['name']: entry['sha'] for entry in api(f'repos/{REPO}/contents/{UI}?ref={commit}') if entry['type'] == 'dir'}
@@ -229,12 +253,9 @@ def main():
         if tree.get('truncated'):
             raise ValueError(f'{folder}: the tree listing was truncated')
         listing[folder] = tree['tree']
-    portraits = next((entry for entry in api(f'repos/{REPO}/contents/{PORTRAITS.rsplit("/", 1)[0]}?ref={commit}') if entry['name'] == 'charportraits'), None)
-    if not portraits:
-        raise ValueError(f'{PORTRAITS} is not in {REPO}@{commit[:12]}: the dump moved it')
-    portrait_tree = api(f'repos/{REPO}/git/trees/{portraits["sha"]}?recursive=1')
-    if portrait_tree.get('truncated'):
-        raise ValueError('charportraits: the tree listing was truncated')
+    portraits = portrait_listing(commit)
+    cn_commit = api(f'repos/{REPO}/commits/{CN_BRANCH}')['sha']
+    unreleased = list(unreleased_portrait_jobs(portrait_listing(cn_commit), portraits))
     ui_listing = {}
     for folder, path in UI_FOLDERS.items():
         parent, name = path.rsplit('/', 1)
@@ -260,13 +281,16 @@ def main():
     sources = json.loads(SOURCES.read_text()) if SOURCES.exists() else {}
     manifest_path = ROOT / 'asset-manifest.json'
     manifest = json.loads(manifest_path.read_text())
-    wanted = [job for job in [*ui_jobs(ui_listing), *icon_jobs(icon_listing), *jobs(listing), *portrait_jobs(portrait_tree['tree'])] if not (job[0] in manifest['files'] and sources.get(job[0]) == job[2])]
+    wanted = [(ref, *job) for ref, found in (
+        (cn_commit, unreleased),
+        (commit, [*ui_jobs(ui_listing), *icon_jobs(icon_listing), *jobs(listing), *portrait_jobs(portraits)]),
+    ) for job in found if not (job[0] in manifest['files'] and sources.get(job[0]) == job[2])]
     changed = []
     deadline = time.monotonic() + MAX_SECONDS
-    for target, path, blob, kind in wanted[:MAX_NEW]:
+    for ref, target, path, blob, kind in wanted[:MAX_NEW]:
         if time.monotonic() > deadline:
             break
-        content, (width, height) = convert(fetch(commit, path), kind)
+        content, (width, height) = convert(fetch(ref, path), kind)
         (ROOT / target).parent.mkdir(parents=True, exist_ok=True)
         (ROOT / target).write_bytes(content)
         manifest['files'][target] = {'bytes': len(content), 'sha256': hashlib.sha256(content).hexdigest(), 'width': width, 'height': height}
