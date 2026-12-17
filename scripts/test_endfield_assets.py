@@ -9,6 +9,7 @@ from PIL import Image
 
 from sync_endfield_assets import (
     CHARACTER_PORTRAIT_DIR,
+    CHAR_GACHA_DIR,
     CHARICON_DIR,
     EndfieldAssetsClient,
     ITEM_ICON_DIR,
@@ -144,6 +145,8 @@ class EndfieldAssetsTests(unittest.TestCase):
             'endfield/operators/Shared.webp',
             'endfield/splash/chr_0002_endminm.webp',
             'endfield/splash/chr_0003_endminf.webp',
+            'endfield/gacha/chr_0002_endminm.webp',
+            'endfield/gacha/chr_0003_endminf.webp',
         ])
         with self.assertRaises(ValueError):
             collect_entries({'operators': [{'id': '../unsafe'}]})
@@ -191,6 +194,7 @@ class EndfieldAssetsTests(unittest.TestCase):
             (root / 'endfield-reference.json').write_text(json.dumps({'operators': {op: {'potentialArt': [item]}}}))
             existing = {f'endfield/icon/{key}.webp': {} for key in (*LABEL_SPRITES, *LABEL_WIKI_TITLES)}
             existing[f'endfield/splash/{op}.webp'] = {}
+            existing[f'endfield/gacha/{op}.webp'] = {}
             (root / 'asset-manifest.json').write_text(json.dumps({'version': 1, 'files': existing}))
             reads = []
 
@@ -231,7 +235,7 @@ class EndfieldAssetsTests(unittest.TestCase):
                 for op in ops
             ]}))
             (root / 'asset-manifest.json').write_text(json.dumps({
-                'version': 1, 'files': {f'endfield/splash/{op}.webp': {} for op in ops},
+                'version': 1, 'files': {f'endfield/{folder}/{op}.webp': {} for op in ops for folder in ('splash', 'gacha')},
             }))
             growth = {op: {'skillGroupMap': {
                 f'{op}_{kind}': {'skillGroupId': f'{op}_{kind}', 'icon': sprite}
@@ -454,7 +458,7 @@ class EndfieldAssetsTests(unittest.TestCase):
                 gh_client=gh_client, wiki_info_fn=fake_wiki_info, wiki_fetch_fn=wiki_urls.__getitem__,
             )
             self.assertEqual(dry['skipped'], [existing_target])
-            self.assertEqual(len(dry['missing']), 10)
+            self.assertEqual(len(dry['missing']), 12)
             self.assertEqual(gh_client.calls, [])
             self.assertFalse((root / 'endfield/operators/New Op.webp').exists())
 
@@ -466,6 +470,8 @@ class EndfieldAssetsTests(unittest.TestCase):
             self.assertEqual(len(res['updated']), 8)
             self.assertEqual(res['waiting'], [
                 'endfield/splash/chr_0099_newop.webp',
+                'endfield/gacha/chr_0001_exist.webp',
+                'endfield/gacha/chr_0099_newop.webp',
                 'endfield/gamemodes/Unreleased Mode.webp',
             ])
             self.assertEqual(res['skipped'], [existing_target])
@@ -494,7 +500,7 @@ class EndfieldAssetsTests(unittest.TestCase):
             self.assertIn('555me/EndfieldAssets', sources['endfield/operators/New Op.webp']['source'])
             self.assertEqual(sources['endfield/patches/1.8-dawn-of-talos.webp']['wikiSha1'], 'sha1patch')
 
-            # Second run skips all 9 indexed assets and only retries the 2 waiting.
+            # Second run skips all 9 indexed assets and only retries the 4 waiting.
             gh_client.calls.clear()
             res2 = sync_endfield_assets(
                 data_file, root=root, dry_run=False,
@@ -503,7 +509,11 @@ class EndfieldAssetsTests(unittest.TestCase):
             self.assertEqual(res2['updated'], [])
             self.assertEqual(len(res2['skipped']), 9)
             self.assertEqual(res2['waiting'], res['waiting'])
-            self.assertEqual(gh_client.calls, [[f'{CHARACTER_PORTRAIT_DIR}/chr_0099_newop.png']])
+            self.assertEqual(gh_client.calls, [
+                [f'{CHARACTER_PORTRAIT_DIR}/chr_0099_newop.png'],
+                [f'{CHAR_GACHA_DIR}/chr_0001_exist.png'],
+                [f'{CHAR_GACHA_DIR}/chr_0099_newop.png'],
+            ])
 
             # --refresh-wiki re-fetches only when wikiSha1 changes.
             new_patch_png = make_png((2560, 1440), 'RGB', (200, 10, 10))

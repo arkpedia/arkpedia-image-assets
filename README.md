@@ -14,7 +14,7 @@ Icons, banner art, event art, and other image media used by [Arkpedia](https://g
 | `*-marks/`, `alliance-icons/`, `stronghold-*/`, `item-icons/`, `material-icons/` | Mode emblems, game-mode UI, and material icons. |
 | `profile-avatars/`, `profile-namecards/`, `profile-medals/`, `profile-portraits/`, `profile-ui/`, `profile-modules/`, `profile-skills/` | The game's player profile card, for the account page: avatars, each card theme's background and head panel (every variant), medals, operator portraits in each outfit, the card's own sprites, and the module marks and skill icons its support units show. Named by the game's ids, in lower case. |
 | `cursors/` | The site's cursors. |
-| `endfield/` | Endfield tier-list art, operator illustrations in `splash/`, skill group icons in `skill/`, inventory images in `weapons/` and interface icons in `icon/`. |
+| `endfield/` | Endfield tier-list art, operator illustrations in `splash/`, tall headhunting portraits in `gacha/`, skill group icons in `skill/`, inventory images in `weapons/` and interface icons in `icon/`. |
 | `endfield/potential/` | Full operator snapshots by picture item ID, with small, uncropped previews in `thumb/`. |
 | `advertisements/` | Sponsor artwork supplied by the advertiser, one folder per sponsor, and Arkpedia's own promotional banners under `arkpedia/`. The uploaded files are kept unchanged under `originals/advertisements/`; provenance is in `sources/lootbar-advertisements.json` and `sources/arkpedia-advertisements.json`. The website shows a file only while a campaign in arkpedia-data's `sponsor-campaigns.json` names it. |
 | `originals/` | Preserved original image files. |
