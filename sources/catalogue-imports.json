@@ -9682,5 +9682,25 @@
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/a1728f46fe6a072c8a350d828d42eb3d95659d01/item/SINGLE_75_0_1_GACHA_10.png",
     "sha256": "2b0dd7797a6990433a162eb4b806d3c3afae0d960a276594150e062138ac72dc",
     "importer": "reward-icons"
+  },
+  "five-star-icons/Meteorite - Summer Flowers FA240.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/avatar/char_219_meteo_summer%2322.png",
+    "sha256": "753c6fc6f4c99934bac6fcbafdd26f179f1fc32c10f1741f3b9282a5067eb782"
+  },
+  "six-star-icons/Ray - Summer Flowers FA098.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/avatar/char_4117_ray_summer%2322.png",
+    "sha256": "cfef66f3f493ddb493ca156dc79c3bcad63b386939ba28bccd34a799da12c1d8"
+  },
+  "skill-icons/Aphrissa - Prompt Criticality.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/skill/skill_icon_skchr_aphris_2.png",
+    "sha256": "c7d354344bd8429a65b8288940143a75b808590ae144cea7129571d7cd92b25b"
+  },
+  "skill-icons/Pedro - Marker Bolt.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/skill/skill_icon_skchr_pedro_1.png",
+    "sha256": "6365cbd9bac9eefdf2bb1d3e2a6c14bb9c400be897a6f3d0c7507c18544e9429"
+  },
+  "skill-icons/Pedro - Staggered Evacuation.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/skill/skill_icon_skchr_pedro_2.png",
+    "sha256": "937735a0a6381560f3fb678d244a50a7aa5f48a83ac4ef72fee05ac43efd0026"
   }
 }

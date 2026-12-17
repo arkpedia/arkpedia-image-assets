@@ -27446,6 +27446,31 @@
       "sourcePath": "item/SINGLE_75_0_1_GACHA_10.png",
       "sourceBlob": "0e5756314d8dec50c0063a005bf1fcacdc69dc73",
       "maxWidth": 183
+    },
+    "five-star-icons/Meteorite - Summer Flowers FA240.webp": {
+      "sourcePath": "avatar/char_219_meteo_summer#22.png",
+      "sourceBlob": "330ec639e054d1ee0df6e82ec1f79ef7376da05f",
+      "maxWidth": 180
+    },
+    "six-star-icons/Ray - Summer Flowers FA098.webp": {
+      "sourcePath": "avatar/char_4117_ray_summer#22.png",
+      "sourceBlob": "540961d2cc0ce7cdd575acbe2014630502a6ec9d",
+      "maxWidth": 180
+    },
+    "skill-icons/Aphrissa - Prompt Criticality.webp": {
+      "sourcePath": "skill/skill_icon_skchr_aphris_2.png",
+      "sourceBlob": "01bc82452e1a21597da8aac074ac25a04fdf1b0b",
+      "maxWidth": 128
+    },
+    "skill-icons/Pedro - Marker Bolt.webp": {
+      "sourcePath": "skill/skill_icon_skchr_pedro_1.png",
+      "sourceBlob": "5ba388c4776aa0c94ca490e461f3b46537774e9b",
+      "maxWidth": 128
+    },
+    "skill-icons/Pedro - Staggered Evacuation.webp": {
+      "sourcePath": "skill/skill_icon_skchr_pedro_2.png",
+      "sourceBlob": "b7ffad79e509dc8e344f7ae7d5fca5593cbf4140",
+      "maxWidth": 128
     }
   },
   "namingSource": {
