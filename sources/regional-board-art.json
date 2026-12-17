@@ -199,6 +199,26 @@
       "bytes": 1644897
     }
   },
+  "regional-board-art/jp/b20793b966528f4e7e1043dcc8f4550675cf2d05.webp": {
+    "server": "jp",
+    "subject": "Deterministic Chaos",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261211/2f8ea210ca0d6da7077e82c92608de62.png",
+    "sha1": "b20793b966528f4e7e1043dcc8f4550675cf2d05",
+    "downloaded": {
+      "sha1": "b20793b966528f4e7e1043dcc8f4550675cf2d05",
+      "bytes": 2575737
+    }
+  },
+  "regional-board-art/jp/bc64678790782bef04b5ae72ca0c5883fab0d8e7.webp": {
+    "server": "jp",
+    "subject": "Standard Pool #182 (Global)",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261211/ecfed0d425d43985405ce53715ff499e.png",
+    "sha1": "bc64678790782bef04b5ae72ca0c5883fab0d8e7",
+    "downloaded": {
+      "sha1": "bc64678790782bef04b5ae72ca0c5883fab0d8e7",
+      "bytes": 2187126
+    }
+  },
   "regional-board-art/jp/c89fc4161d5e7f17073393117744c3b796e8e1a8.webp": {
     "server": "jp",
     "subject": "[Rerun] A Flurry to the Flame Rerun",
@@ -297,6 +317,16 @@
     "downloaded": {
       "sha1": "19707e1b0fd7405318b373e50c4630be5655623f",
       "bytes": 109260
+    }
+  },
+  "regional-board-art/kr/1ac933b4082ba2ddd3d77ecf324c3d2be4f0f12d.webp": {
+    "server": "kr",
+    "subject": "Deterministic Chaos",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261215/98efa72ba9e37ea328a358d49a199709.jpg",
+    "sha1": "1ac933b4082ba2ddd3d77ecf324c3d2be4f0f12d",
+    "downloaded": {
+      "sha1": "1ac933b4082ba2ddd3d77ecf324c3d2be4f0f12d",
+      "bytes": 1348299
     }
   },
   "regional-board-art/kr/2de6d4dcf3527f3aa14e4c66d32d1c425dc32680.webp": {
