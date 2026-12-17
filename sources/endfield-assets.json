@@ -103,6 +103,13 @@
     "sha256": "f4dfcb4a8420c5beaf41ff50d923879a9b6a2bbbcb3907de8f547f09c2548c11",
     "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
+  "endfield/character-stories/Mimino.webp": {
+    "title": "File:Mimino Banner.png",
+    "url": "https://endfield.wiki.gg/images/Mimino_Banner.png?333ec0",
+    "wikiSha1": "333ec05a5b0bc3fe14b95973e5d4699781ea7bc9",
+    "sha256": "2e658a85ae8178685e0bc5969c9c7faa96ba64c14ddd2504654cd207a00d55b4",
+    "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
+  },
   "endfield/character-stories/Rossi.webp": {
     "title": "File:Rossi Banner.png",
     "url": "https://endfield.wiki.gg/images/Rossi_Banner.png?5ba997",
@@ -305,6 +312,11 @@
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0038_purrche.png",
     "sha256": "bf124db4e4dd9afb0d7d4b625238279354526445b3cb11dae4c48ec499600c47",
     "processing": "555me/EndfieldAssets (235x969) -> 235x969 WebP"
+  },
+  "endfield/gacha/chr_0039_mimino.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0039_mimino.png",
+    "sha256": "014c10ccf66e039ac5c2e7fb604f091ce98393583260766930230553815ddd54",
+    "processing": "555me/EndfieldAssets (235x985) -> 235x985 WebP"
   },
   "endfield/gacha/chr_0040_sweetpie.webp": {
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0040_sweetpie.png",
@@ -868,6 +880,11 @@
     "sha256": "462a6da5d3f07c96db716cc45a499b5a61650d67e37374b2bc6278f89277bb83",
     "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
   },
+  "endfield/operators/Mimino.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0039_mimino.png",
+    "sha256": "72480f9e847f22ec56ab87665ed24df9647353838871b5d1a61bdd283a4b5490",
+    "processing": "555me/EndfieldAssets (150x210) -> 150x210 WebP"
+  },
   "endfield/operators/Perlica.webp": {
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/charicon/icon_chr_0004_pelica.png",
     "sha256": "33575b25b5988088a396edfebd3fbbb41b6991eceda3c71c0ae266b482b4b85a",
@@ -1369,6 +1386,17 @@
     "artist": "黑犬",
     "processing": "endfield.wiki.gg (1920x1080) -> 1920x1080 WebP"
   },
+  "endfield/potential/item_pic_1_chr_0039_mimino.webp": {
+    "title": "File:Snapshot Mimino 1.png",
+    "url": "https://endfield.wiki.gg/images/Snapshot_Mimino_1.png?1b21cc",
+    "wikiSha1": "1b21cc536e7c24038b82229b0ea482fc00058824",
+    "sha256": "49dfac1222d857ed5e531cad7ab40f4cee10a7236593a99f6115373d1df2cdf2",
+    "pictureItem": "item_pic_1_chr_0039_mimino",
+    "pictureTitle": "A Morning on Simonch",
+    "potential": 1,
+    "artist": "migolu",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1920x1080 WebP"
+  },
   "endfield/potential/item_pic_1_chr_0040_sweetpie.webp": {
     "title": "File:Snapshot Kay 1.png",
     "url": "https://endfield.wiki.gg/images/Snapshot_Kay_1.png?40bda1",
@@ -1776,6 +1804,17 @@
     "artist": "怂松鼠",
     "processing": "endfield.wiki.gg (1920x1080) -> 1920x1080 WebP"
   },
+  "endfield/potential/item_pic_3_chr_0039_mimino.webp": {
+    "title": "File:Snapshot Mimino 3.png",
+    "url": "https://endfield.wiki.gg/images/Snapshot_Mimino_3.png?216cc8",
+    "wikiSha1": "216cc856b99b831ad1ba795494b57858d5c6fc89",
+    "sha256": "2c59dc405bd3de9fdc2878644b7e8743156d993b351d59bfb09f1e5346a58547",
+    "pictureItem": "item_pic_3_chr_0039_mimino",
+    "pictureTitle": "An Invite After an Operation",
+    "potential": 3,
+    "artist": "寺田てら",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1920x1080 WebP"
+  },
   "endfield/potential/item_pic_3_chr_0040_sweetpie.webp": {
     "title": "File:Snapshot Kay 3.png",
     "url": "https://endfield.wiki.gg/images/Snapshot_Kay_3.png?37e47c",
@@ -2172,6 +2211,17 @@
     "artist": "とびはち",
     "processing": "endfield.wiki.gg (1920x1080) -> 1920x1080 WebP"
   },
+  "endfield/potential/item_pic_5_chr_0039_mimino.webp": {
+    "title": "File:Snapshot Mimino 5.png",
+    "url": "https://endfield.wiki.gg/images/Snapshot_Mimino_5.png?c4e8ab",
+    "wikiSha1": "c4e8ab46e8979828f170b3b0f7a220f81db3fd7f",
+    "sha256": "653e4e21e1fbab2b49716e8226aa84799adf97fffbfe92c66e3268ee426fab93",
+    "pictureItem": "item_pic_5_chr_0039_mimino",
+    "pictureTitle": "An Idle Moment Post-Training",
+    "potential": 5,
+    "artist": "a0ri",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1920x1080 WebP"
+  },
   "endfield/potential/item_pic_5_chr_0040_sweetpie.webp": {
     "title": "File:Snapshot Kay 5.png",
     "url": "https://endfield.wiki.gg/images/Snapshot_Kay_5.png?77d8f8",
@@ -2566,6 +2616,17 @@
     "pictureTitle": "RAWR!",
     "potential": 1,
     "artist": "黑犬",
+    "processing": "endfield.wiki.gg (1920x1080) -> 192x108 WebP"
+  },
+  "endfield/potential/thumb/item_pic_1_chr_0039_mimino.webp": {
+    "title": "File:Snapshot Mimino 1.png",
+    "url": "https://endfield.wiki.gg/images/Snapshot_Mimino_1.png?1b21cc",
+    "wikiSha1": "1b21cc536e7c24038b82229b0ea482fc00058824",
+    "sha256": "49dfac1222d857ed5e531cad7ab40f4cee10a7236593a99f6115373d1df2cdf2",
+    "pictureItem": "item_pic_1_chr_0039_mimino",
+    "pictureTitle": "A Morning on Simonch",
+    "potential": 1,
+    "artist": "migolu",
     "processing": "endfield.wiki.gg (1920x1080) -> 192x108 WebP"
   },
   "endfield/potential/thumb/item_pic_1_chr_0040_sweetpie.webp": {
@@ -2975,6 +3036,17 @@
     "artist": "怂松鼠",
     "processing": "endfield.wiki.gg (1920x1080) -> 192x108 WebP"
   },
+  "endfield/potential/thumb/item_pic_3_chr_0039_mimino.webp": {
+    "title": "File:Snapshot Mimino 3.png",
+    "url": "https://endfield.wiki.gg/images/Snapshot_Mimino_3.png?216cc8",
+    "wikiSha1": "216cc856b99b831ad1ba795494b57858d5c6fc89",
+    "sha256": "2c59dc405bd3de9fdc2878644b7e8743156d993b351d59bfb09f1e5346a58547",
+    "pictureItem": "item_pic_3_chr_0039_mimino",
+    "pictureTitle": "An Invite After an Operation",
+    "potential": 3,
+    "artist": "寺田てら",
+    "processing": "endfield.wiki.gg (1920x1080) -> 192x108 WebP"
+  },
   "endfield/potential/thumb/item_pic_3_chr_0040_sweetpie.webp": {
     "title": "File:Snapshot Kay 3.png",
     "url": "https://endfield.wiki.gg/images/Snapshot_Kay_3.png?37e47c",
@@ -3369,6 +3441,17 @@
     "pictureTitle": "Moment of a Beautiful Dream",
     "potential": 5,
     "artist": "とびはち",
+    "processing": "endfield.wiki.gg (1920x1080) -> 192x108 WebP"
+  },
+  "endfield/potential/thumb/item_pic_5_chr_0039_mimino.webp": {
+    "title": "File:Snapshot Mimino 5.png",
+    "url": "https://endfield.wiki.gg/images/Snapshot_Mimino_5.png?c4e8ab",
+    "wikiSha1": "c4e8ab46e8979828f170b3b0f7a220f81db3fd7f",
+    "sha256": "653e4e21e1fbab2b49716e8226aa84799adf97fffbfe92c66e3268ee426fab93",
+    "pictureItem": "item_pic_5_chr_0039_mimino",
+    "pictureTitle": "An Idle Moment Post-Training",
+    "potential": 5,
+    "artist": "a0ri",
     "processing": "endfield.wiki.gg (1920x1080) -> 192x108 WebP"
   },
   "endfield/potential/thumb/item_pic_5_chr_0040_sweetpie.webp": {
@@ -4388,6 +4471,34 @@
     "growthRevision": "3ac2c39c0b9ceafd6d8d656b34b0ba62b988195b",
     "processing": "555me/EndfieldAssets (98x100) -> 99x99 WebP"
   },
+  "endfield/skill/chr_0039_mimino_ComboSkill.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_mimino_01.png",
+    "sha256": "647143152fc476c39bf7f8ee4a747eafe0721192c368ba33a4cb238a9cf24ba5",
+    "skillIcon": "icon_combo_skill_mimino_01",
+    "growthRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "processing": "555me/EndfieldAssets (93x95) -> 85x85 WebP"
+  },
+  "endfield/skill/chr_0039_mimino_NormalAttack.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_attack_pistol.png",
+    "sha256": "ce2426c6aac9e5a73cca956db97d73696a4ac69d4d469cbca35f83ba4906ce22",
+    "skillIcon": "icon_attack_pistol",
+    "growthRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "processing": "555me/EndfieldAssets (91x92) -> 89x89 WebP"
+  },
+  "endfield/skill/chr_0039_mimino_NormalSkill.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_skill_mimino_01.png",
+    "sha256": "f6271f410c89d504da1b83622a470b8cd14e71ecc3e33c7636f6bb879e4d66cb",
+    "skillIcon": "icon_skill_mimino_01",
+    "growthRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "processing": "555me/EndfieldAssets (100x97) -> 100x100 WebP"
+  },
+  "endfield/skill/chr_0039_mimino_UltimateSkill.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_ultimate_skill_mimino_01.png",
+    "sha256": "99f4aefa8370f2fd5e934908288dc23b4f3600eeb31c8c5fae31503010854b14",
+    "skillIcon": "icon_ultimate_skill_mimino_01",
+    "growthRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "processing": "555me/EndfieldAssets (93x92) -> 82x82 WebP"
+  },
   "endfield/skill/chr_0040_sweetpie_ComboSkill.webp": {
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/skillicon/icon_combo_skill_sweetpie_01.png",
     "sha256": "63972132903bf426c450b4db31b4219f104455599ebeaba445fd68244392bed1",
@@ -4590,6 +4701,11 @@
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0038_purrche.png",
     "sha256": "08a39e3c63dc296a2c0a81cf645bdd0f0fe5b5c28c307538c3223c1357ab2717",
     "processing": "555me/EndfieldAssets (2014x1982) -> 2014x1982 WebP"
+  },
+  "endfield/splash/chr_0039_mimino.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0039_mimino.png",
+    "sha256": "4aa8e6667cfe60570f3b42b61cde23bd81c5a865e1bb447ad4887cbb4aceba63",
+    "processing": "555me/EndfieldAssets (2048x1773) -> 2048x1773 WebP"
   },
   "endfield/splash/chr_0040_sweetpie.webp": {
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/characterportrait/chr_0040_sweetpie.png",
@@ -4966,6 +5082,11 @@
   "endfield/weapons/wpn_pistol_0012.webp": {
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/itemiconbig/wpn_pistol_0012.png",
     "sha256": "5b2220461e29416bebe39d94f818e94ec08692cb76e018ecc6a708dc2d4a79fb",
+    "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
+  },
+  "endfield/weapons/wpn_pistol_0013.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/itemiconbig/wpn_pistol_0013.png",
+    "sha256": "39f1ac885d8faafcb23be2166702c82a3dc1ae6839b3b672a266f542d30b4686",
     "processing": "555me/EndfieldAssets (254x254) -> 254x254 WebP"
   },
   "endfield/weapons/wpn_sword_0003.webp": {
