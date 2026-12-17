@@ -34,6 +34,8 @@ DATA_FALLBACK_PIN = '3ac2c39c0b9ceafd6d8d656b34b0ba62b988195b'
 SPRITES_BASE = 'assets/beyond/dynamicassets/gameplay/ui/sprites'
 CHARICON_DIR = f'{SPRITES_BASE}/charicon'
 CHARACTER_PORTRAIT_DIR = f'{SPRITES_BASE}/characterportrait'
+# The tall card of the headhunting results screen.
+CHAR_GACHA_DIR = f'{SPRITES_BASE}/chargacha'
 ITEM_ICON_DIR = f'{SPRITES_BASE}/itemiconbig'
 MONSTERICONBIG_DIR = f'{SPRITES_BASE}/monstericonbig'
 LOADING_DIR = f'{SPRITES_BASE}/loading'
@@ -44,6 +46,7 @@ SSL = ssl.create_default_context(cafile=certifi.where())
 CATEGORY_MAP = (
     ('operators', 'operators'),
     ('operators', 'splash'),
+    ('operators', 'gacha'),
     ('bosses', 'bosses'),
     ('maps', 'maps'),
     ('stories', 'stories'),
@@ -201,6 +204,9 @@ def collect_entries(data, reference=None):
                     if target not in seen:
                         seen.add(target)
                         entries.append({'category': 'skill', 'target': target, 'item': skill})
+            elif category == 'gacha':
+                # Checked above: the splash of the same operators comes first.
+                image = f"endfield/gacha/{item['id']}.webp"
             else:
                 image = item.get('image')
             if not image:
@@ -398,11 +404,11 @@ def convert_image(raw_bytes, category):
             image = source.convert('RGBA')
             image.thumbnail((ICON_MAX_SIZE, ICON_MAX_SIZE), Image.Resampling.LANCZOS)
             quality = 90
-        elif category in ('splash', 'icon', 'skill'):
+        elif category in ('splash', 'gacha', 'icon', 'skill'):
             image = source.convert('RGBA')
             if image.getchannel('A').getextrema() != (0, 255):
                 raise ValueError(f'Expected a transparent Endfield {category} image')
-            # Keep splash canvases intact. Center only the small white glyphs,
+            # Keep splash and headhunting canvases intact. Center only the small white glyphs,
             # whose source sprites include uneven transparent atlas margins.
             if category in ('icon', 'skill'):
                 glyph = image.crop(image.getbbox())
@@ -571,6 +577,8 @@ def resolve_missing_asset(entry, map_lookup, gh_client, wiki_info_fn=wiki_image_
         candidates = operator_asset_candidates(item)
     elif category == 'splash':
         candidates = [f"{CHARACTER_PORTRAIT_DIR}/{item['id']}.png"]
+    elif category == 'gacha':
+        candidates = [f"{CHAR_GACHA_DIR}/{item['id']}.png"]
     elif category == 'weapons':
         candidates = [f"{ITEM_ICON_DIR}/{item['id']}.png"]
     elif category == 'skill':
