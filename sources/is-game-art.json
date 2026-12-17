@@ -159,8 +159,8 @@
       "sourceBlob": "75b3ebf6be4fa011939c894b676304dd5cedb33a"
     },
     "content-art/integrated-strategies/choicepic/ap_drop.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "774d93398fc56df29b4f55e406edda1a9df451e9",
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
       "sourcePath": "assets/dyn/arts/ui/rogueliketopic/choicepic/ap_drop.png",
       "sourceBlob": "048273b47634d2cc6bdc0a552179ca88223c05f1"
     },
@@ -219,8 +219,8 @@
       "sourceBlob": "d648e43ae7dc65df4a950f328cb4bc8e4d5e75c8"
     },
     "content-art/integrated-strategies/choicepic/employ.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "774d93398fc56df29b4f55e406edda1a9df451e9",
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
       "sourcePath": "assets/dyn/arts/ui/rogueliketopic/choicepic/employ.png",
       "sourceBlob": "e70021c440208f6b7cbdc6caceda64d4229303ac"
     },
@@ -297,8 +297,8 @@
       "sourceBlob": "271e1db7b400b231cdeda36e737fb355ba3c4aff"
     },
     "content-art/integrated-strategies/choicepic/sacrifice_scrap.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "774d93398fc56df29b4f55e406edda1a9df451e9",
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
       "sourcePath": "assets/dyn/arts/ui/rogueliketopic/choicepic/sacrifice_scrap.png",
       "sourceBlob": "44d6c8c0813eb244d0e6f197d51c73df7615892e"
     },
@@ -315,8 +315,8 @@
       "sourceBlob": "c475660182609856374e7cf88f04409ea1d93799"
     },
     "content-art/integrated-strategies/choicepic/scrap_drop.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "774d93398fc56df29b4f55e406edda1a9df451e9",
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
       "sourcePath": "assets/dyn/arts/ui/rogueliketopic/choicepic/scrap_drop.png",
       "sourceBlob": "2cc95d2f311ee1e4ff8fb69461bcf48fe50c4d46"
     },
@@ -363,8 +363,8 @@
       "sourceBlob": "66e24af7ead2c6520920d577aa80eafa4e9c5c60"
     },
     "content-art/integrated-strategies/choicepic/weather_change.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "774d93398fc56df29b4f55e406edda1a9df451e9",
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
       "sourcePath": "assets/dyn/arts/ui/rogueliketopic/choicepic/weather_change.png",
       "sourceBlob": "c2ac90807a980dfa611742e0aa8e0755aef4b1a2"
     },
@@ -381,8 +381,8 @@
       "sourceBlob": "f5e497264e480daab880312cf624a550b0a1e1e5"
     },
     "content-art/integrated-strategies/choicepic/zone_end.webp": {
-      "sourceRegion": "cn",
-      "sourceCommit": "774d93398fc56df29b4f55e406edda1a9df451e9",
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
       "sourcePath": "assets/dyn/arts/ui/rogueliketopic/choicepic/zone_end.png",
       "sourceBlob": "ed620716f7c760a56bb0feaa5bdac0ff47bf4d2d"
     },
