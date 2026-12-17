@@ -9702,5 +9702,70 @@
   "skill-icons/Pedro - Staggered Evacuation.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/skill/skill_icon_skchr_pedro_2.png",
     "sha256": "937735a0a6381560f3fb678d244a50a7aa5f48a83ac4ef72fee05ac43efd0026"
+  },
+  "content-art/furni_set_aphrissaRoom-cn.webp": {
+    "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/7f588cf5ef0562b9e70e459c58ccba9a29198013/assets/dyn/arts/ui/furnithemes/furni_set_aphrissaroom.png",
+    "sha256": "c3d1219d3a2fe116d6f40e8d455742e3a9c7650d2e2ce400cf9ab94f50cc65fe",
+    "importer": "furniture-art"
+  },
+  "content-art/furni_set_aphrissaRoom-en.webp": {
+    "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/05c4008a0fa9313f2157eb0587eaec30f46011e1/assets/dyn/arts/ui/furnithemes/furni_set_aphrissaroom.png",
+    "sha256": "c3d1219d3a2fe116d6f40e8d455742e3a9c7650d2e2ce400cf9ab94f50cc65fe",
+    "importer": "furniture-art"
+  },
+  "item-icons/act21mini_token_shred.png": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/item/act21mini_token_shred.png",
+    "sha256": "c78136865334aac8073aa34d632d93ac501d9096e0aa916c57f124ecbde2547d",
+    "importer": "item-icons"
+  },
+  "stages-images/bd-1.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_01.png",
+    "sha256": "3145c3d818cae605dd4df95bb110774bfcf55dd50131c49bee448d4381cdbe20",
+    "importer": "stage-renders"
+  },
+  "stages-images/bd-2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_02.png",
+    "sha256": "6254c0ecf0d8b0336e82521c64d16e415f1108dd1db88b2d10f320eaba9163f5",
+    "importer": "stage-renders"
+  },
+  "stages-images/bd-3.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_03.png",
+    "sha256": "3fad2b92e726c740f1bcf4bfe97d10c2ba7284e157dd2f1156ae6fbbcad03aea",
+    "importer": "stage-renders"
+  },
+  "stages-images/bd-4.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_04.png",
+    "sha256": "8e835954e08001bb6ba57c7bfef5890754b3875f2012b8ab31427c5cc1897f94",
+    "importer": "stage-renders"
+  },
+  "stages-images/bd-5.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_05.png",
+    "sha256": "aa8fb36207e7b43b779d596c96d404a4d5d918a386539431c4c5caac98e91f72",
+    "importer": "stage-renders"
+  },
+  "stages-images/bd-6.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_06.png",
+    "sha256": "2974e5e664bde0e5a0923ccbafd06699d086d14e0f9ea4dba9a0d54c41819565",
+    "importer": "stage-renders"
+  },
+  "stages-images/bd-7.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_07.png",
+    "sha256": "bd5312074ccf0f282af87316c505282b5031e1f9c98e4169509a5d0f83a7e1e7",
+    "importer": "stage-renders"
+  },
+  "stages-images/bd-8.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_08.png",
+    "sha256": "68638fa043f6dd8f085e3073cebeafcd18fee9dcd6cb7b089df6412079ae329c",
+    "importer": "stage-renders"
+  },
+  "stages-images/bd-s-1.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_s01.png",
+    "sha256": "c64a06875a6ca5535a41c5a1eb5f1998ca409fc322651cf613e3a5c2d9ce35d5",
+    "importer": "stage-renders"
+  },
+  "stages-images/bd-s-2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_s02.png",
+    "sha256": "8ce9b8220f4c48a6cd7c5805d52ba1fbf7038f095c535e2bddcc7526ca4d30c6",
+    "importer": "stage-renders"
   }
 }

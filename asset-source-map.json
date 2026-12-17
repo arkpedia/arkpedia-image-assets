@@ -27471,6 +27471,61 @@
       "sourcePath": "skill/skill_icon_skchr_pedro_2.png",
       "sourceBlob": "b7ffad79e509dc8e344f7ae7d5fca5593cbf4140",
       "maxWidth": 128
+    },
+    "item-icons/act21mini_token_shred.png": {
+      "sourcePath": "item/act21mini_token_shred.png",
+      "sourceBlob": "f671472077149888145df34d3bef9a488ae5c012",
+      "maxWidth": 183
+    },
+    "stages-images/bd-1.webp": {
+      "sourcePath": "map/act21mini_01.png",
+      "sourceBlob": "ac84e29d4e04d074b269cebbc0ac19af44ad9e7f",
+      "maxWidth": 512
+    },
+    "stages-images/bd-2.webp": {
+      "sourcePath": "map/act21mini_02.png",
+      "sourceBlob": "95c4793f516341169b7a4499fb239d95d588e965",
+      "maxWidth": 512
+    },
+    "stages-images/bd-3.webp": {
+      "sourcePath": "map/act21mini_03.png",
+      "sourceBlob": "d5a9b55fe0ffb14ba3fdfaa53aee54e514703a3d",
+      "maxWidth": 512
+    },
+    "stages-images/bd-4.webp": {
+      "sourcePath": "map/act21mini_04.png",
+      "sourceBlob": "3de877287dfd7fca87fb8934b249ce9bd308f1ce",
+      "maxWidth": 512
+    },
+    "stages-images/bd-5.webp": {
+      "sourcePath": "map/act21mini_05.png",
+      "sourceBlob": "588083206be586ed6cf375f7b52910011983db00",
+      "maxWidth": 512
+    },
+    "stages-images/bd-6.webp": {
+      "sourcePath": "map/act21mini_06.png",
+      "sourceBlob": "381084412461b3f1d737ab70e9cd868c02d7df88",
+      "maxWidth": 512
+    },
+    "stages-images/bd-7.webp": {
+      "sourcePath": "map/act21mini_07.png",
+      "sourceBlob": "b6594aecc3dd53fc47033fbe85b01a1c54c405d4",
+      "maxWidth": 512
+    },
+    "stages-images/bd-8.webp": {
+      "sourcePath": "map/act21mini_08.png",
+      "sourceBlob": "4f1add39cbd1a4bc7014cb7c0874090a0090a118",
+      "maxWidth": 512
+    },
+    "stages-images/bd-s-1.webp": {
+      "sourcePath": "map/act21mini_s01.png",
+      "sourceBlob": "a8a60bf04d66465e4f0f3bee574810fb63a6f725",
+      "maxWidth": 512
+    },
+    "stages-images/bd-s-2.webp": {
+      "sourcePath": "map/act21mini_s02.png",
+      "sourceBlob": "e2e4a4e3629f1ef56c7ca916c66558d086911a85",
+      "maxWidth": 512
     }
   },
   "namingSource": {
