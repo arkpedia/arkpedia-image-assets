@@ -131,6 +131,186 @@
     "sha256": "0923d84a4ad39fb03eb32d431bc098c0ba4c496732ac3b7671728d60fbcc527d",
     "processing": "endfield.wiki.gg (900x352) -> 900x352 WebP"
   },
+  "endfield/gacha/chr_0002_endminm.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0002_endminm.png",
+    "sha256": "b5bc5a7a0683f423a3d64dfd6b99fefbb05e097182448a468312204e7b03fd12",
+    "processing": "555me/EndfieldAssets (235x1203) -> 235x1203 WebP"
+  },
+  "endfield/gacha/chr_0003_endminf.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0003_endminf.png",
+    "sha256": "3f1fe175ee1d5ac9b2075f83cd4396f88d50d92073db384ae38c4f6ffd2f6b54",
+    "processing": "555me/EndfieldAssets (235x909) -> 235x909 WebP"
+  },
+  "endfield/gacha/chr_0004_pelica.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0004_pelica.png",
+    "sha256": "f5dc1827dee61e5dcd58b667c1bc251d8460784e38852f07ac45959db2529b7f",
+    "processing": "555me/EndfieldAssets (235x1203) -> 235x1203 WebP"
+  },
+  "endfield/gacha/chr_0005_chen.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0005_chen.png",
+    "sha256": "c4c2fa5654bbd851fdad3df931a301b64f282b95a92c0cda721816cd029aeb7a",
+    "processing": "555me/EndfieldAssets (235x1012) -> 235x1012 WebP"
+  },
+  "endfield/gacha/chr_0006_wolfgd.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0006_wolfgd.png",
+    "sha256": "dd9330342333d5da7366ab9e90ffeade62fcda60eb1c09bb7eb0aefcadc8893c",
+    "processing": "555me/EndfieldAssets (235x940) -> 235x940 WebP"
+  },
+  "endfield/gacha/chr_0007_ikut.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0007_ikut.png",
+    "sha256": "94f983b177b1624cc08593e2a2a93a923250a986663626f4b8458fb5dd9d7e76",
+    "processing": "555me/EndfieldAssets (235x1025) -> 235x1025 WebP"
+  },
+  "endfield/gacha/chr_0009_azrila.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0009_azrila.png",
+    "sha256": "0a368707276dcfec42ba3ed8ce2c371d9970464f9abfb691150f6f47470923aa",
+    "processing": "555me/EndfieldAssets (235x1173) -> 235x1173 WebP"
+  },
+  "endfield/gacha/chr_0011_seraph.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0011_seraph.png",
+    "sha256": "0223209434045af6d14c129ff95982831be041dd4534b062c381897fae2d6a73",
+    "processing": "555me/EndfieldAssets (235x1203) -> 235x1203 WebP"
+  },
+  "endfield/gacha/chr_0012_avywen.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0012_avywen.png",
+    "sha256": "8838aefa8e629062422eccf7d09433e618484409150726f4ae3ce4355c23204c",
+    "processing": "555me/EndfieldAssets (235x1181) -> 235x1181 WebP"
+  },
+  "endfield/gacha/chr_0013_aglina.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0013_aglina.png",
+    "sha256": "0c2a8af9d092ecc6e584fd92d47819f07ac4081d2592f53d4fec6e84878807f9",
+    "processing": "555me/EndfieldAssets (235x1203) -> 235x1203 WebP"
+  },
+  "endfield/gacha/chr_0014_aurora.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0014_aurora.png",
+    "sha256": "bf79b2dfafa19382b810144b53985f6f2834c992dd0fc45d0c31a8103ebe75dd",
+    "processing": "555me/EndfieldAssets (235x944) -> 235x944 WebP"
+  },
+  "endfield/gacha/chr_0015_lifeng.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0015_lifeng.png",
+    "sha256": "e4f42df34ac04b13993ff6e464ca7e38cb93b132ba8a9013471ad103aff3ce49",
+    "processing": "555me/EndfieldAssets (235x1108) -> 235x1108 WebP"
+  },
+  "endfield/gacha/chr_0016_laevat.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0016_laevat.png",
+    "sha256": "b89e0fc97dd71b502eff685e2622a99a9149ff071aef07751e156581f000d11b",
+    "processing": "555me/EndfieldAssets (235x1021) -> 235x1021 WebP"
+  },
+  "endfield/gacha/chr_0017_yvonne.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0017_yvonne.png",
+    "sha256": "e7f2984a53f40970089c45d27c79d088840a83121ead1e189bc6d9419bbccddf",
+    "processing": "555me/EndfieldAssets (235x1060) -> 235x1060 WebP"
+  },
+  "endfield/gacha/chr_0018_dapan.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0018_dapan.png",
+    "sha256": "1068a08d6d2235490ae7d21f61d6ea17f5850fc13c6c0e737c7f060030d3ed15",
+    "processing": "555me/EndfieldAssets (235x866) -> 235x866 WebP"
+  },
+  "endfield/gacha/chr_0019_karin.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0019_karin.png",
+    "sha256": "2bf4580f662159c6e4de37fa87dfba948102e73d07c01ff03e7a3860458f6e30",
+    "processing": "555me/EndfieldAssets (235x962) -> 235x962 WebP"
+  },
+  "endfield/gacha/chr_0020_meurs.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0020_meurs.png",
+    "sha256": "14b6bca09b24cf55adf8f4812b0a8e8329687e4c25d5d6071bad2ae57157bdff",
+    "processing": "555me/EndfieldAssets (235x995) -> 235x995 WebP"
+  },
+  "endfield/gacha/chr_0021_whiten.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0021_whiten.png",
+    "sha256": "1a7e055de3cf728fdb4b0b3da6794db93d1e8bc6ba87be3e89f4e20f9f440b18",
+    "processing": "555me/EndfieldAssets (235x975) -> 235x975 WebP"
+  },
+  "endfield/gacha/chr_0022_bounda.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0022_bounda.png",
+    "sha256": "d95a8fd4d5ef05e2e24c7a2393aaca7bd0eac16f2c2c180b7be9b74ed962ac0d",
+    "processing": "555me/EndfieldAssets (235x983) -> 235x983 WebP"
+  },
+  "endfield/gacha/chr_0023_antal.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0023_antal.png",
+    "sha256": "4d03d91a4b59acc22422e621062f8a934e0419957aadf2c8bc8d68e847c1c22a",
+    "processing": "555me/EndfieldAssets (235x976) -> 235x976 WebP"
+  },
+  "endfield/gacha/chr_0024_deepfin.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0024_deepfin.png",
+    "sha256": "a10eb81510b56690c7645b5799b0bb03bcf5e036ac2fc3fc276148b253dae09f",
+    "processing": "555me/EndfieldAssets (235x975) -> 235x975 WebP"
+  },
+  "endfield/gacha/chr_0025_ardelia.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0025_ardelia.png",
+    "sha256": "da82ca535f6c7c65c38f0d427c5912f291a6c12a84413ece7f1221c364a7818c",
+    "processing": "555me/EndfieldAssets (235x1018) -> 235x1018 WebP"
+  },
+  "endfield/gacha/chr_0026_lastrite.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0026_lastrite.png",
+    "sha256": "96d2e9111ba17df161e41688dfd54ccbf6a12e32e6c15d1a98209f6a06bf5c99",
+    "processing": "555me/EndfieldAssets (235x1098) -> 235x1098 WebP"
+  },
+  "endfield/gacha/chr_0027_tangtang.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0027_tangtang.png",
+    "sha256": "7d4bfa1fca75c5f4e05ba72b963f7b3c87727a23554c0d7598b46959c3e29737",
+    "processing": "555me/EndfieldAssets (235x967) -> 235x967 WebP"
+  },
+  "endfield/gacha/chr_0028_wulfa.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0028_wulfa.png",
+    "sha256": "376b10652d74f28ec59df024a126c4d49b04b89cdc33e4407ef3a012219bc111",
+    "processing": "555me/EndfieldAssets (235x1179) -> 235x1179 WebP"
+  },
+  "endfield/gacha/chr_0029_pograni.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0029_pograni.png",
+    "sha256": "acff679761a4c85e8769155d59a424621dd707f9c63b36457cd7457400270538",
+    "processing": "555me/EndfieldAssets (235x1058) -> 235x1058 WebP"
+  },
+  "endfield/gacha/chr_0030_zhuangfy.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0030_zhuangfy.png",
+    "sha256": "b950597a168d314b79b487808cc6a098ae876ae9faf32f22f3355c2f7c2955b7",
+    "processing": "555me/EndfieldAssets (235x1126) -> 235x1126 WebP"
+  },
+  "endfield/gacha/chr_0031_mifu.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0031_mifu.png",
+    "sha256": "675adb2fe955ffcb3a28a728cfa190c66da9cef601133499121ef0df4d867bc7",
+    "processing": "555me/EndfieldAssets (235x1005) -> 235x1005 WebP"
+  },
+  "endfield/gacha/chr_0032_lizhiyan.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0032_lizhiyan.png",
+    "sha256": "c550246bdaf6410dba5643c89884816a2af2587cb086f2e9ae53b9cf4b96a82d",
+    "processing": "555me/EndfieldAssets (235x1203) -> 235x1203 WebP"
+  },
+  "endfield/gacha/chr_0033_camille.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0033_camille.png",
+    "sha256": "183943cb1f72c3525ebc5238c333fbedc327c8e01801b0bd85129d91895d5b5d",
+    "processing": "555me/EndfieldAssets (235x1143) -> 235x1143 WebP"
+  },
+  "endfield/gacha/chr_0034_typhoea.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0034_typhoea.png",
+    "sha256": "6cd40b2d1de950b71fd619d3ba49a92cc5be0fcfd9b83604cc9457aec24719bb",
+    "processing": "555me/EndfieldAssets (235x1057) -> 235x1057 WebP"
+  },
+  "endfield/gacha/chr_0035_liino.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0035_liino.png",
+    "sha256": "19eff38af5efa949d8cdad22db42e2cccdb16e7dae86357a66fe8e25cda0c822",
+    "processing": "555me/EndfieldAssets (235x1021) -> 235x1021 WebP"
+  },
+  "endfield/gacha/chr_0036_jsspsi.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0036_jsspsi.png",
+    "sha256": "905210ea70e30e78ea8816de653bf3e03dfc504bbf55547e0c13ede87cee9a1c",
+    "processing": "555me/EndfieldAssets (235x1065) -> 235x1065 WebP"
+  },
+  "endfield/gacha/chr_0037_minghe.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0037_minghe.png",
+    "sha256": "c16226184566e150f19bba614396c97c6dc2bc4d1e2bc7ee57050cd0f87cabea",
+    "processing": "555me/EndfieldAssets (235x1203) -> 235x1203 WebP"
+  },
+  "endfield/gacha/chr_0038_purrche.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0038_purrche.png",
+    "sha256": "bf124db4e4dd9afb0d7d4b625238279354526445b3cb11dae4c48ec499600c47",
+    "processing": "555me/EndfieldAssets (235x969) -> 235x969 WebP"
+  },
+  "endfield/gacha/chr_0040_sweetpie.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/chargacha/chr_0040_sweetpie.png",
+    "sha256": "b92c2d1247bb69dff2d6eee914faf99456a95d620d013ea0c41727b1f58fd3e8",
+    "processing": "555me/EndfieldAssets (235x1052) -> 235x1052 WebP"
+  },
   "endfield/gamemodes/AIC Factory.webp": {
     "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd/assets/beyond/dynamicassets/gameplay/ui/sprites/loading/bg_loading_factory_map01_1.png",
     "sha256": "6a720fed8a6b2c3c488e06b18f6db36d1dd02454bbf888aa353e4cef97fcbedf",
