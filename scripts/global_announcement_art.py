@@ -29,10 +29,14 @@ def folded(value):
     return ''.join(c for c in unicodedata.normalize('NFKD', value).lower() if c.isalnum())
 
 
-def heading_match_key(name, kind):
+def heading_match_key(name, kind, target):
     key = folded(name)
     if kind == 'banner':
         return re.sub(r'^(jointoperation|orienteering)\d+$', r'\1', key)
+    # The Global sign-in notice uses the collaboration name instead of the
+    # event title. Only match its EN poster so older records retain CN art.
+    if name == '[Crossover] Magic and Friendship' and target == f'event-poster/{name} EN.webp':
+        return 'arknightsxmylittleponyfriendshipsignin'
     return key
 
 
@@ -72,7 +76,7 @@ def announcement_images(root, today):
             if not isinstance(line, int) or not 0 <= line < len(lines):
                 continue
             heading = lines[line]
-            if not re.match(r'^\d{2}\s', heading) or heading_match_key(name, kind) not in folded_heading_text(heading):
+            if not re.match(r'^\d{2}\s', heading) or heading_match_key(name, kind, target) not in folded_heading_text(heading):
                 continue
             if kind == 'event' and line != 0 or kind == 'banner' and not re.search(r'HEADHUNTING', heading, re.I):
                 continue
