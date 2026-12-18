@@ -46,7 +46,8 @@ in skins/ and linkages/ at a higher quality than at the top, so those copies win
 
 An operator not out on Global yet has no portrait in the Global dump. Its default outfits' ones
 come from the CN client's dump, the same repository's cn branch, until the Global dump has them;
-other outfits wait for Global.
+other outfits wait for Global. The same CN fallback applies to event medal set
+backgrounds, activity medals (including trims) and hidden crossover medals.
 
 The file names are the game's ids, so the page needs no table to find them. The dump is read
 at one commit for the whole run, and each file's git blob is recorded in
@@ -199,6 +200,16 @@ def unreleased_portrait_jobs(cn_listing, global_listing):
             yield job
 
 
+def unreleased_medal_jobs(cn_listing, global_listing):
+    """Prefer the Global version of each event medal or canvas as soon as it exists."""
+    released = {job[0] for job in jobs(global_listing)}
+    for job in jobs(cn_listing):
+        if job[0] not in released and re.fullmatch(
+                r'profile-medals/(?:medalgroupactivity[\w-]+-background|medal_activity_[\w-]+|medal_hidden_\d+(?:side|mini)_\d+)\.webp',
+                job[0]):
+            yield job
+
+
 def icon_jobs(listing):
     """(target, source path, blob sha, kind) for every module mark and skill icon, from each
     folder's git tree: {target folder: [{path, sha, type}]}. Names are lower-cased, as the page
@@ -242,20 +253,26 @@ def portrait_listing(commit):
     return tree['tree']
 
 
-def main():
-    commit = api(f'repos/{REPO}/commits/{BRANCH}')['sha']
+def profile_listing(commit, names):
     folders = {entry['name']: entry['sha'] for entry in api(f'repos/{REPO}/contents/{UI}?ref={commit}') if entry['type'] == 'dir'}
     listing = {}
-    for folder in ('playeravatar', 'namecardskin', 'medal', 'medalicon'):
+    for folder in names:
         if folder not in folders:
             raise ValueError(f'{UI}/{folder} is not in {REPO}@{commit[:12]}: the dump moved it')
         tree = api(f'repos/{REPO}/git/trees/{folders[folder]}?recursive=1')
         if tree.get('truncated'):
             raise ValueError(f'{folder}: the tree listing was truncated')
         listing[folder] = tree['tree']
+    return listing
+
+
+def main():
+    commit = api(f'repos/{REPO}/commits/{BRANCH}')['sha']
+    listing = profile_listing(commit, ('playeravatar', 'namecardskin', 'medal', 'medalicon'))
     portraits = portrait_listing(commit)
     cn_commit = api(f'repos/{REPO}/commits/{CN_BRANCH}')['sha']
     unreleased = list(unreleased_portrait_jobs(portrait_listing(cn_commit), portraits))
+    unreleased.extend(unreleased_medal_jobs(profile_listing(cn_commit, ('medal', 'medalicon')), listing))
     ui_listing = {}
     for folder, path in UI_FOLDERS.items():
         parent, name = path.rsplit('/', 1)

@@ -39,6 +39,25 @@ def fixture(root):
 
 
 class AnnouncementArtTests(unittest.TestCase):
+    def test_pony_sign_in_notice_only_matches_english_crossover_poster(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            data, post = fixture(root)
+            name = '[Crossover] Magic and Friendship'
+            target = f'event-poster/{name} EN.webp'
+            events = [{'name': name, 'poster': '/' + poster, 'global': {'timingSource': SOURCE}}
+                      for poster in (target, f'event-poster/{name}.webp')]
+            (data / 'events/events_2026.json').write_text(json.dumps(events))
+            (data / 'headhunting_banners.json').write_text('[]')
+            file = data / 'official-news/global/5092.json'
+            post['lines'][0] = '01 [ARKNIGHTS X MY LITTLE PONY] FRIENDSHIP SIGN-IN COLLAB EVENT OPEN'
+            file.write_text(json.dumps(post))
+            found = announcement_images(root, DAY)
+            self.assertEqual({key: row['url'] for key, row in found.items()}, {target: BASE+'event.png'})
+            post['lines'][0] = '01 FRIENDSHIP SIGN-IN COLLAB EVENT OPEN'
+            file.write_text(json.dumps(post))
+            self.assertEqual(announcement_images(root, DAY), {})
+
     def test_exact_confirming_post_selects_event_and_banner_not_login_art(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp); fixture(root)

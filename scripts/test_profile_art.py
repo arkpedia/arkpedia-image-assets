@@ -1,7 +1,8 @@
 import io
 import unittest
 from PIL import Image
-from sync_profile_art import UI_SPRITES, convert, icon_jobs, jobs, portrait_jobs, portrait_name, ui_jobs, unreleased_portrait_jobs
+from sync_profile_art import (UI_SPRITES, convert, icon_jobs, jobs, portrait_jobs, portrait_name, ui_jobs,
+                              unreleased_medal_jobs, unreleased_portrait_jobs)
 
 
 def png(size, mode='RGBA'):
@@ -50,6 +51,23 @@ class ProfileArtTests(unittest.TestCase):
             ('profile-medals/medalgroupactivity11d0-background.webp', 'assets/dyn/arts/ui/medal/suitbkg/medalgroupactivity11d0.png', 'bg', 'bg'),
             ('profile-medals/medal_activity_5bossrush_01.webp', 'assets/dyn/arts/ui/medalicon/medal_activity_5bossrush_01.png', 'icon', 'medal'),
         ])
+
+    def test_only_missing_event_medals_and_their_backgrounds_come_from_cn(self):
+        def rows(*names):
+            return [{'path': name + '.png', 'sha': name, 'type': 'blob'} for name in names]
+
+        cn = {
+            'medal': rows('suitbkg/medalgroupactivity56side', 'suitbkg/medalgrouprogue06'),
+            'medalicon': rows('act56side/medal_activity_56side_10', 'act56side/medal_activity_56side_105',
+                              'medal_hidden_54side_01', 'medal_hidden_13mini_01', 'medal_hidden_tower_21'),
+        }
+        en = {'medalicon': rows('medal_activity_56side_10', 'medal_hidden_13mini_01')}
+        self.assertEqual([job[0] for job in unreleased_medal_jobs(cn, en)], [
+            'profile-medals/medalgroupactivity56side-background.webp',
+            'profile-medals/medal_activity_56side_105.webp',
+            'profile-medals/medal_hidden_54side_01.webp',
+        ])
+        self.assertEqual(list(unreleased_medal_jobs(cn, cn)), [])
 
     def test_the_cards_sprites_are_published_under_their_own_names(self):
         listing = {folder: [{'path': path, 'sha': path, 'type': 'blob'} for path in paths] for folder, paths in UI_SPRITES.items()}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Incrementally sync missing Arknights: Endfield images.
 
-Reads `endfield-tier-list.json` and optionally `endfield-reference.json` from
+Reads `endfield-tier-list.json`, plus optional reference and build records from
 `arkpedia-data`, skips any target already indexed in `asset-manifest.json`
 (preserving curated assets; pass `--refresh-wiki`
 to also refresh wiki-backed files whose `wikiSha1` changed upstream), fetches
@@ -55,7 +55,7 @@ CATEGORY_MAP = (
     ('gamemodes', 'gamemodes'),
 )
 # CharProfessionTable.iconId, CharTypeTable.icon and AttributeMetaTable.iconName
-# (attribute IDs 1, 2, 39, 40, 41 and 42), keyed by the English client
+# (attribute IDs 1, 2, 3, 39, 40, 41 and 42), keyed by the English client
 # labels in rmxlinux/EndfieldData at 3ac2c39c0b9ceafd6d8d656b34b0ba62b988195b.
 LABEL_SPRITES = {
     'profession-guard': 'charprofessionicon/icon_profession_0.png',
@@ -71,10 +71,16 @@ LABEL_SPRITES = {
     'element-physical': 'elementicon/icon_charattrtype_physical.png',
     'stat-hp': 'attributeicon/icon_attribute_maxHp.png',
     'stat-atk': 'attributeicon/icon_attribute_atk.png',
+    'stat-def': 'attributeicon/icon_attribute_def.png',
     'stat-strength': 'attributeicon/icon_attribute_str.png',
     'stat-agility': 'attributeicon/icon_attribute_agi.png',
     'stat-intellect': 'attributeicon/icon_attribute_wisd.png',
     'stat-will': 'attributeicon/icon_attribute_will.png',
+    'gear-armor': 'equip/icon_equipmenttype_01.png',
+    'gear-gloves': 'equip/icon_equipmenttype_02.png',
+    'gear-kit': 'equip/icon_equipmenttype_EDC.png',
+    'gear-essence': 'inventory/valuable_depot_gem_icon.png',
+    'gear-weapon': 'inventory/valuable_depot_weapon_icon.png',
     # HUD controls and the English Endfield Industries seal from PRTS.
     'nav-operators': 'mainhud/btn_formation.png',
     'nav-weapons': 'mainhud/btn_valuabledepot.png',
@@ -109,7 +115,7 @@ LABEL_WIKI_TITLES = {
     'weapon-polearm': 'File:Polearm.png',
     'weapon-handcannon': 'File:Handcannon.png',
 }
-WIDESCREEN_CATEGORIES = {'maps', 'stories', 'patches', 'gamemodes'}
+WIDESCREEN_CATEGORIES = {'maps', 'stories', 'patches', 'gamemodes', 'events'}
 ICON_MAX_SIZE = 256
 WIDESCREEN_MAX_WIDTH = 1200
 CHAR_STORY_SIZE = (900, 352)
@@ -182,6 +188,44 @@ def potential_entries(operators, profiles):
                     'item': art,
                     'wikiTitle': title,
                 }
+
+
+def event_entries(sources):
+    """Only fetch reviewed calendar uploads. Similar names can redirect to a different banner."""
+    for target, source in sources.items():
+        if not target.startswith('endfield/events/'):
+            continue
+        title = source.get('title', '')
+        if not re.fullmatch(r'endfield/events/[a-z0-9-]+\.webp', target) or not re.fullmatch(r'File:[^|/]+\.png', title):
+            raise ValueError(f'Invalid Endfield calendar source: {target!r}, {title!r}')
+        yield {'target': target, 'category': 'events', 'wikiTitle': title, 'item': {}}
+
+
+def build_entries(builds):
+    """Keep the item ID in the public URL even when two items share a sprite."""
+    gear = ((item['id'], item) for item in builds['gear'])
+    for category, rows in (('gear', gear), ('materials', builds['materials'].items())):
+        for item_id, item in rows:
+            target = f'endfield/{category}/{item_id}.webp'
+            if not re.fullmatch(r'item_[a-z0-9_]+', item_id) or item.get('image') != '/' + target:
+                raise ValueError(f'Invalid Endfield {category} record: {item_id!r}')
+            yield {'category': category, 'target': target, 'item': {'id': item_id}}
+
+    # Operators with shared talent or Dijiang art use a single sprite.
+    seen = set()
+    for field, category, pattern in (
+        ('baseSkills', 'base-skill', r'facskill_spaceship_[a-z_]+'),
+        ('talents', 'talent', r'icon_talent_[a-z0-9_]+'),
+    ):
+        for tracks in builds.get('upgrades', {}).get(field, {}).values():
+            for skill in tracks.values():
+                image = skill.get('image', '')
+                match = re.fullmatch(rf'/endfield/{category}/({pattern})\.webp', image)
+                if not match:
+                    raise ValueError(f'Invalid Endfield {category} sprite: {image!r}')
+                if image not in seen:
+                    seen.add(image)
+                    yield {'category': category, 'target': image[1:], 'item': {'id': match.group(1)}}
 
 
 def collect_entries(data, reference=None):
@@ -400,17 +444,17 @@ def convert_image(raw_bytes, category):
         orig_size = (source.width, source.height)
         if not 0 < source.width <= 16384 or not 0 < source.height <= 16384:
             raise ValueError(f'Invalid image dimensions: {orig_size}')
-        if category in ('operators', 'bosses', 'weapons'):
+        if category in ('operators', 'bosses', 'weapons', 'gear', 'materials'):
             image = source.convert('RGBA')
             image.thumbnail((ICON_MAX_SIZE, ICON_MAX_SIZE), Image.Resampling.LANCZOS)
             quality = 90
-        elif category in ('splash', 'gacha', 'icon', 'skill'):
+        elif category in ('splash', 'gacha', 'icon', 'skill', 'base-skill', 'talent'):
             image = source.convert('RGBA')
             if image.getchannel('A').getextrema() != (0, 255):
                 raise ValueError(f'Expected a transparent Endfield {category} image')
             # Keep splash and headhunting canvases intact. Center only the small white glyphs,
             # whose source sprites include uneven transparent atlas margins.
-            if category in ('icon', 'skill'):
+            if category in ('icon', 'skill', 'talent'):
                 glyph = image.crop(image.getbbox())
                 side = max(glyph.size)
                 image = Image.new('RGBA', (side, side))
@@ -440,7 +484,7 @@ def convert_image(raw_bytes, category):
         else:
             raise ValueError(f'Unknown Endfield asset category: {category}')
         out = io.BytesIO()
-        image.save(out, 'WEBP', quality=quality, method=4, lossless=category in ('icon', 'skill'))
+        image.save(out, 'WEBP', quality=quality, method=4, lossless=category in ('icon', 'skill', 'base-skill', 'talent'))
         return out.getvalue(), orig_size, image.size
 
 
@@ -461,14 +505,18 @@ def fetch_url_curl(url):
     ])
 
 
-def skill_icon_lookup(data_file, fetcher):
-    """Match skill group IDs to the game's icons, including shared basic attacks."""
+def read_game_table(data_file, table, fetcher):
     lock = Path(data_file).with_name('upstream.lock.json')
     pin = json.loads(lock.read_text())['repositories'][DATA_REPO]['commit'] if lock.is_file() else DATA_FALLBACK_PIN
     if not re.fullmatch(r'[a-f0-9]{40}', pin):
         raise ValueError(f'Unpinned {DATA_REPO} revision: {pin!r}')
-    url = f'https://raw.githubusercontent.com/{DATA_REPO}/{pin}/TableCfg/CharGrowthTable.json'
-    growth = json.loads(fetcher(url))
+    url = f'https://raw.githubusercontent.com/{DATA_REPO}/{pin}/TableCfg/{table}.json'
+    return pin, json.loads(fetcher(url))
+
+
+def skill_icon_lookup(data_file, fetcher):
+    """Match skill group IDs to the game's icons, including shared basic attacks."""
+    pin, growth = read_game_table(data_file, 'CharGrowthTable', fetcher)
     icons = {}
     for op_id, operator in growth.items():
         for group_id, group in operator.get('skillGroupMap', {}).items():
@@ -581,8 +629,14 @@ def resolve_missing_asset(entry, map_lookup, gh_client, wiki_info_fn=wiki_image_
         candidates = [f"{CHAR_GACHA_DIR}/{item['id']}.png"]
     elif category == 'weapons':
         candidates = [f"{ITEM_ICON_DIR}/{item['id']}.png"]
+    elif category in ('gear', 'materials'):
+        candidates = [f"{ITEM_ICON_DIR}/{entry['sprite']}.png"]
     elif category == 'skill':
         candidates = [f"{SPRITES_BASE}/skillicon/{entry['sprite']}.png"]
+    elif category == 'talent':
+        candidates = [f"{SPRITES_BASE}/skillicon/{item['id']}.png"]
+    elif category == 'base-skill':
+        candidates = [f"{SPRITES_BASE}/spaceship/spaceshipskillicon/{item['id']}.png"]
     elif category == 'icon' and item['id'] in LABEL_SPRITES:
         candidates = [f"{SPRITES_BASE}/{LABEL_SPRITES[item['id']]}"]
 
@@ -639,7 +693,7 @@ def resolve_missing_asset(entry, map_lookup, gh_client, wiki_info_fn=wiki_image_
             }
         return None
 
-    if category in ('potential', 'potential-thumb'):
+    if category in ('potential', 'potential-thumb', 'events'):
         wiki_titles = [entry['wikiTitle']]
     elif category == 'skill':
         wiki_titles = [SKILL_WIKI_TITLES[entry['sprite']]]
@@ -700,6 +754,10 @@ def sync_endfield_assets(
         reference_file = sibling if sibling.is_file() else None
     reference = json.loads(Path(reference_file).read_text()) if reference_file is not None else None
     entries = collect_entries(data, reference)
+    builds_file = Path(data_file).with_name('endfield-builds.json')
+    if builds_file.is_file():
+        entries.extend(build_entries(json.loads(builds_file.read_text())))
+    entries.extend(event_entries(sources))
     map_lookup = build_map_lookup(data)
     gh_client = gh_client or EndfieldAssetsClient()
 
@@ -738,34 +796,44 @@ def sync_endfield_assets(
         return wiki_info_fn(list(titles))
 
     wiki_download = lru_cache(maxsize=1)(wiki_fetch_fn)
-    skill_cache = {}
+    sprite_cache = {}
     if any(entry['category'] == 'skill' for entry in missing):
         skill_pin, skill_icons = skill_icon_lookup(data_file, table_fetch_fn)
+    if any(entry['category'] in ('gear', 'materials') for entry in missing):
+        item_pin, items = read_game_table(data_file, 'ItemTable', table_fetch_fn)
     for entry in missing:
         target = entry['target']
         sprite = None
         if entry['category'] == 'skill':
             sprite = skill_icons.get(entry['item']['id'])
+        elif entry['category'] in ('gear', 'materials'):
+            item_id = entry['item']['id']
+            item = items.get(item_id, {})
+            if item.get('id') == item_id and re.fullmatch(r'item_[A-Za-z0-9_]+', item.get('iconId') or ''):
+                sprite = item['iconId']
+        if entry['category'] in ('skill', 'gear', 'materials'):
             if not sprite:
                 waiting.append(target)
                 continue
             entry['sprite'] = sprite
-        if sprite in skill_cache:
-            resolved = skill_cache[sprite]
+        if sprite in sprite_cache:
+            resolved = sprite_cache[sprite]
         else:
             resolved = resolve_missing_asset(
                 entry, map_lookup, gh_client,
                 wiki_info_fn=lambda titles: wiki_lookup(tuple(titles)), wiki_fetch_fn=wiki_download,
             )
             if sprite:
-                skill_cache[sprite] = resolved
+                sprite_cache[sprite] = resolved
         if not resolved:
             waiting.append(target)
             continue
         raw_bytes, metadata = resolved
         prov = dict(metadata)
-        if sprite:
+        if entry['category'] == 'skill':
             prov.update(skillIcon=sprite, growthRevision=skill_pin)
+        elif entry['category'] in ('gear', 'materials'):
+            prov.update(itemIcon=sprite, itemRevision=item_pin)
         if entry['category'] in ('potential', 'potential-thumb'):
             art = entry['item']
             prov.update(pictureItem=art['id'], pictureTitle=art['title'], potential=art['level'])

@@ -20,9 +20,11 @@ from sync_endfield_assets import (
     SPRITES_BASE,
     boss_asset_candidates,
     build_map_lookup,
+    build_entries,
     character_story_wiki_titles,
     collect_entries,
     convert_image,
+    event_entries,
     gamemode_wiki_titles,
     map_asset_candidates,
     map_wiki_titles,
@@ -30,6 +32,7 @@ from sync_endfield_assets import (
     operator_asset_candidates,
     patch_wiki_titles,
     potential_entries,
+    resolve_missing_asset,
     skill_icon_lookup,
     story_asset_candidates,
     story_wiki_titles,
@@ -71,6 +74,123 @@ class FakeEndfieldClient:
 
 
 class EndfieldAssetsTests(unittest.TestCase):
+    def test_build_gear_and_materials_resolve_shared_inventory_icons_at_the_data_pin(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            data_file = root / 'endfield-tier-list.json'
+            data_file.write_text('{}')
+            (root / 'asset-manifest.json').write_text('{"version":1,"files":{}}')
+            pin = 'a' * 40
+            (root / 'upstream.lock.json').write_text(json.dumps({
+                'repositories': {'rmxlinux/EndfieldData': {'commit': pin}},
+            }))
+            gloves = ['item_equip_t4_suit_usp02_hand_01', 'item_equip_t4_suit_usp02_hand_02']
+            exp = 'item_expcard_stage1_high'
+            gear = [{'id': key, 'image': f'/endfield/gear/{key}.webp'} for key in gloves]
+            (root / 'endfield-builds.json').write_text(json.dumps({
+                'gear': gear, 'materials': {exp: {'image': f'/endfield/materials/{exp}.webp'}},
+            }))
+            table = {key: {'id': key, 'iconId': gloves[0]} for key in gloves}
+            table[exp] = {'id': exp, 'iconId': 'item_expcard_2_3'}
+            calls = []
+
+            def tables(url):
+                calls.append(url)
+                return json.dumps(table).encode()
+
+            gh = FakeEndfieldClient({
+                f"{ITEM_ICON_DIR}/{row['iconId']}.png": make_png((300, 300)) for row in table.values()
+            })
+            dry = sync_endfield_assets(data_file, root=root, dry_run=True, table_fetch_fn=tables)
+            self.assertEqual(len(dry['missing']), 3)
+            self.assertFalse(calls)
+            result = sync_endfield_assets(data_file, root=root, gh_client=gh, table_fetch_fn=tables)
+            self.assertEqual(result['updated'], dry['missing'])
+            self.assertEqual(len(gh.calls), 2)
+            self.assertEqual(calls, [f'https://raw.githubusercontent.com/rmxlinux/EndfieldData/{pin}/TableCfg/ItemTable.json'])
+            sources = json.loads((root / 'sources/endfield-assets.json').read_text())
+            for name in result['updated']:
+                icon = table[Path(name).stem]['iconId']
+                self.assertEqual(sources[name]['itemIcon'], icon)
+                self.assertEqual(sources[name]['itemRevision'], pin)
+                self.assertTrue(sources[name]['source'].endswith(f'/itemiconbig/{icon}.png'))
+                with Image.open(root / name) as image:
+                    self.assertEqual(image.size, (256, 256))
+            repeat = sync_endfield_assets(data_file, root=root, table_fetch_fn=lambda _: self.fail('unexpected read'))
+            self.assertEqual(repeat['updated'], [])
+            with self.assertRaises(ValueError):
+                list(build_entries({'gear': [{'id': gloves[0], 'image': gear[1]['image']}], 'materials': {}}))
+
+    def test_base_skill_entries_share_their_spaceship_sprite(self):
+        icon = 'facskill_spaceship_manufacture_efficiency'
+        image = f'/endfield/base-skill/{icon}.webp'
+        track = {'image': image}
+        builds = {'gear': [], 'materials': {}, 'upgrades': {'baseSkills': {
+            'first': {'base1': track}, 'second': {'base2': track},
+        }}}
+        entry, = build_entries(builds)
+        self.assertEqual(entry['target'], image[1:])
+        path = f'{SPRITES_BASE}/spaceship/spaceshipskillicon/{icon}.png'
+        png = make_png((100, 100))
+        gh = FakeEndfieldClient({path: png})
+        raw, meta = resolve_missing_asset(entry, {}, gh)
+        self.assertEqual(raw, png)
+        self.assertTrue(meta['source'].endswith(f'/{gh.commit}/{path}'))
+        track['image'] = '/endfield/base-skill/../invalid.webp'
+        with self.assertRaises(ValueError):
+            list(build_entries(builds))
+
+    def test_talents_share_the_endministrator_skill_icon_and_validate_sprite_ids(self):
+        icon = 'icon_talent_endminm_01'
+        image = f'/endfield/talent/{icon}.webp'
+        shared = {'talent1': {'image': image}}
+        builds = {'gear': [], 'materials': {}, 'upgrades': {'talents': {
+            'chr_0002_endminm': shared, 'chr_0003_endminf': shared,
+        }}}
+        entry, = build_entries(builds)
+        self.assertEqual(entry['target'], image[1:])
+        path = f'{SPRITES_BASE}/skillicon/{icon}.png'
+        png = make_png((38, 50))
+        gh = FakeEndfieldClient({path: png})
+        raw, meta = resolve_missing_asset(entry, {}, gh)
+        self.assertEqual(raw, png)
+        self.assertTrue(meta['source'].endswith(f'/{gh.commit}/{path}'))
+        shared['talent1']['image'] = '/endfield/talent/facskill_spaceship_invalid.webp'
+        with self.assertRaises(ValueError):
+            list(build_entries(builds))
+
+    def test_calendar_assets_use_reviewed_titles_and_keep_permit_and_banner_aspects(self):
+        banner = 'endfield/events/protocol-pass-shroom-world.webp'
+        permit = 'endfield/events/roaming-wilderpaw-permit.webp'
+        sources = {
+            banner: {'title': 'File:Protocol Pass Shroom World banner.png'},
+            permit: {'title': 'File:Roaming Wilderpaw HH Permit.png'},
+        }
+        for invalid in ({'endfield/events/../bad.webp': sources[banner]}, {permit: {'title': 'File:A|File:B.png'}}):
+            with self.assertRaises(ValueError):
+                list(event_entries(invalid))
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            data_file = root / 'endfield-tier-list.json'
+            data_file.write_text('{}')
+            (root / 'asset-manifest.json').write_text('{"version": 1, "files": {}}')
+            (root / 'sources').mkdir()
+            (root / 'sources/endfield-assets.json').write_text(json.dumps(sources))
+            files = {sources[banner]['title']: make_png((1650, 300)),
+                     sources[permit]['title']: make_png((256, 256))}
+
+            def lookup(titles):
+                title, = titles
+                return title, {'url': title, 'sha1': hashlib.sha1(files[title]).hexdigest()}
+
+            result = sync_endfield_assets(data_file, root=root, wiki_info_fn=lookup, wiki_fetch_fn=files.__getitem__)
+            self.assertEqual(result['updated'], [banner, permit])
+            for target, expected in ((banner, (1200, 218)), (permit, (256, 256))):
+                with Image.open(root / target) as img:
+                    self.assertEqual(img.size, expected)
+            self.assertEqual(sync_endfield_assets(data_file, root=root)['updated'], [])
+
     def test_normalize_target_accepts_relative_and_pinned_and_rejects_unsafe(self):
         self.assertEqual(
             normalize_target('/endfield/operators/Akekuri.webp'),
