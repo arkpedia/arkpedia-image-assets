@@ -39,11 +39,9 @@
     "sourceSha256": "3fd6553ee1ca1af5126548557ac78e3e8f5d92199327eb07e5fe7f3b8bbf889c"
   },
   "event-poster/[Rerun] The Masses' Travels Rerun.webp": {
-    "title": "SIDESTORY: THE MASSES' TRAVELS RERUN",
-    "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/03/tI5pMEsE.jpg",
-    "sha1": "1215a74354b608ebd7851e5c7f145fb231f9a932",
-    "sourcePage": "https://www.arknights.global/news/5045",
-    "sourceSha256": "2ce762d5c2d0e84a51bcb223682fb5f2edce45e604cbde055db72442a4625c84"
+    "title": "File:EN The Masses' Travels Rerun banner.png",
+    "url": "https://arknights.wiki.gg/images/EN_The_Masses%27_Travels_Rerun_banner.png?b266fc",
+    "sha1": "b266fcf9ac37a4e484494311d8983d1f74f5e43e"
   },
   "event-poster/[Side Story – Crossover] A Flurry to the Flame.webp": {
     "title": "[ARKNIGHTS X MONSTER HUNTER] SIDESTORY: A FLURRY TO THE FLAME RERUN",
@@ -58,6 +56,11 @@
     "sha1": "3a1155f3e00a20733fd8d36151b1dd55c8114236",
     "sourceSha256": "5a686f76de430d78a95c26f9dd8d96ebbc06fff31116a3960d4aff88a57bf5f1",
     "sourcePage": "https://www.arknights.global/news/5092"
+  },
+  "event-poster/[Side Story] Act or Die.webp": {
+    "title": "File:EN Act or Die banner.png",
+    "url": "https://arknights.wiki.gg/images/EN_Act_or_Die_banner.png?a82454",
+    "sha1": "a82454f7bc85b7df53631dbbf7d7c0f3a83dba13"
   },
   "event-poster/[Side Story] People, A People.webp": {
     "title": "File:EN People, A People banner.png",
@@ -126,6 +129,11 @@
     "sha1": "3f5f44e0c103664052b1ab9e8dfdcc4f92b0060c",
     "sourcePage": "https://www.arknights.global/news/5338",
     "sourceSha256": "675579988a04bd34fb148c44577c91b24a5139505a9b28e9157b55c90aeef630"
+  },
+  "headhunting-banner-images/[Limited-Time] Dithyramb Unending Rerun.webp": {
+    "title": "File:EN Dithyramb Unending banner.png",
+    "url": "https://arknights.wiki.gg/images/EN_Dithyramb_Unending_banner.png?4d6f79",
+    "sha1": "4d6f79e39dbbb5d73a1a3ee1019f03ae66d1695d"
   },
   "headhunting-banner-images/[Limited-Time] Rage of The Many.webp": {
     "title": "File:EN Rage of the Many banner.png",
