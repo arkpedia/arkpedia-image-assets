@@ -9767,5 +9767,10 @@
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/map/act21mini_s02.png",
     "sha256": "8ce9b8220f4c48a6cd7c5805d52ba1fbf7038f095c535e2bddcc7526ca4d30c6",
     "importer": "stage-renders"
+  },
+  "content-art/pack-promo-736bc5302e65ae14fb689644.webp": {
+    "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/21/adc2460c-7983-420e-af33-d5307bdd24ae.jpg",
+    "sha256": "a68aa7b899bf850cc2da3a5f174b6159afeda6448f78a9102dcdfafc8747d1fe",
+    "importer": "pack-art"
   }
 }
