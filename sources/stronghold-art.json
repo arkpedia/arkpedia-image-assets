@@ -435,5 +435,17 @@
     "wikiSha1": "cdaaf02b8c7564026a02161d9062f7d429eaee16",
     "sha256": "f28ad6235bc9b134928c51c1b745b3b0c82c016196e407bdf7d5ae7ab5ee85c2",
     "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-types/lethal.webp": {
+    "title": "File:特训敌人_致命.png",
+    "url": "https://media.prts.wiki/f/f3/%E7%89%B9%E8%AE%AD%E6%95%8C%E4%BA%BA_%E8%87%B4%E5%91%BD.png",
+    "sha256": "80bfeb46a381036e291770b263ea5bfca0b0ea57d92a1e3b3d3ad84468b75499",
+    "processing": "prts.wiki Tactical Training glyph (132x132) -> 128x128 WebP q88, as the other seven"
+  },
+  "stronghold-types/revival.webp": {
+    "title": "File:特训敌人_复苏.png",
+    "url": "https://media.prts.wiki/8/8c/%E7%89%B9%E8%AE%AD%E6%95%8C%E4%BA%BA_%E5%A4%8D%E8%8B%8F.png",
+    "sha256": "b00018cbc4f539eee167bfe6b0692c26e631f178752cc9a65b59d3ea56e23bf8",
+    "processing": "prts.wiki Tactical Training glyph (132x132) -> 128x128 WebP q88, as the other seven"
   }
 }
