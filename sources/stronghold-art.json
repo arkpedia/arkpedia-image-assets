@@ -1,0 +1,439 @@
+{
+  "alliance-icons/convergence.webp": {
+    "title": "File:卫戍协议_盟约_聚合.png",
+    "url": "https://media.prts.wiki/b/b5/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_%E7%9B%9F%E7%BA%A6_%E8%81%9A%E5%90%88.png",
+    "wikiSha1": "41a590eed4c8845c667b1e053ffeb3cf24e8969a",
+    "sha256": "f54655544acdcdf9d7209765943af120c9b4b08ba825c5d563faaa6423699ea4",
+    "processing": "prts.wiki alliance badge (132x132) letterboxed into 96x96 RGBA WebP"
+  },
+  "alliance-icons/iberia.webp": {
+    "title": "File:卫戍协议_盟约_伊比利亚.png",
+    "url": "https://media.prts.wiki/2/2c/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_%E7%9B%9F%E7%BA%A6_%E4%BC%8A%E6%AF%94%E5%88%A9%E4%BA%9A.png",
+    "wikiSha1": "c1c7e6d618f5b76fc98b6825ce3bf4a2c9c94969",
+    "sha256": "8e098fe520102290951837e85282fe4efa046ef12a68a4a9c4a028e4fc5fa2c2",
+    "processing": "prts.wiki alliance badge (132x132) letterboxed into 96x96 RGBA WebP"
+  },
+  "alliance-icons/leithanien.webp": {
+    "title": "File:卫戍协议_盟约_莱塔尼亚.png",
+    "url": "https://media.prts.wiki/6/6f/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_%E7%9B%9F%E7%BA%A6_%E8%8E%B1%E5%A1%94%E5%B0%BC%E4%BA%9A.png",
+    "wikiSha1": "8ab1ae67b8deaf5c0b87dc6fdb6ec10ccd782b9c",
+    "sha256": "8c2c1325d6ae73a6bbd51c18ed69c01ec65c0db078c498829dba5199be7da7ad",
+    "processing": "prts.wiki alliance badge (132x132) letterboxed into 96x96 RGBA WebP"
+  },
+  "alliance-icons/ursus.webp": {
+    "title": "File:卫戍协议_盟约_乌萨斯.png",
+    "url": "https://media.prts.wiki/f/fb/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE_%E7%9B%9F%E7%BA%A6_%E4%B9%8C%E8%90%A8%E6%96%AF.png",
+    "wikiSha1": "e8b9784aa315c6b7c66614b2f79cedb40e6edcc4",
+    "sha256": "bafc5ebbcec4d550a93da41922e902abe9f248b64c83da4c20cc0d9d87f8068a",
+    "processing": "prts.wiki alliance badge (132x132) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-items/acarm126.webp": {
+    "title": "skill/skill_icon_sktok_acarm126_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm126_1.png",
+    "sha256": "c0a25f1ffd01b4ae651e23dcb5ae067e930750672209d195d98de53064556e6b",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm127.webp": {
+    "title": "skill/skill_icon_sktok_acarm127_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm127_1.png",
+    "sha256": "b27f39bef22ec27186e45430fac6fbd189141a8ab86fcfd12374b83ce4065493",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm128.webp": {
+    "title": "skill/skill_icon_sktok_acarm128_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm128_1.png",
+    "sha256": "d8d846f20e069b407c3efa49cd4ff4382740e74c495273bcfa6ea8980b10d07c",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm129.webp": {
+    "title": "skill/skill_icon_sktok_acarm129_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm129_1.png",
+    "sha256": "2d2aea22e5abe6d98a3e77578dc8f4207ea6d52736335ee3812329b4b5c9e00f",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm130.webp": {
+    "title": "skill/skill_icon_sktok_acarm130_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm130_1.png",
+    "sha256": "c888eb891d39079e86031ff1417ff4b0101872bffd70211384b86d63a96b4040",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm131.webp": {
+    "title": "skill/skill_icon_sktok_acarm131_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm131_1.png",
+    "sha256": "5a839e59169abffa24c397a96240380bcd235864ab98b0bc57dafc55b65f0ed6",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm132.webp": {
+    "title": "skill/skill_icon_sktok_acarm132_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm132_1.png",
+    "sha256": "35f90ce9568a45efe180f42732297a2daf88bb4f4b500d22f261830b6e9ded50",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm133.webp": {
+    "title": "skill/skill_icon_sktok_acarm133_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm133_1.png",
+    "sha256": "c7cd926f83cef346d237f1f49e62d7ddb035f0a299e9ed5b38ff5ad3adac2847",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm134.webp": {
+    "title": "skill/skill_icon_sktok_acarm134_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm134_1.png",
+    "sha256": "ae954e9920a9ed6ed816ed73cc9f06a1b25d962779db6b3204ad7432ba6c790a",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm136.webp": {
+    "title": "skill/skill_icon_sktok_acarm136_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm136_1.png",
+    "sha256": "9e049a930e0c0fd1fa854bfe6bb864c32154e641bca44b8a290578b4669c4776",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm137.webp": {
+    "title": "skill/skill_icon_sktok_acarm137_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm137_1.png",
+    "sha256": "89f6d5be9809a4fbfbeadf757d2c2f07fefa8c24f247aea6d5c2d353fcdbd277",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm138.webp": {
+    "title": "skill/skill_icon_sktok_acarm138_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm138_1.png",
+    "sha256": "8debbbdefe74609d67c352190b0b031926dc02a4f1000146b65a998144d8ff42",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm139.webp": {
+    "title": "skill/skill_icon_sktok_acarm139_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm139_1.png",
+    "sha256": "e167593c11db27c6daf749f97a5700cd6106c26c674a6862e4fb6014f5a2c67f",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm140.webp": {
+    "title": "skill/skill_icon_sktok_acarm140_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm140_1.png",
+    "sha256": "f17422c3c88e3dc97b42f7188f649135ec0f9cf8a914ced968abccee69524f42",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm141.webp": {
+    "title": "skill/skill_icon_sktok_acarm141_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm141_1.png",
+    "sha256": "12e72a978a2286bbd791bace2caccf5eed014116846d8da010e15d51a366a66d",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm142.webp": {
+    "title": "skill/skill_icon_sktok_acarm142_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm142_1.png",
+    "sha256": "53b3361ab78afaaa6c265562176dbc620ea96f6476760453048c57d203c0bae7",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm143.webp": {
+    "title": "skill/skill_icon_sktok_acarm143_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm143_1.png",
+    "sha256": "224e3234f5ec2e1ae14cce652ef3d5e35591fb3a76bed8ae307ebe3e5d262d72",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm144.webp": {
+    "title": "skill/skill_icon_sktok_acarm144_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm144_1.png",
+    "sha256": "821a1e64b475c92f8edb7c6397ff454fbf9f0e174abc8795e9cdebe542443fc3",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm145.webp": {
+    "title": "skill/skill_icon_sktok_acarm145_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm145_1.png",
+    "sha256": "1ad180ab29e6da4a0da07f0b718459f70c4d85aed7207b5586a642e0f2f19070",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm146.webp": {
+    "title": "skill/skill_icon_sktok_acarm146_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm146_1.png",
+    "sha256": "f5520fd018ddea0ece8b8289102c77fac66f4a4e5124ebec350777d8df2796fb",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm147.webp": {
+    "title": "skill/skill_icon_sktok_acarm147_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm147_1.png",
+    "sha256": "f89b0345b19281b39abbbbb2b3984904e55e01ccbac0004b3a6cf30630013827",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm148.webp": {
+    "title": "skill/skill_icon_sktok_acarm148_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm148_1.png",
+    "sha256": "dcd4a1ef178d318678cc41221b1b2e5ef2d55fe8e5ecadb6820d5a657ada2a58",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm149.webp": {
+    "title": "skill/skill_icon_sktok_acarm149_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm149_1.png",
+    "sha256": "1c75813b626183f3d2024ab26177137158da5ae078d0a3fbb5bb64078e9f9c10",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm150.webp": {
+    "title": "skill/skill_icon_sktok_acarm150_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm150_1.png",
+    "sha256": "178de08b9185b1cfbe3911c997f2a2c5f4025b4e78068f4535eab20de914b551",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm151.webp": {
+    "title": "skill/skill_icon_sktok_acarm151_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm151_1.png",
+    "sha256": "8111bb2c9acb48d35331faade13cc28dfc39fe77edd01000fb6ab305f07e7fcf",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm152.webp": {
+    "title": "skill/skill_icon_sktok_acarm152_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm152_1.png",
+    "sha256": "c45513ccbba6e5a5300cd295ce1d40d31034866640c40145e47ce229b87f7220",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm153.webp": {
+    "title": "skill/skill_icon_sktok_acarm153_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm153_1.png",
+    "sha256": "86f4d07485915facfcc5ac8929b84f3fd1710d1f8b0b45663bc892e2d2a9ad2e",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm154.webp": {
+    "title": "skill/skill_icon_sktok_acarm154_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm154_1.png",
+    "sha256": "f229a05947052a51313b634d47dee449d2faedab236adf5a0b15e73b24898ba2",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm155.webp": {
+    "title": "skill/skill_icon_sktok_acarm155_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm155_1.png",
+    "sha256": "c816d53f66900d2e88949d4ddb846a062c7e9b0c01ca928fd5f27316ea4265b2",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm156.webp": {
+    "title": "skill/skill_icon_sktok_acarm156_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm156_1.png",
+    "sha256": "657936092f3935551e67e8e7a1eca6259601fd0c0ab6c006ee354e5742297a78",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm157.webp": {
+    "title": "skill/skill_icon_sktok_acarm157_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm157_1.png",
+    "sha256": "f47e364f149598b4c6228dc09f7decfa0b0c1cf4d201b173b3f26548a1187f71",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-items/acarm158.webp": {
+    "title": "skill/skill_icon_sktok_acarm158_1.png",
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/99e3e9bd32ba0d0080b343e36ff7004aaa63c7ef/skill/skill_icon_sktok_acarm158_1.png",
+    "sha256": "f581db4f4d3639e8d6877f3f2bf127eb50cee53422ac4f8981c165c3e4b927be",
+    "processing": "yuanyan3060/ArknightsGameResource skill token (128x128) flattened onto white, WebP q88"
+  },
+  "stronghold-stratagems/big-mouth-mob.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_大嘴莫布.png",
+    "url": "https://media.prts.wiki/0/0d/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E5%A4%A7%E5%98%B4%E8%8E%AB%E5%B8%83.png",
+    "wikiSha1": "34e5710df012d24450a94d3e04091aac90414941",
+    "sha256": "3cce0397b612c0c7e2e57a1ac8166a5858aa7a0e65005ffc27c8421baa8a250b",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/bison.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_拜松.png",
+    "url": "https://media.prts.wiki/d/d3/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E6%8B%9C%E6%9D%BE.png",
+    "wikiSha1": "91a39ad2c92178c7e8fda6531192e36b451d4607",
+    "sha256": "09f4c02d83c1b22c6bf24f8ad1834597813c31ff745cce630abfc3a621533f45",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/czerny.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_车尔尼.png",
+    "url": "https://media.prts.wiki/a/a2/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E8%BD%A6%E5%B0%94%E5%B0%BC.png",
+    "wikiSha1": "e8e077079bdf92dc124fe2b823f8acb163922188",
+    "sha256": "0b767e44e4cc3ffa2c9d20166f7d489238549e1b56a2236075d32850127b7bfa",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/dur-nar.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_坚雷.png",
+    "url": "https://media.prts.wiki/0/02/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E5%9D%9A%E9%9B%B7.png",
+    "wikiSha1": "eee241fb12e79538f2101c955720c06e88cb6cb5",
+    "sha256": "98d4f4a455b6185822166ac3c092642cba57a71e264819dd0510281870e94438",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/eunectes.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_森蚺.png",
+    "url": "https://media.prts.wiki/4/44/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E6%A3%AE%E8%9A%BA.png",
+    "wikiSha1": "fb35b99ee4bf0baeebb59c59aba2f711044f714f",
+    "sha256": "4a936527e398788672961b482bdb0a5428fa1b0de361c926e7efe031c222eaa5",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/figurino.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_裁度.png",
+    "url": "https://media.prts.wiki/2/23/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E8%A3%81%E5%BA%A6.png",
+    "wikiSha1": "329068fc83f5ff5dc294f9600efddbcc2fc7af9d",
+    "sha256": "a623f0c6f3fe1dfaef812371b6cf0e3ccfa7dc705520d2c553acce043eb9956a",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/flametail.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_焰尾.png",
+    "url": "https://media.prts.wiki/1/19/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E7%84%B0%E5%B0%BE.png",
+    "wikiSha1": "62d50379a5ca163c8ae63f2a635b3e6b7e6486a1",
+    "sha256": "07235fdf2251fa36c2c4cae7b9245a2499bc4cf1a9f9f218fac0fa504536eeea",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/gavial-the-invincible.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_百炼嘉维尔.png",
+    "url": "https://media.prts.wiki/6/66/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E7%99%BE%E7%82%BC%E5%98%89%E7%BB%B4%E5%B0%94.png",
+    "wikiSha1": "5a60f4be89fd67be5f9205285407cb7d967ee5f2",
+    "sha256": "a4401cbec7cc1177dea973bf4e263c9970ed9fc1b219a121003a4395cb5522b0",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/gladiia.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_歌蕾蒂娅.png",
+    "url": "https://media.prts.wiki/1/11/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E6%AD%8C%E8%95%BE%E8%92%82%E5%A8%85.png",
+    "wikiSha1": "3d478677b25d7df5f08541d0f699f3c3c13b7ad0",
+    "sha256": "d8f639bd717107c6978463070718911c43f85aca867b255f904ecf433997d262",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/kazemaru.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_风丸.png",
+    "url": "https://media.prts.wiki/d/d1/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E9%A3%8E%E4%B8%B8.png",
+    "wikiSha1": "48fd4d99e3a7c9b8477bf7a6c900b15afec189d1",
+    "sha256": "0233966d4691c38fdd4ca9ee82515da0a7f1790864e26fe07afbff175d79a427",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/kjera.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_耶拉.png",
+    "url": "https://media.prts.wiki/b/b8/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E8%80%B6%E6%8B%89.png",
+    "wikiSha1": "79c45b6e0fc9b61a463932c8b84680126807703b",
+    "sha256": "26adf2d5c16f98be17da988deab26c8cbf606247529367186885002cd55e0ead",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/kohei-mifune.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_三船光平.png",
+    "url": "https://media.prts.wiki/2/23/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E4%B8%89%E8%88%B9%E5%85%89%E5%B9%B3.png",
+    "wikiSha1": "be69ed5c0b7507b043a8a937e1ee53dd2ba4f84e",
+    "sha256": "885a1e393ac65f7ff845059732f0457694209f0e3cac8461b99836e854640fdf",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/mechanist.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_Mechanist.png",
+    "url": "https://media.prts.wiki/a/a4/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_Mechanist.png",
+    "wikiSha1": "fedd3309db1cec226fdcf5044b1e55fd526dcfe1",
+    "sha256": "07ed17ea1d2786556e8c41ccb5438f9d98b239b34a841f8d986e2b2e42721532",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/misery.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_Misery.png",
+    "url": "https://media.prts.wiki/4/44/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_Misery.png",
+    "wikiSha1": "73630ddffff507de45231085daa16a6a378d84dd",
+    "sha256": "d5117e03f36655186f6a252585809eb515a2ca6aa5149a156db8af1c56fed482",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/mitm.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_渡桥.png",
+    "url": "https://media.prts.wiki/7/77/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E6%B8%A1%E6%A1%A5.png",
+    "wikiSha1": "01eb0fbf023a7daae8ac212c1cc6ec619b302f15",
+    "sha256": "2467bf9a03419ead348e7ddb9576d754ecb7946bcc6e98b97272d1938e1713af",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/nymph.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_妮芙.png",
+    "url": "https://media.prts.wiki/b/bd/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E5%A6%AE%E8%8A%99.png",
+    "wikiSha1": "b7c4facbddaa0786eac857b9466983cf26e93f46",
+    "sha256": "2ec37d57afa69089883f701fff3ffad6ac8997ed64c2b5a6c6c296aa7672107d",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/odda.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_奥达.png",
+    "url": "https://media.prts.wiki/e/e8/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E5%A5%A5%E8%BE%BE.png",
+    "wikiSha1": "e8e20e5e5cf4e44f2ccb520c71c5cd1901968b4b",
+    "sha256": "c8b7854507ca4a847124d4e9afa7aa12cc4e6bc631ebe893222f88e072ead3d1",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/proviso.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_但书.png",
+    "url": "https://media.prts.wiki/4/42/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E4%BD%86%E4%B9%A6.png",
+    "wikiSha1": "b15b3fba1e38c7ae52c891cb880f17197038bbc9",
+    "sha256": "8531e2ab91d19d4d45ee63c200f1f7da1127a1803d1587b247a6dc2fab1866ba",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/pudding.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_布丁.png",
+    "url": "https://media.prts.wiki/f/fe/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E5%B8%83%E4%B8%81.png",
+    "wikiSha1": "b202494eddd3934af0f2a7ca21b166c2d842ccc0",
+    "sha256": "3721b9235048aa7510162297ba895b6d0469fed42920b899544da6ad4d14cda2",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/ripresa.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_复奏.png",
+    "url": "https://media.prts.wiki/c/c5/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E5%A4%8D%E5%A5%8F.png",
+    "wikiSha1": "8b2b4cb810a7009f9ffad972c586a6bdd8dffe16",
+    "sha256": "961513cae4470d5a5bafc85b74d95ee254d6ee4e13b9b50db24869d0e760591b",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/rockrock.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_洛洛.png",
+    "url": "https://media.prts.wiki/4/40/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E6%B4%9B%E6%B4%9B.png",
+    "wikiSha1": "49ca8392c3a28d0ef0a4641332bec82f3739df9e",
+    "sha256": "799cf29a2765a51148b73aa830556b323fb908526ba6d0c0f18ede623dd3d5d5",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/sankta-miksaparato.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_信仰搅拌机.png",
+    "url": "https://media.prts.wiki/5/56/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E4%BF%A1%E4%BB%B0%E6%90%85%E6%8B%8C%E6%9C%BA.png",
+    "wikiSha1": "60fbad6c541c9650f6a085b677312cea3195e21e",
+    "sha256": "3e0bf0b898619e7934d04d7a515ace01f468451c8a4e9b8ac0622ae908baed27",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/skybox.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_天空盒.png",
+    "url": "https://media.prts.wiki/d/d8/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E5%A4%A9%E7%A9%BA%E7%9B%92.png",
+    "wikiSha1": "7420d4ce71690224f207993b598e5dbac15af9bb",
+    "sha256": "0037aa7e7cbff0fc08909dcdd7b008e4f12e6448a3810a72fe1fa576052e47a7",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/sussurro.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_苏苏洛.png",
+    "url": "https://media.prts.wiki/f/f8/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E8%8B%8F%E8%8B%8F%E6%B4%9B.png",
+    "wikiSha1": "67744efe010c9a8b64f905bba8ee135c18d0d2a1",
+    "sha256": "9911cc51ff1277abf60a5a0ace9d11a6b0fb27a8366318441e41debfa7e9d8ba",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/swire-the-elegant-wit.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_琳琅诗怀雅.png",
+    "url": "https://media.prts.wiki/c/cb/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E7%90%B3%E7%90%85%E8%AF%97%E6%80%80%E9%9B%85.png",
+    "wikiSha1": "121350eafc15fc59ec927d8549760a075b4f3dc3",
+    "sha256": "6e4287f1498ca926660c86c01454200ef9417cca0aa25272b158d1896a25ef2a",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/the-followers.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_“追随者们”.png",
+    "url": "https://media.prts.wiki/a/a9/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E2%80%9C%E8%BF%BD%E9%9A%8F%E8%80%85%E4%BB%AC%E2%80%9D.png",
+    "wikiSha1": "1900138873366c7250132a39be9ef4604b1de95c",
+    "sha256": "0ad501b40b522d70b032330a9820908238d7dd139cb35bce027b0ff7cb316a15",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/thorns-the-lodestar.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_引星棘刺.png",
+    "url": "https://media.prts.wiki/b/b3/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E5%BC%95%E6%98%9F%E6%A3%98%E5%88%BA.png",
+    "wikiSha1": "a5a3c00a70089739fd2184fb418c9c358d580ec1",
+    "sha256": "60713c64db3b85c8e2e7dfffebe8d3d6c0f467c1338a81a92dbdc60635cbd12d",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/treasure-hunter.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_寻宝人.png",
+    "url": "https://media.prts.wiki/4/4b/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E5%AF%BB%E5%AE%9D%E4%BA%BA.png",
+    "wikiSha1": "769b7ecab6c08de436cac03c671a69d7db5ffed6",
+    "sha256": "6f27bed3bd215bea6d9d195366be5ae4e68a59e5f98f975904b435e4d80db888",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/wang.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_望.png",
+    "url": "https://media.prts.wiki/7/78/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E6%9C%9B.png",
+    "wikiSha1": "fa0b77abcba99436e0a5974f416ef52d1f6c81bb",
+    "sha256": "4644ff9b26078d14824418d8de083fce02deb5b67824c38c77130e9f1197e7c9",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/yara.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_雅拉.png",
+    "url": "https://media.prts.wiki/6/6e/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E9%9B%85%E6%8B%89.png",
+    "wikiSha1": "b3ee011924ee7968a44eec0985a58b7dac9b3cf2",
+    "sha256": "1f8098c38c470aadeb9df88a50d535a5bf310fc2a7d865250d684005ff0858a3",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  },
+  "stronghold-stratagems/zima-the-raging-tide.webp": {
+    "title": "File:卫戍协议：盟约_策略发起人_怒潮凛冬.png",
+    "url": "https://media.prts.wiki/6/67/%E5%8D%AB%E6%88%8D%E5%8D%8F%E8%AE%AE%EF%BC%9A%E7%9B%9F%E7%BA%A6_%E7%AD%96%E7%95%A5%E5%8F%91%E8%B5%B7%E4%BA%BA_%E6%80%92%E6%BD%AE%E5%87%9B%E5%86%AC.png",
+    "wikiSha1": "cdaaf02b8c7564026a02161d9062f7d429eaee16",
+    "sha256": "f28ad6235bc9b134928c51c1b745b3b0c82c016196e407bdf7d5ae7ab5ee85c2",
+    "processing": "prts.wiki strategy initiator badge (184x184) letterboxed into 96x96 RGBA WebP"
+  }
+}
