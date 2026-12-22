@@ -1,0 +1,1098 @@
+{
+  "version": 1,
+  "repository": "ArknightsAssets/ArknightsAssets2",
+  "assets": {
+    "stronghold-items/acarm040.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1040_acarm040.png",
+      "sourceBlob": "381d579e0e94dbd5c51782b6990ea3b661e1eed0",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1040_acarm040.png",
+        "sourceBlob": "381d579e0e94dbd5c51782b6990ea3b661e1eed0"
+      }
+    },
+    "stronghold-items/acarm041.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1041_acarm041.png",
+      "sourceBlob": "e8305a38ee21007c46d99d70a71c3191341bc7ee",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1041_acarm041.png",
+        "sourceBlob": "e8305a38ee21007c46d99d70a71c3191341bc7ee"
+      }
+    },
+    "stronghold-items/acarm042.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1042_acarm042.png",
+      "sourceBlob": "a7b970381f26db8dcf60cf3bc91bc1d14d6a27cd",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1042_acarm042.png",
+        "sourceBlob": "a7b970381f26db8dcf60cf3bc91bc1d14d6a27cd"
+      }
+    },
+    "stronghold-items/acarm043.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1043_acarm043.png",
+      "sourceBlob": "058ef250154c4d60e79a52f12070469c561dcc0b",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1043_acarm043.png",
+        "sourceBlob": "058ef250154c4d60e79a52f12070469c561dcc0b"
+      }
+    },
+    "stronghold-items/acarm044.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1044_acarm044.png",
+      "sourceBlob": "ceff05948fab64fb79755c7e0add301f590d9b81",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1044_acarm044.png",
+        "sourceBlob": "ceff05948fab64fb79755c7e0add301f590d9b81"
+      }
+    },
+    "stronghold-items/acarm045.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1045_acarm045.png",
+      "sourceBlob": "049f19566854da907bbf8cea680ac9a898cbcb29",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1045_acarm045.png",
+        "sourceBlob": "049f19566854da907bbf8cea680ac9a898cbcb29"
+      }
+    },
+    "stronghold-items/acarm046.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1046_acarm046.png",
+      "sourceBlob": "b55d81d5fd3710962bf76b87d37d5e075cb0d1a3",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1046_acarm046.png",
+        "sourceBlob": "b55d81d5fd3710962bf76b87d37d5e075cb0d1a3"
+      }
+    },
+    "stronghold-items/acarm047.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1047_acarm047.png",
+      "sourceBlob": "9f95aa6643713943acfaa616b8d164e2cea48616",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1047_acarm047.png",
+        "sourceBlob": "9f95aa6643713943acfaa616b8d164e2cea48616"
+      }
+    },
+    "stronghold-items/acarm048.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1048_acarm048.png",
+      "sourceBlob": "98fdd4064f22ef16300a359d3617303d80363255",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1048_acarm048.png",
+        "sourceBlob": "98fdd4064f22ef16300a359d3617303d80363255"
+      }
+    },
+    "stronghold-items/acarm049.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1049_acarm049.png",
+      "sourceBlob": "f26b648a4b936b7c6c240dcaf6df4af938102722",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1049_acarm049.png",
+        "sourceBlob": "f26b648a4b936b7c6c240dcaf6df4af938102722"
+      }
+    },
+    "stronghold-items/acarm050.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1050_acarm050.png",
+      "sourceBlob": "fa16e7cace4b2d4b939b8b49bfc1bcccaa923821",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1050_acarm050.png",
+        "sourceBlob": "fa16e7cace4b2d4b939b8b49bfc1bcccaa923821"
+      }
+    },
+    "stronghold-items/acarm051.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1051_acarm051.png",
+      "sourceBlob": "4e5edfd96103c64162a2d1164f41b9ad10fa44f8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1051_acarm051.png",
+        "sourceBlob": "4e5edfd96103c64162a2d1164f41b9ad10fa44f8"
+      }
+    },
+    "stronghold-items/acarm052.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1052_acarm052.png",
+      "sourceBlob": "b0e2c4fc5186da14d10ce3f3cc887b9d4f31a9ea",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1052_acarm052.png",
+        "sourceBlob": "b0e2c4fc5186da14d10ce3f3cc887b9d4f31a9ea"
+      }
+    },
+    "stronghold-items/acarm053.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1053_acarm053.png",
+      "sourceBlob": "aaf2d3dfddb1eb2f34d553b52bf4d276e9b7e7c2",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1053_acarm053.png",
+        "sourceBlob": "aaf2d3dfddb1eb2f34d553b52bf4d276e9b7e7c2"
+      }
+    },
+    "stronghold-items/acarm054.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1054_acarm054.png",
+      "sourceBlob": "43b4a0dbabdc736c1125834c8f01bf82155ce9a5",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1054_acarm054.png",
+        "sourceBlob": "43b4a0dbabdc736c1125834c8f01bf82155ce9a5"
+      }
+    },
+    "stronghold-items/acarm055.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1055_acarm055.png",
+      "sourceBlob": "faaac51a8617e60912ec858a8566274887a8b992",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1055_acarm055.png",
+        "sourceBlob": "faaac51a8617e60912ec858a8566274887a8b992"
+      }
+    },
+    "stronghold-items/acarm056.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1056_acarm056.png",
+      "sourceBlob": "e09eec2855e901e5cd41d66619e9087672f15f16",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1056_acarm056.png",
+        "sourceBlob": "e09eec2855e901e5cd41d66619e9087672f15f16"
+      }
+    },
+    "stronghold-items/acarm057.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1057_acarm057.png",
+      "sourceBlob": "b4945cfd27c9d95868d705c1f82609ce9d0b7d5f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1057_acarm057.png",
+        "sourceBlob": "b4945cfd27c9d95868d705c1f82609ce9d0b7d5f"
+      }
+    },
+    "stronghold-items/acarm058.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1058_acarm058.png",
+      "sourceBlob": "5064315c2c3706d56b59b12250623e6bf556db2b",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1058_acarm058.png",
+        "sourceBlob": "5064315c2c3706d56b59b12250623e6bf556db2b"
+      }
+    },
+    "stronghold-items/acarm059.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1059_acarm059.png",
+      "sourceBlob": "4f678365fff11ccb1e177c10fa781858841d29a2",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1059_acarm059.png",
+        "sourceBlob": "4f678365fff11ccb1e177c10fa781858841d29a2"
+      }
+    },
+    "stronghold-items/acarm060.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1060_acarm060.png",
+      "sourceBlob": "e4ca6a6648406fadc3797c2e50091fdffdf900f6",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1060_acarm060.png",
+        "sourceBlob": "e4ca6a6648406fadc3797c2e50091fdffdf900f6"
+      }
+    },
+    "stronghold-items/acarm061.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1061_acarm061.png",
+      "sourceBlob": "3b64c6c14ee512a6dbf39ca1da5189c94a0a7d26",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1061_acarm061.png",
+        "sourceBlob": "3b64c6c14ee512a6dbf39ca1da5189c94a0a7d26"
+      }
+    },
+    "stronghold-items/acarm062.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1062_acarm062.png",
+      "sourceBlob": "71be20c6b2aa5eed1fe8f5431a157f79ee57f807",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1062_acarm062.png",
+        "sourceBlob": "71be20c6b2aa5eed1fe8f5431a157f79ee57f807"
+      }
+    },
+    "stronghold-items/acarm063.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1063_acarm063.png",
+      "sourceBlob": "bea6f24812b30f685b0e38aa9e4fd15455f89adb",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1063_acarm063.png",
+        "sourceBlob": "bea6f24812b30f685b0e38aa9e4fd15455f89adb"
+      }
+    },
+    "stronghold-items/acarm064.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1064_acarm064.png",
+      "sourceBlob": "8df1d6461d79f3f4e60db5a357aa5cc2e8c9ea01",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1064_acarm064.png",
+        "sourceBlob": "8df1d6461d79f3f4e60db5a357aa5cc2e8c9ea01"
+      }
+    },
+    "stronghold-items/acarm065.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1065_acarm065.png",
+      "sourceBlob": "48d094f61ec0167048c2319622ddcbe7b985b906",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1065_acarm065.png",
+        "sourceBlob": "48d094f61ec0167048c2319622ddcbe7b985b906"
+      }
+    },
+    "stronghold-items/acarm066.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1066_acarm066.png",
+      "sourceBlob": "d96345aa38c350c6a33ef5a7a7edd7f3c5ae9b0a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1066_acarm066.png",
+        "sourceBlob": "d96345aa38c350c6a33ef5a7a7edd7f3c5ae9b0a"
+      }
+    },
+    "stronghold-items/acarm067.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1067_acarm067.png",
+      "sourceBlob": "e8edabfcceea04e0fef82f9bf2e27c1c29384b4c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1067_acarm067.png",
+        "sourceBlob": "e8edabfcceea04e0fef82f9bf2e27c1c29384b4c"
+      }
+    },
+    "stronghold-items/acarm068.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1068_acarm068.png",
+      "sourceBlob": "4fda59a515734c615961e9b1899778820c0d230b",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1068_acarm068.png",
+        "sourceBlob": "4fda59a515734c615961e9b1899778820c0d230b"
+      }
+    },
+    "stronghold-items/acarm069.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1069_acarm069.png",
+      "sourceBlob": "f92165316de6b2a6318ad9eb41644c22422a3a47",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1069_acarm069.png",
+        "sourceBlob": "f92165316de6b2a6318ad9eb41644c22422a3a47"
+      }
+    },
+    "stronghold-items/acarm070.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1070_acarm070.png",
+      "sourceBlob": "d0f982b89cc121dc259a13388a8237a308dee828",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1070_acarm070.png",
+        "sourceBlob": "d0f982b89cc121dc259a13388a8237a308dee828"
+      }
+    },
+    "stronghold-items/acarm071.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1071_acarm071.png",
+      "sourceBlob": "46f9adcc4451ed079f4722880115363e7f48f847",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1071_acarm071.png",
+        "sourceBlob": "46f9adcc4451ed079f4722880115363e7f48f847"
+      }
+    },
+    "stronghold-items/acarm072.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1072_acarm072.png",
+      "sourceBlob": "b928c5920eaf30d432b7b9e9b29ab8365f81bc5c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1072_acarm072.png",
+        "sourceBlob": "b928c5920eaf30d432b7b9e9b29ab8365f81bc5c"
+      }
+    },
+    "stronghold-items/acarm073.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1073_acarm073.png",
+      "sourceBlob": "ac4fd6c727b0ad42fed2dff7e437155499d379ff",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1073_acarm073.png",
+        "sourceBlob": "ac4fd6c727b0ad42fed2dff7e437155499d379ff"
+      }
+    },
+    "stronghold-items/acarm074.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1074_acarm074.png",
+      "sourceBlob": "ddbf6212fafeead339e3892beb527ecc1f07b0ae",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1074_acarm074.png",
+        "sourceBlob": "ddbf6212fafeead339e3892beb527ecc1f07b0ae"
+      }
+    },
+    "stronghold-items/acarm075.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1075_acarm075.png",
+      "sourceBlob": "651aff63cbc6faa18790f59f2962f44a900e329d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1075_acarm075.png",
+        "sourceBlob": "651aff63cbc6faa18790f59f2962f44a900e329d"
+      }
+    },
+    "stronghold-items/acarm076.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1076_acarm076.png",
+      "sourceBlob": "7f5c0f01b1a97de49087b08fb37a1e7238804055",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1076_acarm076.png",
+        "sourceBlob": "7f5c0f01b1a97de49087b08fb37a1e7238804055"
+      }
+    },
+    "stronghold-items/acarm077.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1077_acarm077.png",
+      "sourceBlob": "de6530557f84e48582778335ad868010254f95ff",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1077_acarm077.png",
+        "sourceBlob": "de6530557f84e48582778335ad868010254f95ff"
+      }
+    },
+    "stronghold-items/acarm078.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1078_acarm078.png",
+      "sourceBlob": "4526d70f97082321520b3b7fb73a425f3ea0d011",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1078_acarm078.png",
+        "sourceBlob": "4526d70f97082321520b3b7fb73a425f3ea0d011"
+      }
+    },
+    "stronghold-items/acarm079.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1079_acarm079.png",
+      "sourceBlob": "432b9f6057bc1402c5a5882f7360dc591f269b66",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1079_acarm079.png",
+        "sourceBlob": "432b9f6057bc1402c5a5882f7360dc591f269b66"
+      }
+    },
+    "stronghold-items/acarm102.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1102_acarm102.png",
+      "sourceBlob": "5f3214c933af8e411e7b1dc8e42f5059b4e93703",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1102_acarm102.png",
+        "sourceBlob": "5f3214c933af8e411e7b1dc8e42f5059b4e93703"
+      }
+    },
+    "stronghold-items/acarm103.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1103_acarm103.png",
+      "sourceBlob": "6cced5aefbadf1e860354e9faa08a9d9d4dd518f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1103_acarm103.png",
+        "sourceBlob": "6cced5aefbadf1e860354e9faa08a9d9d4dd518f"
+      }
+    },
+    "stronghold-items/acarm109.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1109_acarm109.png",
+      "sourceBlob": "b9400e6fbaf275da8bea65f2895f48abedd52cd9",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1109_acarm109.png",
+        "sourceBlob": "b9400e6fbaf275da8bea65f2895f48abedd52cd9"
+      }
+    },
+    "stronghold-items/acarm113.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1113_acarm113.png",
+      "sourceBlob": "5a9495a87bb5fcafbb678aaa8e5e2104be0f45ea",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1113_acarm113.png",
+        "sourceBlob": "5a9495a87bb5fcafbb678aaa8e5e2104be0f45ea"
+      }
+    },
+    "stronghold-items/acarm114.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1114_acarm114.png",
+      "sourceBlob": "0b8a91495365a519ae1d30e8a14dfb8853e17d35",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1114_acarm114.png",
+        "sourceBlob": "0b8a91495365a519ae1d30e8a14dfb8853e17d35"
+      }
+    },
+    "stronghold-items/acarm115.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1115_acarm115.png",
+      "sourceBlob": "4588147795d0a3f362ed3b938a14bd38631ea658",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1115_acarm115.png",
+        "sourceBlob": "4588147795d0a3f362ed3b938a14bd38631ea658"
+      }
+    },
+    "stronghold-items/acarm116.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1116_acarm116.png",
+      "sourceBlob": "7cd1d6bd9e4df5b8ead945fa7c847904672a55d3",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1116_acarm116.png",
+        "sourceBlob": "7cd1d6bd9e4df5b8ead945fa7c847904672a55d3"
+      }
+    },
+    "stronghold-items/acarm117.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1117_acarm117.png",
+      "sourceBlob": "d875f25a374639a946b48770f1007c4bb91c722d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1117_acarm117.png",
+        "sourceBlob": "d875f25a374639a946b48770f1007c4bb91c722d"
+      }
+    },
+    "stronghold-items/acarm118.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1118_acarm118.png",
+      "sourceBlob": "2ef0a4d63f5f6e623b988b06313a31f8c93ca791",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1118_acarm118.png",
+        "sourceBlob": "2ef0a4d63f5f6e623b988b06313a31f8c93ca791"
+      }
+    },
+    "stronghold-items/acarm119.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1119_acarm119.png",
+      "sourceBlob": "e74db29760f0e68d6394328e8b0ac8266fcf1df2",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1119_acarm119.png",
+        "sourceBlob": "e74db29760f0e68d6394328e8b0ac8266fcf1df2"
+      }
+    },
+    "stronghold-items/acarm120.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1120_acarm120.png",
+      "sourceBlob": "2b6c9fbd99213fd04afe451463f370319496b692",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1120_acarm120.png",
+        "sourceBlob": "2b6c9fbd99213fd04afe451463f370319496b692"
+      }
+    },
+    "stronghold-items/acarm121.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1121_acarm121.png",
+      "sourceBlob": "77c861522bf0dd4d8b94bc37d434d96f286dfd20",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1121_acarm121.png",
+        "sourceBlob": "77c861522bf0dd4d8b94bc37d434d96f286dfd20"
+      }
+    },
+    "stronghold-items/acarm122.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1122_acarm122.png",
+      "sourceBlob": "47c7cbfaf041c54d9d07719ba861ba691b6617cf",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1122_acarm122.png",
+        "sourceBlob": "47c7cbfaf041c54d9d07719ba861ba691b6617cf"
+      }
+    },
+    "stronghold-items/acarm123.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1123_acarm123.png",
+      "sourceBlob": "dfbe83d55da477193ea11e4dfb83f6987483d93a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1123_acarm123.png",
+        "sourceBlob": "dfbe83d55da477193ea11e4dfb83f6987483d93a"
+      }
+    },
+    "stronghold-items/acarm124.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1124_acarm124.png",
+      "sourceBlob": "3324ce60d5403da87c68f8e864d130a3a5e486b5",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1124_acarm124.png",
+        "sourceBlob": "3324ce60d5403da87c68f8e864d130a3a5e486b5"
+      }
+    },
+    "stronghold-items/acarm125.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1125_acarm125.png",
+      "sourceBlob": "40d1ae22ff3ec1f7b5d7d1d384cbb1fcea9e3e75",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1125_acarm125.png",
+        "sourceBlob": "40d1ae22ff3ec1f7b5d7d1d384cbb1fcea9e3e75"
+      }
+    },
+    "stronghold-items/acarm126.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1126_acarm126.png",
+      "sourceBlob": "4c487901b47cdcc43eee6f8b814f0f82632e6c86",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1126_acarm126.png",
+        "sourceBlob": "4c487901b47cdcc43eee6f8b814f0f82632e6c86"
+      }
+    },
+    "stronghold-items/acarm127.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1127_acarm127.png",
+      "sourceBlob": "32e98b49daac8fe78808477f7cea71bf015de995",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1127_acarm127.png",
+        "sourceBlob": "32e98b49daac8fe78808477f7cea71bf015de995"
+      }
+    },
+    "stronghold-items/acarm128.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1128_acarm128.png",
+      "sourceBlob": "a8d3930f72caf1d2f06ea2e4d7c616fab7485b92",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1128_acarm128.png",
+        "sourceBlob": "a8d3930f72caf1d2f06ea2e4d7c616fab7485b92"
+      }
+    },
+    "stronghold-items/acarm129.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1129_acarm129.png",
+      "sourceBlob": "8e001f09ca2217d530e86d5fcccca2753504173b",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1129_acarm129.png",
+        "sourceBlob": "8e001f09ca2217d530e86d5fcccca2753504173b"
+      }
+    },
+    "stronghold-items/acarm130.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1130_acarm130.png",
+      "sourceBlob": "1e1dd2283c26ba9f535ab9871dad92fc2bc45f7e",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1130_acarm130.png",
+        "sourceBlob": "1e1dd2283c26ba9f535ab9871dad92fc2bc45f7e"
+      }
+    },
+    "stronghold-items/acarm131.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1131_acarm131.png",
+      "sourceBlob": "d6bd93a9ac2d4103737a1ab822599867c868d107",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1131_acarm131.png",
+        "sourceBlob": "d6bd93a9ac2d4103737a1ab822599867c868d107"
+      }
+    },
+    "stronghold-items/acarm132.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1132_acarm132.png",
+      "sourceBlob": "c6c7ea3544fffefede9a17b38ef7b50860d6c208",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1132_acarm132.png",
+        "sourceBlob": "c6c7ea3544fffefede9a17b38ef7b50860d6c208"
+      }
+    },
+    "stronghold-items/acarm133.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1133_acarm133.png",
+      "sourceBlob": "b99b55f4ce4846430d9de25df078223ac71eea0e",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1133_acarm133.png",
+        "sourceBlob": "b99b55f4ce4846430d9de25df078223ac71eea0e"
+      }
+    },
+    "stronghold-items/acarm134.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1134_acarm134.png",
+      "sourceBlob": "0ef993cc4232cd74f65b8bc92e8697acb942eef8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1134_acarm134.png",
+        "sourceBlob": "0ef993cc4232cd74f65b8bc92e8697acb942eef8"
+      }
+    },
+    "stronghold-items/acarm136.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1136_acarm136.png",
+      "sourceBlob": "d950604dc6329e43a78928c1f1b72abd78b34fd0",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1136_acarm136.png",
+        "sourceBlob": "d950604dc6329e43a78928c1f1b72abd78b34fd0"
+      }
+    },
+    "stronghold-items/acarm137.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1137_acarm137.png",
+      "sourceBlob": "c1bac98e9ae7bb80a4441c3561debd9e6404e62b",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1137_acarm137.png",
+        "sourceBlob": "c1bac98e9ae7bb80a4441c3561debd9e6404e62b"
+      }
+    },
+    "stronghold-items/acarm138.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1138_acarm138.png",
+      "sourceBlob": "74e3bdbd9614614d15d2a8bdcb07099cf4abf472",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1138_acarm138.png",
+        "sourceBlob": "74e3bdbd9614614d15d2a8bdcb07099cf4abf472"
+      }
+    },
+    "stronghold-items/acarm139.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1139_acarm139.png",
+      "sourceBlob": "0795730e449478c39a3d0b34e5ac8f6f371e7a9c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1139_acarm139.png",
+        "sourceBlob": "0795730e449478c39a3d0b34e5ac8f6f371e7a9c"
+      }
+    },
+    "stronghold-items/acarm140.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1140_acarm140.png",
+      "sourceBlob": "f198d8a034404fe04d4cb1b83356e8c08fde15ea",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1140_acarm140.png",
+        "sourceBlob": "f198d8a034404fe04d4cb1b83356e8c08fde15ea"
+      }
+    },
+    "stronghold-items/acarm141.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1141_acarm141.png",
+      "sourceBlob": "542866f8223b2ffb748d280de9a995fc858d7ad5",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1141_acarm141.png",
+        "sourceBlob": "542866f8223b2ffb748d280de9a995fc858d7ad5"
+      }
+    },
+    "stronghold-items/acarm142.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1142_acarm142.png",
+      "sourceBlob": "31932a71c42da822151b63eeee49d962487e1301",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1142_acarm142.png",
+        "sourceBlob": "31932a71c42da822151b63eeee49d962487e1301"
+      }
+    },
+    "stronghold-items/acarm143.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1143_acarm143.png",
+      "sourceBlob": "4cc2282fc139317ad0bcdd33bd040cf63f679920",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1143_acarm143.png",
+        "sourceBlob": "4cc2282fc139317ad0bcdd33bd040cf63f679920"
+      }
+    },
+    "stronghold-items/acarm144.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1144_acarm144.png",
+      "sourceBlob": "cc01903feff1cad9bd894b0422efb695b0f412c0",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1144_acarm144.png",
+        "sourceBlob": "cc01903feff1cad9bd894b0422efb695b0f412c0"
+      }
+    },
+    "stronghold-items/acarm145.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1145_acarm145.png",
+      "sourceBlob": "ad8b0e99f4e729bd6609ead0ca6ec00a4fc8757d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1145_acarm145.png",
+        "sourceBlob": "ad8b0e99f4e729bd6609ead0ca6ec00a4fc8757d"
+      }
+    },
+    "stronghold-items/acarm146.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1146_acarm146.png",
+      "sourceBlob": "8b8480aadb35fdb2f90c9bb84106a2de99a05b32",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1146_acarm146.png",
+        "sourceBlob": "8b8480aadb35fdb2f90c9bb84106a2de99a05b32"
+      }
+    },
+    "stronghold-items/acarm147.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1147_acarm147.png",
+      "sourceBlob": "cd761b786c8f672c8b5ed2d973502bbd398c792f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1147_acarm147.png",
+        "sourceBlob": "cd761b786c8f672c8b5ed2d973502bbd398c792f"
+      }
+    },
+    "stronghold-items/acarm148.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1148_acarm148.png",
+      "sourceBlob": "0d8352675d79bf3ebded3c218f46a50236f3aed9",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1148_acarm148.png",
+        "sourceBlob": "0d8352675d79bf3ebded3c218f46a50236f3aed9"
+      }
+    },
+    "stronghold-items/acarm149.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1149_acarm149.png",
+      "sourceBlob": "3eefc42f197870950327a54425bf28a09f75132d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1149_acarm149.png",
+        "sourceBlob": "3eefc42f197870950327a54425bf28a09f75132d"
+      }
+    },
+    "stronghold-items/acarm150.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1150_acarm150.png",
+      "sourceBlob": "1d7b338d8831e144b38251242842e8c388e4dd8d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1150_acarm150.png",
+        "sourceBlob": "1d7b338d8831e144b38251242842e8c388e4dd8d"
+      }
+    },
+    "stronghold-items/acarm151.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1151_acarm151.png",
+      "sourceBlob": "9405fe7f0071c35a1f964a0815f5e2b545d1fd41",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1151_acarm151.png",
+        "sourceBlob": "9405fe7f0071c35a1f964a0815f5e2b545d1fd41"
+      }
+    },
+    "stronghold-items/acarm152.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1152_acarm152.png",
+      "sourceBlob": "a95582455783bcb737b7bebbced3b675f87d27c2",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1152_acarm152.png",
+        "sourceBlob": "a95582455783bcb737b7bebbced3b675f87d27c2"
+      }
+    },
+    "stronghold-items/acarm153.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1153_acarm153.png",
+      "sourceBlob": "e2c27deb4f73731afd7221a4af3361277caa5d17",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1153_acarm153.png",
+        "sourceBlob": "e2c27deb4f73731afd7221a4af3361277caa5d17"
+      }
+    },
+    "stronghold-items/acarm154.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1154_acarm154.png",
+      "sourceBlob": "2a6d1e56f66b7a108b29489a8ecfd04a757296f4",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1154_acarm154.png",
+        "sourceBlob": "2a6d1e56f66b7a108b29489a8ecfd04a757296f4"
+      }
+    },
+    "stronghold-items/acarm155.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1155_acarm155.png",
+      "sourceBlob": "106e89cbd911c9946a2ae9fabdde28edd9aae5fc",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1155_acarm155.png",
+        "sourceBlob": "106e89cbd911c9946a2ae9fabdde28edd9aae5fc"
+      }
+    },
+    "stronghold-items/acarm156.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1156_acarm156.png",
+      "sourceBlob": "a5e12ae04f454d5ff7b436207788ab074777de7a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1156_acarm156.png",
+        "sourceBlob": "a5e12ae04f454d5ff7b436207788ab074777de7a"
+      }
+    },
+    "stronghold-items/acarm157.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1157_acarm157.png",
+      "sourceBlob": "3547cf5a5ba280f1a032736fb5266819951a4060",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1157_acarm157.png",
+        "sourceBlob": "3547cf5a5ba280f1a032736fb5266819951a4060"
+      }
+    },
+    "stronghold-items/acarm158.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1158_acarm158.png",
+      "sourceBlob": "960115d61e3722a5941ffcc86d41579b0c339b07",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1158_acarm158.png",
+        "sourceBlob": "960115d61e3722a5941ffcc86d41579b0c339b07"
+      }
+    },
+    "stronghold-items/acchal.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1111_acchal.png",
+      "sourceBlob": "633a5c456c5d57d634c6a37e3b6ddf6bba4d589d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1111_acchal.png",
+        "sourceBlob": "633a5c456c5d57d634c6a37e3b6ddf6bba4d589d"
+      }
+    },
+    "stronghold-items/accopy.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1110_accopy.png",
+      "sourceBlob": "63338ab9d898307d710b9b87480446c8f6b30441",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1110_accopy.png",
+        "sourceBlob": "63338ab9d898307d710b9b87480446c8f6b30441"
+      }
+    },
+    "stronghold-items/acdisney.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1108_acdisney.png",
+      "sourceBlob": "5eb51b79cc619e31a6077253e65be70116fdb39e",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/shopitemicon/trap_1108_acdisney.png",
+        "sourceBlob": "5eb51b79cc619e31a6077253e65be70116fdb39e"
+      }
+    }
+  }
+}

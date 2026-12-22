@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish IS sprites and Contingency Contract interface art by native ID, preferring Global over CN on every daily sync."""
+"""Publish native game mode art by native ID, preferring Global over CN on every daily sync."""
 import argparse
 import concurrent.futures
 import hashlib
@@ -40,7 +40,32 @@ MINIMUM = {DEST: 1000, CC_DEST: 400, STAGE_ART: 1}
 MODE_ROOTS = [(TOWER, {'towerbkg'}), (SANDBOX, {'topics'}), (SANDBOX_MAPS, {'topics'})]
 
 
+# Preserve the hand-curated sources/stronghold-art.json and slug aliases. Each
+# machine-generated receipt owns just one delivery folder, keyed by client ID.
+STRONGHOLD = 'assets/dyn/ui/autochess/[uc]autochesscommon/arts'
+STRONGHOLD_OUTER = 'assets/dyn/ui/autochess/[uc]autochessouter/arts'
+STRONGHOLD_FOLDERS = {
+    'alliance-icons': (STRONGHOLD, 'bondicon', r'icon_([a-z0-9_-]+)', '', 20),
+    'stronghold-stratagems': (STRONGHOLD, 'bandicon', r'icon_([a-z0-9_-]+)', 'band_', 40),
+    'stronghold-items': (STRONGHOLD, 'shopitemicon', r'trap_\d+_([a-z0-9_-]+)', '', 59),
+    'stronghold-types': (STRONGHOLD_OUTER, 'enemytypeicon', r'([a-z0-9_-]+)_icon', '', 7),
+}
+for destination, (_, _, _, _, minimum) in STRONGHOLD_FOLDERS.items():
+    SOURCES[destination] = f'sources/{destination}-native.json'
+    MINIMUM[destination] = minimum
+for root in (STRONGHOLD, STRONGHOLD_OUTER):
+    MODE_ROOTS.append((root, {row[1] for row in STRONGHOLD_FOLDERS.values() if row[0] == root}))
+
+
 def stage_target(source):
+    if source.startswith('assets/dyn/ui/autochess/'):
+        parent, _, leaf = source.rpartition('/')
+        for dest, (base, folder, pattern, prefix, _) in STRONGHOLD_FOLDERS.items():
+            if parent == f'{base}/{folder}':
+                match = re.fullmatch(pattern + r'\.png', leaf.lower())
+                if match:
+                    return f'{dest}/{prefix}{match[1]}.webp'
+        return None
     if source.startswith(TOWER + '/towerbkg/'):
         match = re.fullmatch(r'bkg_(tower_n_\d+)\.png', Path(source).name)
         if match:
@@ -116,6 +141,10 @@ def candidates(snapshots, declared, pictures=frozenset()):
                 continue
             stage = stage_target(source)
             if stage:
+                previous = selected.get(stage)
+                if (previous and previous['sourceRegion'] == region and previous['sourceBlob'] != entry['sha']
+                        and owner(stage) in STRONGHOLD_FOLDERS):
+                    raise ValueError(f'Conflicting native sprites for {region} {stage}')
                 selected[stage] = {'sourceRegion': region, 'sourceCommit': snapshot['commit'], 'sourcePath': source, 'sourceBlob': entry['sha']}
                 continue
             if source.startswith(ART + '/'):
@@ -219,6 +248,7 @@ def main():
         cache = args.inventory_cache
         snapshots = {}
         declared = set()
+        pictures = set()
         for region in ('cn', 'en'):
             art = json.loads((cache / f'arkpedia-is-art-{region}.json').read_text())
             ui = json.loads((cache / f'arkpedia-is-ui-{region}.json').read_text())
@@ -282,7 +312,7 @@ def main():
             source_path.write_text(json.dumps(old, ensure_ascii=False, indent=2) + '\n')
             written.append(SOURCES[dest])
         subprocess.run(['git', 'add', '--sparse', '--', 'asset-manifest.json', *written, *changed], cwd=ROOT, check=True)
-    print(f'IS and CC game art: {len(changed)} files updated; {len(wanted)} native mappings, Global preferred over CN')
+    print(f'Native game mode art: {len(changed)} files updated; {len(wanted)} native mappings, Global preferred over CN')
 
 
 if __name__ == '__main__':

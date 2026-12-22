@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "repository": "ArknightsAssets/ArknightsAssets2",
+  "assets": {
+    "alliance-icons/arcaneship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_arcaneship.png",
+      "sourceBlob": "2046ba0debb0aa9662143d53f4ec28f9a4bc7b7a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_arcaneship.png",
+        "sourceBlob": "2046ba0debb0aa9662143d53f4ec28f9a4bc7b7a"
+      }
+    },
+    "alliance-icons/deputship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_deputship.png",
+      "sourceBlob": "91636acb5850019eddd3871cd2330811bf154ae6",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_deputship.png",
+        "sourceBlob": "91636acb5850019eddd3871cd2330811bf154ae6"
+      }
+    },
+    "alliance-icons/docship.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_docship.png",
+      "sourceBlob": "cc8c8b1c9fc9fd50437bc9ef4cd3f36ae5ef8934",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_docship.png",
+        "sourceBlob": "cc8c8b1c9fc9fd50437bc9ef4cd3f36ae5ef8934"
+      }
+    },
+    "alliance-icons/egirship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_egirship.png",
+      "sourceBlob": "f91b6bdb3aa24981c23522631631a0fff20eb580",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_egirship.png",
+        "sourceBlob": "f91b6bdb3aa24981c23522631631a0fff20eb580"
+      }
+    },
+    "alliance-icons/emptyship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_emptyship.png",
+      "sourceBlob": "b8cbea555657e7f505d7b7aafd355cd153ae34e6",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_emptyship.png",
+        "sourceBlob": "b8cbea555657e7f505d7b7aafd355cd153ae34e6"
+      }
+    },
+    "alliance-icons/iberiaship.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_iberiaship.png",
+      "sourceBlob": "a8f7b5c6f7dea972a28aea21db5823a1044d4153",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_iberiaship.png",
+        "sourceBlob": "a8f7b5c6f7dea972a28aea21db5823a1044d4153"
+      }
+    },
+    "alliance-icons/indomship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_indomship.png",
+      "sourceBlob": "8074651b8a9e66ae9cd9c354889ecd632c66fa26",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_indomship.png",
+        "sourceBlob": "8074651b8a9e66ae9cd9c354889ecd632c66fa26"
+      }
+    },
+    "alliance-icons/investship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_investship.png",
+      "sourceBlob": "de722e42a527436131688e77f7f45bb6abfdeea0",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_investship.png",
+        "sourceBlob": "de722e42a527436131688e77f7f45bb6abfdeea0"
+      }
+    },
+    "alliance-icons/kazimierzship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_kazimierzship.png",
+      "sourceBlob": "dbdbe2231fa9ace348dc9ab30641553c7658385c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_kazimierzship.png",
+        "sourceBlob": "dbdbe2231fa9ace348dc9ab30641553c7658385c"
+      }
+    },
+    "alliance-icons/kjeragship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_kjeragship.png",
+      "sourceBlob": "82a1a03ee4541d558bfe4502503dd18b6994830e",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_kjeragship.png",
+        "sourceBlob": "82a1a03ee4541d558bfe4502503dd18b6994830e"
+      }
+    },
+    "alliance-icons/lateranoship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_lateranoship.png",
+      "sourceBlob": "5fa0715ae37e93587f577add5188ea05d3addf29",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_lateranoship.png",
+        "sourceBlob": "5fa0715ae37e93587f577add5188ea05d3addf29"
+      }
+    },
+    "alliance-icons/lethaniaship.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_lethaniaship.png",
+      "sourceBlob": "302f2927d4bd4f632213b51f2b116f4fb9b0b424",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_lethaniaship.png",
+        "sourceBlob": "302f2927d4bd4f632213b51f2b116f4fb9b0b424"
+      }
+    },
+    "alliance-icons/maniship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_maniship.png",
+      "sourceBlob": "2896e952de6e8a44bede6651c973f26a346d05dd",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_maniship.png",
+        "sourceBlob": "2896e952de6e8a44bede6651c973f26a346d05dd"
+      }
+    },
+    "alliance-icons/miraship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_miraship.png",
+      "sourceBlob": "f1d155e86801a49783bea6581d1664da5f93653f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_miraship.png",
+        "sourceBlob": "f1d155e86801a49783bea6581d1664da5f93653f"
+      }
+    },
+    "alliance-icons/preciship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_preciship.png",
+      "sourceBlob": "658098a5da8c05cb5a8dc855a30a2497f2264256",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_preciship.png",
+        "sourceBlob": "658098a5da8c05cb5a8dc855a30a2497f2264256"
+      }
+    },
+    "alliance-icons/raidship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_raidship.png",
+      "sourceBlob": "3ad88ee54e6826411e97517f5979a0f9a9181ccf",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_raidship.png",
+        "sourceBlob": "3ad88ee54e6826411e97517f5979a0f9a9181ccf"
+      }
+    },
+    "alliance-icons/sargonship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_sargonship.png",
+      "sourceBlob": "54e6a7107b306ee57a8be4a86713279351b5946d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_sargonship.png",
+        "sourceBlob": "54e6a7107b306ee57a8be4a86713279351b5946d"
+      }
+    },
+    "alliance-icons/siracusaship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_siracusaship.png",
+      "sourceBlob": "9974f298f192bf6493742984ee6f02efb9898989",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_siracusaship.png",
+        "sourceBlob": "9974f298f192bf6493742984ee6f02efb9898989"
+      }
+    },
+    "alliance-icons/skillfulship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_skillfulship.png",
+      "sourceBlob": "e230e2d0642d2198e2ae9e4a7654c91fa73a0020",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_skillfulship.png",
+        "sourceBlob": "e230e2d0642d2198e2ae9e4a7654c91fa73a0020"
+      }
+    },
+    "alliance-icons/soloship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_soloship.png",
+      "sourceBlob": "5591c1740fb571ea15df8f38e901cb0483554433",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_soloship.png",
+        "sourceBlob": "5591c1740fb571ea15df8f38e901cb0483554433"
+      }
+    },
+    "alliance-icons/steadship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_steadship.png",
+      "sourceBlob": "b701e71b893addce3c2d2ba4ebb31e3008eecf95",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_steadship.png",
+        "sourceBlob": "b701e71b893addce3c2d2ba4ebb31e3008eecf95"
+      }
+    },
+    "alliance-icons/suntship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_suntship.png",
+      "sourceBlob": "3a08c37ae625823011f19128df44ac401f3e5143",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_suntship.png",
+        "sourceBlob": "3a08c37ae625823011f19128df44ac401f3e5143"
+      }
+    },
+    "alliance-icons/swiftship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_swiftship.png",
+      "sourceBlob": "9d6384586be8d5feb3e55f2a756a50c62aee5471",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_swiftship.png",
+        "sourceBlob": "9d6384586be8d5feb3e55f2a756a50c62aee5471"
+      }
+    },
+    "alliance-icons/ursusship.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_ursusship.png",
+      "sourceBlob": "f9a1b3790928e27468798443a7cbbe08b1297013",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_ursusship.png",
+        "sourceBlob": "f9a1b3790928e27468798443a7cbbe08b1297013"
+      }
+    },
+    "alliance-icons/victoriaship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_victoriaship.png",
+      "sourceBlob": "3a9f3173cf27b2447eda6bfa6ecc2a4e5c05f985",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_victoriaship.png",
+        "sourceBlob": "3a9f3173cf27b2447eda6bfa6ecc2a4e5c05f985"
+      }
+    },
+    "alliance-icons/visiship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_visiship.png",
+      "sourceBlob": "4b2fbf81c4e182e0c9a78a785fabd74cae13e8ee",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_visiship.png",
+        "sourceBlob": "4b2fbf81c4e182e0c9a78a785fabd74cae13e8ee"
+      }
+    },
+    "alliance-icons/yanship.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_yanship.png",
+      "sourceBlob": "f0fcb42259273220d0d1c419e88d142ec4d607a1",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bondicon/icon_yanship.png",
+        "sourceBlob": "f0fcb42259273220d0d1c419e88d142ec4d607a1"
+      }
+    }
+  }
+}

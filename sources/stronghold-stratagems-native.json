@@ -1,0 +1,870 @@
+{
+  "version": 1,
+  "repository": "ArknightsAssets/ArknightsAssets2",
+  "assets": {
+    "stronghold-stratagems/band_acfend.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_acfend.png",
+      "sourceBlob": "dfa3581cad0d4a95ddde02083f245f533b77909c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_acfend.png",
+        "sourceBlob": "dfa3581cad0d4a95ddde02083f245f533b77909c"
+      }
+    },
+    "stronghold-stratagems/band_acspec.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_acspec.png",
+      "sourceBlob": "5e46e3d64a628c42e4f1fdd9903981ee2779b48f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_acspec.png",
+        "sourceBlob": "5e46e3d64a628c42e4f1fdd9903981ee2779b48f"
+      }
+    },
+    "stronghold-stratagems/band_amedic.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_amedic.png",
+      "sourceBlob": "8439ed1ce41753cf9d1bd55390ee5b48dabb6e1d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_amedic.png",
+        "sourceBlob": "8439ed1ce41753cf9d1bd55390ee5b48dabb6e1d"
+      }
+    },
+    "stronghold-stratagems/band_amiya.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_amiya.png",
+      "sourceBlob": "2fb65d6116a9bcf6d63baf6cfe95f10298f01d5c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_amiya.png",
+        "sourceBlob": "2fb65d6116a9bcf6d63baf6cfe95f10298f01d5c"
+      }
+    },
+    "stronghold-stratagems/band_ayaji.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ayaji.png",
+      "sourceBlob": "f24f6ce94999542fdbfa15e4525be509ebf2a7f2",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ayaji.png",
+        "sourceBlob": "f24f6ce94999542fdbfa15e4525be509ebf2a7f2"
+      }
+    },
+    "stronghold-stratagems/band_bison.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_bison.png",
+      "sourceBlob": "46d2fc7fc0110d1cdeab50b84257be21d35fe61f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_bison.png",
+        "sourceBlob": "46d2fc7fc0110d1cdeab50b84257be21d35fe61f"
+      }
+    },
+    "stronghold-stratagems/band_bldsk.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_bldsk.png",
+      "sourceBlob": "555b41a954b8ced1fef930d2673fad438b633561",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_bldsk.png",
+        "sourceBlob": "555b41a954b8ced1fef930d2673fad438b633561"
+      }
+    },
+    "stronghold-stratagems/band_cannot.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_cannot.png",
+      "sourceBlob": "a6c0891eb34b689d123caeb53200e9a58246ed12",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_cannot.png",
+        "sourceBlob": "a6c0891eb34b689d123caeb53200e9a58246ed12"
+      }
+    },
+    "stronghold-stratagems/band_cathy.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_cathy.png",
+      "sourceBlob": "1f4a80b86d7ae8cbf665c1c3fb362ce68cc0f9ee",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_cathy.png",
+        "sourceBlob": "1f4a80b86d7ae8cbf665c1c3fb362ce68cc0f9ee"
+      }
+    },
+    "stronghold-stratagems/band_chen.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_chen.png",
+      "sourceBlob": "2d172d8682d2d10f80dc074a7985e553e9895092",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_chen.png",
+        "sourceBlob": "2d172d8682d2d10f80dc074a7985e553e9895092"
+      }
+    },
+    "stronghold-stratagems/band_chiave.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_chiave.png",
+      "sourceBlob": "bb9b3d4d4c930b3b63417d7feaab6370b8ba750f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_chiave.png",
+        "sourceBlob": "bb9b3d4d4c930b3b63417d7feaab6370b8ba750f"
+      }
+    },
+    "stronghold-stratagems/band_clementia.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_clementia.png",
+      "sourceBlob": "0412047e6663dc64bba426189036edaac71464d4",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_clementia.png",
+        "sourceBlob": "0412047e6663dc64bba426189036edaac71464d4"
+      }
+    },
+    "stronghold-stratagems/band_damaztic.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_damaztic.png",
+      "sourceBlob": "e9257df2cd45be175e1140de98c07a5c2c1f240e",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_damaztic.png",
+        "sourceBlob": "e9257df2cd45be175e1140de98c07a5c2c1f240e"
+      }
+    },
+    "stronghold-stratagems/band_doberm.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_doberm.png",
+      "sourceBlob": "b4c381444a6980ec3c5551ed1ee1441f70ad9be4",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_doberm.png",
+        "sourceBlob": "b4c381444a6980ec3c5551ed1ee1441f70ad9be4"
+      }
+    },
+    "stronghold-stratagems/band_ducklord.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ducklord.png",
+      "sourceBlob": "89bfc96e4e96ee4d9fd0f6fb7cd4d94889a33a53",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ducklord.png",
+        "sourceBlob": "89bfc96e4e96ee4d9fd0f6fb7cd4d94889a33a53"
+      }
+    },
+    "stronghold-stratagems/band_durnar.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_durnar.png",
+      "sourceBlob": "13e011fdf309c7ff3c2e435b2602c50ba439ef50",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_durnar.png",
+        "sourceBlob": "13e011fdf309c7ff3c2e435b2602c50ba439ef50"
+      }
+    },
+    "stronghold-stratagems/band_dusk.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_dusk.png",
+      "sourceBlob": "7960b5b6ca2ae343f546019b643a4a5080cecb73",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_dusk.png",
+        "sourceBlob": "7960b5b6ca2ae343f546019b643a4a5080cecb73"
+      }
+    },
+    "stronghold-stratagems/band_duyaoy.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_duyaoy.png",
+      "sourceBlob": "3d199abffc6b6c7b22ba68dd208ff272ff141113",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_duyaoy.png",
+        "sourceBlob": "3d199abffc6b6c7b22ba68dd208ff272ff141113"
+      }
+    },
+    "stronghold-stratagems/band_emperor.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_emperor.png",
+      "sourceBlob": "14928097803b01121e587797201549a5dc5fc1f8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_emperor.png",
+        "sourceBlob": "14928097803b01121e587797201549a5dc5fc1f8"
+      }
+    },
+    "stronghold-stratagems/band_ermengard.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ermengard.png",
+      "sourceBlob": "a3777cac45a7ffa30c2b1c45af1a40d7b49a68f8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ermengard.png",
+        "sourceBlob": "a3777cac45a7ffa30c2b1c45af1a40d7b49a68f8"
+      }
+    },
+    "stronghold-stratagems/band_fang.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_fang.png",
+      "sourceBlob": "3c4d1c7a1b7d434f1ab34a234f574e7e4592b686",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_fang.png",
+        "sourceBlob": "3c4d1c7a1b7d434f1ab34a234f574e7e4592b686"
+      }
+    },
+    "stronghold-stratagems/band_flamtl.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_flamtl.png",
+      "sourceBlob": "08c0014cf6bc3e3f45bf708977ac50367e6a0571",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_flamtl.png",
+        "sourceBlob": "08c0014cf6bc3e3f45bf708977ac50367e6a0571"
+      }
+    },
+    "stronghold-stratagems/band_glady.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_glady.png",
+      "sourceBlob": "4195e0e68e5e0847344888f1f65710f4c1fe0d9a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_glady.png",
+        "sourceBlob": "4195e0e68e5e0847344888f1f65710f4c1fe0d9a"
+      }
+    },
+    "stronghold-stratagems/band_gvial2.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_gvial2.png",
+      "sourceBlob": "0f530765df5557cf3c51bd8267c09ed6c6eb4280",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_gvial2.png",
+        "sourceBlob": "0f530765df5557cf3c51bd8267c09ed6c6eb4280"
+      }
+    },
+    "stronghold-stratagems/band_harold.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_harold.png",
+      "sourceBlob": "6a1c57d649f39500aeff7946b57180611b07b1e1",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_harold.png",
+        "sourceBlob": "6a1c57d649f39500aeff7946b57180611b07b1e1"
+      }
+    },
+    "stronghold-stratagems/band_headb2.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_headb2.png",
+      "sourceBlob": "c20fab1932411ae44609f43638bd7dbcd9a43251",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_headb2.png",
+        "sourceBlob": "c20fab1932411ae44609f43638bd7dbcd9a43251"
+      }
+    },
+    "stronghold-stratagems/band_humus.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_humus.png",
+      "sourceBlob": "1b817cbf070cb13e4caf291a7d6713bbd68dc976",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_humus.png",
+        "sourceBlob": "1b817cbf070cb13e4caf291a7d6713bbd68dc976"
+      }
+    },
+    "stronghold-stratagems/band_ioleta.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ioleta.png",
+      "sourceBlob": "27ee047331ad597638d787896e46bdcd0770d6fc",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ioleta.png",
+        "sourceBlob": "27ee047331ad597638d787896e46bdcd0770d6fc"
+      }
+    },
+    "stronghold-stratagems/band_jesica.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_jesica.png",
+      "sourceBlob": "91a5a8df102ef49a62ff111f520cb216a180424b",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_jesica.png",
+        "sourceBlob": "91a5a8df102ef49a62ff111f520cb216a180424b"
+      }
+    },
+    "stronghold-stratagems/band_justin.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_justin.png",
+      "sourceBlob": "5d6c9cb0ba9874630fa26b8e1140365ee67408e7",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_justin.png",
+        "sourceBlob": "5d6c9cb0ba9874630fa26b8e1140365ee67408e7"
+      }
+    },
+    "stronghold-stratagems/band_kazema.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_kazema.png",
+      "sourceBlob": "8d689ee01ee01ea38390789357e346e0acbd497d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_kazema.png",
+        "sourceBlob": "8d689ee01ee01ea38390789357e346e0acbd497d"
+      }
+    },
+    "stronghold-stratagems/band_kirara.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_kirara.png",
+      "sourceBlob": "028bb76f70e164d017e2876a7eb670177fbad3a8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_kirara.png",
+        "sourceBlob": "028bb76f70e164d017e2876a7eb670177fbad3a8"
+      }
+    },
+    "stronghold-stratagems/band_kjera.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_kjera.png",
+      "sourceBlob": "1813602fdcc5cf386a6b7686a5fd33851967673d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_kjera.png",
+        "sourceBlob": "1813602fdcc5cf386a6b7686a5fd33851967673d"
+      }
+    },
+    "stronghold-stratagems/band_lasher.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_lasher.png",
+      "sourceBlob": "aee65ec7f6e29676a8943fdb75a252dc28feef9f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_lasher.png",
+        "sourceBlob": "aee65ec7f6e29676a8943fdb75a252dc28feef9f"
+      }
+    },
+    "stronghold-stratagems/band_liesel.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_liesel.png",
+      "sourceBlob": "97c52fb7029fcd8de88e59911297f1fdd376f674",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_liesel.png",
+        "sourceBlob": "97c52fb7029fcd8de88e59911297f1fdd376f674"
+      }
+    },
+    "stronghold-stratagems/band_lisa.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_lisa.png",
+      "sourceBlob": "1d3a2b030ce6c0dfe6e9152d9ab4ec2c43e0d66a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_lisa.png",
+        "sourceBlob": "1d3a2b030ce6c0dfe6e9152d9ab4ec2c43e0d66a"
+      }
+    },
+    "stronghold-stratagems/band_lmlee.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_lmlee.png",
+      "sourceBlob": "881a29abba7c2df9c2f41d1488e5ee3ab344ba1a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_lmlee.png",
+        "sourceBlob": "881a29abba7c2df9c2f41d1488e5ee3ab344ba1a"
+      }
+    },
+    "stronghold-stratagems/band_makiri.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_makiri.png",
+      "sourceBlob": "ac42d47fa80c87c790c7559ef5f6f2601f5731f6",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_makiri.png",
+        "sourceBlob": "ac42d47fa80c87c790c7559ef5f6f2601f5731f6"
+      }
+    },
+    "stronghold-stratagems/band_malkie.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_malkie.png",
+      "sourceBlob": "b0f6fedd75793b4df5f0a03495e59c064a5381a2",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_malkie.png",
+        "sourceBlob": "b0f6fedd75793b4df5f0a03495e59c064a5381a2"
+      }
+    },
+    "stronghold-stratagems/band_mberry.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mberry.png",
+      "sourceBlob": "3d9bbfcc8a63ecc6bd9ea37b35c1b3fae1f5d6b2",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mberry.png",
+        "sourceBlob": "3d9bbfcc8a63ecc6bd9ea37b35c1b3fae1f5d6b2"
+      }
+    },
+    "stronghold-stratagems/band_mitm.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mitm.png",
+      "sourceBlob": "fb14d997735d9ffc8c8cccade3b2149a9ab85ee3",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mitm.png",
+        "sourceBlob": "fb14d997735d9ffc8c8cccade3b2149a9ab85ee3"
+      }
+    },
+    "stronghold-stratagems/band_mlynar.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mlynar.png",
+      "sourceBlob": "73fc8fae47dad0e096aa37dd259a19980f9ca141",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mlynar.png",
+        "sourceBlob": "73fc8fae47dad0e096aa37dd259a19980f9ca141"
+      }
+    },
+    "stronghold-stratagems/band_mlyss.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mlyss.png",
+      "sourceBlob": "c58f661ac5f5b2838355dbe267c33b7d93f06930",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mlyss.png",
+        "sourceBlob": "c58f661ac5f5b2838355dbe267c33b7d93f06930"
+      }
+    },
+    "stronghold-stratagems/band_mob.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mob.png",
+      "sourceBlob": "59ea8f0b0308d7fb08218bcae15ced402863f345",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_mob.png",
+        "sourceBlob": "59ea8f0b0308d7fb08218bcae15ced402863f345"
+      }
+    },
+    "stronghold-stratagems/band_narant.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_narant.png",
+      "sourceBlob": "f54bf4a0694cc03bc1f002cc05598fcbed707a55",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_narant.png",
+        "sourceBlob": "f54bf4a0694cc03bc1f002cc05598fcbed707a55"
+      }
+    },
+    "stronghold-stratagems/band_nymph.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_nymph.png",
+      "sourceBlob": "c5456203efea3f1a06758e436a0a0ed78f857692",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_nymph.png",
+        "sourceBlob": "c5456203efea3f1a06758e436a0a0ed78f857692"
+      }
+    },
+    "stronghold-stratagems/band_odda.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_odda.png",
+      "sourceBlob": "5ed9890c2c968f22c4aec0f05f635e098a6a64f8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_odda.png",
+        "sourceBlob": "5ed9890c2c968f22c4aec0f05f635e098a6a64f8"
+      }
+    },
+    "stronghold-stratagems/band_orchid.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_orchid.png",
+      "sourceBlob": "cbad3d6d45647ed71d2ba2a10ea31e1e5d89e965",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_orchid.png",
+        "sourceBlob": "cbad3d6d45647ed71d2ba2a10ea31e1e5d89e965"
+      }
+    },
+    "stronghold-stratagems/band_paganini.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_paganini.png",
+      "sourceBlob": "c447a6c88e78ab38221115b23bc253eb61c571a4",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_paganini.png",
+        "sourceBlob": "c447a6c88e78ab38221115b23bc253eb61c571a4"
+      }
+    },
+    "stronghold-stratagems/band_pepe.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_pepe.png",
+      "sourceBlob": "e9327af9716103aff1095d3cc30fd90790bac9a0",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_pepe.png",
+        "sourceBlob": "e9327af9716103aff1095d3cc30fd90790bac9a0"
+      }
+    },
+    "stronghold-stratagems/band_pianst.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_pianst.png",
+      "sourceBlob": "d8a8441f5a120990875dcb87005b3e8a94faf601",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_pianst.png",
+        "sourceBlob": "d8a8441f5a120990875dcb87005b3e8a94faf601"
+      }
+    },
+    "stronghold-stratagems/band_pith.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_pith.png",
+      "sourceBlob": "54939325f7f6d9729ad86065e4881fd84712ec1b",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_pith.png",
+        "sourceBlob": "54939325f7f6d9729ad86065e4881fd84712ec1b"
+      }
+    },
+    "stronghold-stratagems/band_provs.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_provs.png",
+      "sourceBlob": "51ae882b95008d41bbf0cfaf4acc191a4840bf87",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_provs.png",
+        "sourceBlob": "51ae882b95008d41bbf0cfaf4acc191a4840bf87"
+      }
+    },
+    "stronghold-stratagems/band_pudd.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_pudd.png",
+      "sourceBlob": "78c84260a48bd34ab4fe6e420154550b8462e2a5",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_pudd.png",
+        "sourceBlob": "78c84260a48bd34ab4fe6e420154550b8462e2a5"
+      }
+    },
+    "stronghold-stratagems/band_qalaisa.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_qalaisa.png",
+      "sourceBlob": "52b34013346fcc80ddf09ef9f36864b60e73e2f1",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_qalaisa.png",
+        "sourceBlob": "52b34013346fcc80ddf09ef9f36864b60e73e2f1"
+      }
+    },
+    "stronghold-stratagems/band_quintus.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_quintus.png",
+      "sourceBlob": "816f26f235ba70be8afa3c750d53c19873d218af",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_quintus.png",
+        "sourceBlob": "816f26f235ba70be8afa3c750d53c19873d218af"
+      }
+    },
+    "stronghold-stratagems/band_rmixer.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_rmixer.png",
+      "sourceBlob": "c8d6496f22e70c4803527adb6100342308661fec",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_rmixer.png",
+        "sourceBlob": "c8d6496f22e70c4803527adb6100342308661fec"
+      }
+    },
+    "stronghold-stratagems/band_rockr.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_rockr.png",
+      "sourceBlob": "6af8a6dda0d1f82716de21e5aac583aef027df53",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_rockr.png",
+        "sourceBlob": "6af8a6dda0d1f82716de21e5aac583aef027df53"
+      }
+    },
+    "stronghold-stratagems/band_sarkazb.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_sarkazb.png",
+      "sourceBlob": "fe7dd46fe7dcbd3b5b080f491fc8471991d29435",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_sarkazb.png",
+        "sourceBlob": "fe7dd46fe7dcbd3b5b080f491fc8471991d29435"
+      }
+    },
+    "stronghold-stratagems/band_sciurus.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_sciurus.png",
+      "sourceBlob": "7574e3af252e9ab2afe1b1d51bac09af993ea215",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_sciurus.png",
+        "sourceBlob": "7574e3af252e9ab2afe1b1d51bac09af993ea215"
+      }
+    },
+    "stronghold-stratagems/band_skybx.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_skybx.png",
+      "sourceBlob": "da5291ed8e3aaeb2368894abe13679cb84179abb",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_skybx.png",
+        "sourceBlob": "da5291ed8e3aaeb2368894abe13679cb84179abb"
+      }
+    },
+    "stronghold-stratagems/band_susuro.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_susuro.png",
+      "sourceBlob": "0a53b01c6bb38b5605ba24813a7605a64e186d64",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_susuro.png",
+        "sourceBlob": "0a53b01c6bb38b5605ba24813a7605a64e186d64"
+      }
+    },
+    "stronghold-stratagems/band_swire2.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_swire2.png",
+      "sourceBlob": "0aeb0d3106b9863d20177babeb1e7e63cf2efc59",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_swire2.png",
+        "sourceBlob": "0aeb0d3106b9863d20177babeb1e7e63cf2efc59"
+      }
+    },
+    "stronghold-stratagems/band_talr.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_talr.png",
+      "sourceBlob": "73f6165860615f61b5951a795e3f3ab18b790df8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_talr.png",
+        "sourceBlob": "73f6165860615f61b5951a795e3f3ab18b790df8"
+      }
+    },
+    "stronghold-stratagems/band_thorn2.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_thorn2.png",
+      "sourceBlob": "b73608af5485d37d2bc400efef1a19e00ceb6070",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_thorn2.png",
+        "sourceBlob": "b73608af5485d37d2bc400efef1a19e00ceb6070"
+      }
+    },
+    "stronghold-stratagems/band_trsrhuntr.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_trsrhuntr.png",
+      "sourceBlob": "ed5fed8b71c4934a51e299a7b4ec6ca2eb1a5779",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_trsrhuntr.png",
+        "sourceBlob": "ed5fed8b71c4934a51e299a7b4ec6ca2eb1a5779"
+      }
+    },
+    "stronghold-stratagems/band_vodfox.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_vodfox.png",
+      "sourceBlob": "cbd147cb510f90de84b929d784e1ca99a6c3b0a7",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_vodfox.png",
+        "sourceBlob": "cbd147cb510f90de84b929d784e1ca99a6c3b0a7"
+      }
+    },
+    "stronghold-stratagems/band_wang.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_wang.png",
+      "sourceBlob": "eba458f91f26ce2368b5803557930626ff0bb780",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_wang.png",
+        "sourceBlob": "eba458f91f26ce2368b5803557930626ff0bb780"
+      }
+    },
+    "stronghold-stratagems/band_yara.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_yara.png",
+      "sourceBlob": "8256608d20b739710697f8e3961b74dafc7b3eda",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_yara.png",
+        "sourceBlob": "8256608d20b739710697f8e3961b74dafc7b3eda"
+      }
+    },
+    "stronghold-stratagems/band_ymgscm.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ymgscm.png",
+      "sourceBlob": "43128c25bc84d3c0a615cb15ff13ec585e5c0545",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_ymgscm.png",
+        "sourceBlob": "43128c25bc84d3c0a615cb15ff13ec585e5c0545"
+      }
+    },
+    "stronghold-stratagems/band_yu.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_yu.png",
+      "sourceBlob": "8e51b8b07dd61aebfcbc25a642c558974a91b0d9",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_yu.png",
+        "sourceBlob": "8e51b8b07dd61aebfcbc25a642c558974a91b0d9"
+      }
+    },
+    "stronghold-stratagems/band_zumama.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_zumama.png",
+      "sourceBlob": "2be4bf3cdee6bc987df766d964689dcdf3ae4b40",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochesscommon/arts/bandicon/icon_zumama.png",
+        "sourceBlob": "2be4bf3cdee6bc987df766d964689dcdf3ae4b40"
+      }
+    }
+  }
+}
