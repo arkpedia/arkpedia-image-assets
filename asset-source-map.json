@@ -27526,6 +27526,156 @@
       "sourcePath": "map/act21mini_s02.png",
       "sourceBlob": "e2e4a4e3629f1ef56c7ca916c66558d086911a85",
       "maxWidth": 512
+    },
+    "enemies-icons/enemy_10221_agporc_2.webp": {
+      "sourcePath": "enemy/enemy_10221_agporc_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "f34e851d2309e5ea65b1613af3bf0c257e97c9f8"
+    },
+    "enemies-icons/enemy_10224_agmess_2.webp": {
+      "sourcePath": "enemy/enemy_10224_agmess_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "908b14f93a44c39a15f6026950c3b6c01acf3b10"
+    },
+    "enemies-icons/enemy_10225_agpbus_2.webp": {
+      "sourcePath": "enemy/enemy_10225_agpbus_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "2cd6bbbc4de50c89c9cebd1985366cb1da0b684d"
+    },
+    "enemies-icons/enemy_10228_agball_2.webp": {
+      "sourcePath": "enemy/enemy_10228_agball_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "16cb07fdf74172586ffcfcce0c3d068157d82dd3"
+    },
+    "enemies-icons/enemy_10229_agactr_2.webp": {
+      "sourcePath": "enemy/enemy_10229_agactr_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "b96a2160ec75d4e65b471de48797295e817a6872"
+    },
+    "enemies-icons/enemy_10230_agkiro_2.webp": {
+      "sourcePath": "enemy/enemy_10230_agkiro_2.png",
+      "maxWidth": 128,
+      "sourceBlob": "ae3efa650d3fd74ff8e5e9eec40071417ca74f0a"
+    },
+    "enemies-icons/enemy_2133_shdopl.webp": {
+      "sourcePath": "enemy/enemy_2133_shdopl.png",
+      "maxWidth": 128,
+      "sourceBlob": "5e9fa38087d7c83978f4822ef917c69ed9098367"
+    },
+    "enemies-icons/enemy_2134_shrshep.webp": {
+      "sourcePath": "enemy/enemy_2134_shrshep.png",
+      "maxWidth": 128,
+      "sourceBlob": "a6fd4607514e6115b4275754a41838912bb19d52"
+    },
+    "enemies-icons/enemy_2135_shkrbt.webp": {
+      "sourcePath": "enemy/enemy_2135_shkrbt.png",
+      "maxWidth": 128,
+      "sourceBlob": "034033d5774ace5e593efebaef4cd3363ecada7b"
+    },
+    "enemies-icons/enemy_2136_shcolo.webp": {
+      "sourcePath": "enemy/enemy_2136_shcolo.png",
+      "maxWidth": 128,
+      "sourceBlob": "d2e8c2ea1755eb1919ad9f42f2507f782f9b13ac"
+    },
+    "enemies-icons/enemy_2137_shsdgo.webp": {
+      "sourcePath": "enemy/enemy_2137_shsdgo.png",
+      "maxWidth": 128,
+      "sourceBlob": "0958fb6502f73b498950c89719b39216f52d59b3"
+    },
+    "enemies-icons/enemy_2142_shsggd.webp": {
+      "sourcePath": "enemy/enemy_2142_shsggd.png",
+      "maxWidth": 128,
+      "sourceBlob": "b06f175f03a7cfc57f58e47b99535b947bf10598"
+    },
+    "enemies-icons/enemy_2149_shorsm.webp": {
+      "sourcePath": "enemy/enemy_2149_shorsm.png",
+      "maxWidth": 128,
+      "sourceBlob": "64f6708b6de60622a8ba179aa5406c4e68aa3c52"
+    },
+    "enemies-icons/enemy_2152_shezlc.webp": {
+      "sourcePath": "enemy/enemy_2152_shezlc.png",
+      "maxWidth": 128,
+      "sourceBlob": "f3327ad3b1ae87164d4f6bca1f9070fb14212e72"
+    },
+    "enemies-icons/enemy_2158_sheagl.webp": {
+      "sourcePath": "enemy/enemy_2158_sheagl.png",
+      "maxWidth": 128,
+      "sourceBlob": "d1e5f0390be8546a954853e9263ce280300d4fec"
+    },
+    "enemies-icons/enemy_2159_shjagr.webp": {
+      "sourcePath": "enemy/enemy_2159_shjagr.png",
+      "maxWidth": 128,
+      "sourceBlob": "6e59c0d36cb0d33b9a87fcecf05adab2ccc94edd"
+    },
+    "enemies-icons/enemy_2138_shdbjg.webp": {
+      "sourcePath": "enemy/enemy_2138_shdbjg.png",
+      "maxWidth": 128,
+      "sourceBlob": "2d000a7eebd831905c399f1d9888c686c626b958"
+    },
+    "enemies-icons/enemy_2139_shdbj2.webp": {
+      "sourcePath": "enemy/enemy_2139_shdbj2.png",
+      "maxWidth": 128,
+      "sourceBlob": "bba343d4458b5aed075f9d83ea5fdc2a44ef8198"
+    },
+    "enemies-icons/enemy_2140_shsgzd.webp": {
+      "sourcePath": "enemy/enemy_2140_shsgzd.png",
+      "maxWidth": 128,
+      "sourceBlob": "cbe08999c746f418d4d559b6f206ddbfbbe2cc93"
+    },
+    "enemies-icons/enemy_2141_shsgz2.webp": {
+      "sourcePath": "enemy/enemy_2141_shsgz2.png",
+      "maxWidth": 128,
+      "sourceBlob": "ba43727085a044875a0b13f07cbf1b6b93adf683"
+    },
+    "enemies-icons/enemy_2143_shwksc.webp": {
+      "sourcePath": "enemy/enemy_2143_shwksc.png",
+      "maxWidth": 128,
+      "sourceBlob": "ed7cb1bb241c3e7b3de146767be30fc48e29470e"
+    },
+    "enemies-icons/enemy_2144_shwks2.webp": {
+      "sourcePath": "enemy/enemy_2144_shwks2.png",
+      "maxWidth": 128,
+      "sourceBlob": "2334520df5a2fbb89dff9342206c2d53fca4ec70"
+    },
+    "enemies-icons/enemy_2145_cadejo.webp": {
+      "sourcePath": "enemy/enemy_2145_cadejo.png",
+      "maxWidth": 128,
+      "sourceBlob": "b920fe41e0c2d813660e595661a72e387646ea39"
+    },
+    "enemies-icons/enemy_2146_cadesd.webp": {
+      "sourcePath": "enemy/enemy_2146_cadesd.png",
+      "maxWidth": 128,
+      "sourceBlob": "8cf988098d1e6f0e458419aa413dddaf6037f91e"
+    },
+    "enemies-icons/enemy_2147_shophm.webp": {
+      "sourcePath": "enemy/enemy_2147_shophm.png",
+      "maxWidth": 128,
+      "sourceBlob": "3441c9d3c7c356d6fda6c8900027367c6cd4b50e"
+    },
+    "enemies-icons/enemy_2148_shorbb.webp": {
+      "sourcePath": "enemy/enemy_2148_shorbb.png",
+      "maxWidth": 128,
+      "sourceBlob": "e9c26fc00f81ffe6904660e6feaf16f6e31bac1f"
+    },
+    "enemies-icons/enemy_2150_shchmr.webp": {
+      "sourcePath": "enemy/enemy_2150_shchmr.png",
+      "maxWidth": 128,
+      "sourceBlob": "534ff4e57287e4fe04c42a464e2437f0fdfd5cde"
+    },
+    "enemies-icons/enemy_2151_shwolf.webp": {
+      "sourcePath": "enemy/enemy_2151_shwolf.png",
+      "maxWidth": 128,
+      "sourceBlob": "96119769e08d95d042fd181ef80ab431e2cf1cec"
+    },
+    "enemies-icons/enemy_2153_shcan.webp": {
+      "sourcePath": "enemy/enemy_2153_shcan.png",
+      "maxWidth": 128,
+      "sourceBlob": "ca51ead7f9c750bcfdb1f899a03655da5ae3fae3"
+    },
+    "enemies-icons/enemy_2157_shadvr.webp": {
+      "sourcePath": "enemy/enemy_2157_shadvr.png",
+      "maxWidth": 128,
+      "sourceBlob": "136e4700a4c4c96df2ec990b352f3ea239ff9061"
     }
   },
   "namingSource": {
