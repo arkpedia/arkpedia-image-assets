@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "repository": "ArknightsAssets/ArknightsAssets2",
+  "assets": {
+    "stronghold-types/critic.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/critic_icon.png",
+      "sourceBlob": "e80bf47f5aacd3916b80f21f2eb0d04980f4942f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/critic_icon.png",
+        "sourceBlob": "e80bf47f5aacd3916b80f21f2eb0d04980f4942f"
+      }
+    },
+    "stronghold-types/dot.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/dot_icon.png",
+      "sourceBlob": "b0d88628dad4ffae117f099be4bcb8139a99a4a8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/dot_icon.png",
+        "sourceBlob": "b0d88628dad4ffae117f099be4bcb8139a99a4a8"
+      }
+    },
+    "stronghold-types/element.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/element_icon.png",
+      "sourceBlob": "9af7a5601e366cf29dbbf158804f159e1ee3a6e6",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/element_icon.png",
+        "sourceBlob": "9af7a5601e366cf29dbbf158804f159e1ee3a6e6"
+      }
+    },
+    "stronghold-types/fly.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/fly_icon.png",
+      "sourceBlob": "774237d730f2e841bc395ebaecd2d08fbe3e8373",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/fly_icon.png",
+        "sourceBlob": "774237d730f2e841bc395ebaecd2d08fbe3e8373"
+      }
+    },
+    "stronghold-types/invisible.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/invisible_icon.png",
+      "sourceBlob": "70bdccf5950b54b3703b3e6525c8ca84654a6071",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/invisible_icon.png",
+        "sourceBlob": "70bdccf5950b54b3703b3e6525c8ca84654a6071"
+      }
+    },
+    "stronghold-types/reborn.webp": {
+      "sourceRegion": "cn",
+      "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/reborn_icon.png",
+      "sourceBlob": "4799cc878e9734492fbe69d2e06ae982bc393f43",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/reborn_icon.png",
+        "sourceBlob": "4799cc878e9734492fbe69d2e06ae982bc393f43"
+      }
+    },
+    "stronghold-types/reflection.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/reflection_icon.png",
+      "sourceBlob": "88ce040d135715fce0cfb1f0f91ed1837b272f53",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/reflection_icon.png",
+        "sourceBlob": "88ce040d135715fce0cfb1f0f91ed1837b272f53"
+      }
+    },
+    "stronghold-types/special.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/special_icon.png",
+      "sourceBlob": "caeecb55a9f6e3aa72edfefec7823a6056390fc6",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/special_icon.png",
+        "sourceBlob": "caeecb55a9f6e3aa72edfefec7823a6056390fc6"
+      }
+    },
+    "stronghold-types/times.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "05c4008a0fa9313f2157eb0587eaec30f46011e1",
+      "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/times_icon.png",
+      "sourceBlob": "6eb71cf4a47672eea461d732923f1e8e581ddd0d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "7f588cf5ef0562b9e70e459c58ccba9a29198013",
+        "sourcePath": "assets/dyn/ui/autochess/[uc]autochessouter/arts/enemytypeicon/times_icon.png",
+        "sourceBlob": "6eb71cf4a47672eea461d732923f1e8e581ddd0d"
+      }
+    }
+  }
+}

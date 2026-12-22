@@ -57,4 +57,41 @@ class IsArtTests(unittest.TestCase):
         self.assertEqual(size_limit('content-art/contingency-contract/runeicon/r_char_cost_2.webp'), 192)
         self.assertEqual(size_limit('content-art/contingency-contract/recalrune/recalrune_season_1.webp'), 640)
 
+    def test_native_stage_art_and_global_promotion_keep_cn_provenance(self):
+        from sync_is_art import stage_target, with_original, TOWER, SANDBOX, SANDBOX_MAPS
+        self.assertEqual(stage_target(TOWER + '/towerbkg/bkg_tower_n_21.png'), 'content-art/tower_n_21.webp')
+        self.assertEqual(stage_target(SANDBOX + '/topics/[uc]sandbox_2/topic_res_holder/perm_mode_entry.png'), 'content-art/sandbox_2.webp')
+        self.assertEqual(stage_target(SANDBOX_MAPS + '/topics/[uc]sandbox_2/mappreview/s2_16.png'),
+                         'content-art/sandbox_2/mappreview/s2_16.webp')
+        self.assertIsNone(stage_target(SANDBOX_MAPS + '/common/mappreview/frame.png'))
+        cn = dict(sourceRegion='cn', sourcePath='badge.png', sourceBlob='c', sourceCommit='1')
+        en = dict(sourceRegion='en', sourcePath='badge.png', sourceBlob='e', sourceCommit='2')
+        promoted = with_original(en, cn, dict(cn, sourceCommit='3'))
+        self.assertEqual(promoted, dict(en, originalCN=cn))
+        self.assertEqual(with_original(cn, promoted, cn), promoted)
+        self.assertEqual(with_original(dict(en, sourceCommit='4'), promoted, cn), promoted)
+
+
+    def test_stronghold_uses_native_icon_ids_and_rejects_duplicate_targets(self):
+        from sync_is_art import STRONGHOLD, STRONGHOLD_OUTER, stage_target
+        paths = {
+            STRONGHOLD + '/bandicon/icon_bldsk.png': 'stronghold-stratagems/band_bldsk.webp',
+            STRONGHOLD + '/bondicon/icon_yanship.png': 'alliance-icons/yanship.webp',
+            STRONGHOLD + '/shopitemicon/trap_1056_acarm056.png': 'stronghold-items/acarm056.webp',
+            STRONGHOLD_OUTER + '/enemytypeicon/fly_icon.png': 'stronghold-types/fly.webp',
+        }
+        for path, expected in paths.items():
+            self.assertEqual(stage_target(path), expected)
+        self.assertIsNone(stage_target(STRONGHOLD + '/garrisontypeicon/fly_icon.png'))
+        self.assertIsNone(stage_target(STRONGHOLD + '/bandicon/icon_narant 1.png'))
+        def trap(number):
+            return {'type': 'blob', 'path': f'{STRONGHOLD}/shopitemicon/trap_{number}_acarm056.png', 'sha': str(number)}
+        en = {'commit': 'e', 'tree': [trap(1056)]}
+        cn = {'commit': 'c', 'tree': [trap(2056)]}
+        self.assertEqual(candidates({'cn': cn, 'en': en}, set())['stronghold-items/acarm056.webp']['sourceRegion'], 'en')
+        en['tree'].append(trap(3056))
+        with self.assertRaisesRegex(ValueError, 'Conflicting native sprites'):
+            candidates({'cn': cn, 'en': en}, set())
+
+
 if __name__ == '__main__': unittest.main()
