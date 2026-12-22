@@ -30,7 +30,33 @@ CC_DEST = 'content-art/contingency-contract'
 MATRIX = 'assets/dyn/arts/ui/recalrune'
 MATRIX_FOLDERS = {'runeicons': 'runeicon', 'seasonpics': 'recalrune'}
 SOURCES = {DEST: 'sources/is-game-art.json', CC_DEST: 'sources/cc-game-art.json'}
-MINIMUM = {DEST: 1000, CC_DEST: 400}
+# Additional game modes can register a native root and a target mapper here.
+TOWER = 'assets/dyn/arts/ui/[uc]climbtower'
+SANDBOX = 'assets/dyn/ui/sandboxperm'
+SANDBOX_MAPS = 'assets/dyn/ui/sandboxv3'
+STAGE_ART = 'content-art'
+SOURCES[STAGE_ART] = 'sources/stage-mode-art.json'
+MINIMUM = {DEST: 1000, CC_DEST: 400, STAGE_ART: 1}
+MODE_ROOTS = [(TOWER, {'towerbkg'}), (SANDBOX, {'topics'}), (SANDBOX_MAPS, {'topics'})]
+
+
+def stage_target(source):
+    if source.startswith(TOWER + '/towerbkg/'):
+        match = re.fullmatch(r'bkg_(tower_n_\d+)\.png', Path(source).name)
+        if match:
+            return f'{STAGE_ART}/{match[1]}.webp'
+    if source.startswith(SANDBOX + '/topics/'):
+        match = re.fullmatch(r'\[uc\](sandbox_\d+)/topic_res_holder/perm_mode_entry\.png', source[len(SANDBOX + '/topics/'):])
+        if match:
+            return f'{STAGE_ART}/{match[1]}.webp'
+    if source.startswith(SANDBOX_MAPS + '/topics/'):
+        match = re.fullmatch(r'\[uc\](sandbox_\d+)/mappreview/([a-z0-9_-]+)\.png', source[len(SANDBOX_MAPS + '/topics/'):])
+        if match:
+            return f'{STAGE_ART}/{match[1]}/mappreview/{match[2]}.webp'
+
+
+def owner(target):
+    return max((key for key in SOURCES if target.startswith(key + '/')), key=len)
 
 
 def icon_ids(value):
@@ -65,6 +91,8 @@ def cg_ids(value):
 
 def size_limit(target):
     """Icons stay icon-sized; pictures keep enough to fill a page hero."""
+    if owner(target) == STAGE_ART:
+        return 1280
     if f'/{KEY_VISUALS}/' in target:
         return 1600
     if target.startswith(f'{DEST}/cg/'):
@@ -85,6 +113,10 @@ def candidates(snapshots, declared, pictures=frozenset()):
         for entry in snapshot['tree']:
             source = entry['path']
             if entry['type'] != 'blob' or not source.endswith('.png'):
+                continue
+            stage = stage_target(source)
+            if stage:
+                selected[stage] = {'sourceRegion': region, 'sourceCommit': snapshot['commit'], 'sourcePath': source, 'sourceBlob': entry['sha']}
                 continue
             if source.startswith(ART + '/'):
                 relative = source[len(ART) + 1:]
@@ -121,6 +153,20 @@ def candidates(snapshots, declared, pictures=frozenset()):
     return selected
 
 
+def with_original(source, old, chinese):
+    """Pin the raw CN original independently. Unchanged blobs keep their original commit."""
+    def identity(record):
+        return tuple(record.get(field) for field in ('sourceRegion', 'sourcePath', 'sourceBlob'))
+
+    if old.get('sourceRegion') == 'en' and source['sourceRegion'] == 'cn':
+        source = old
+    result = dict(old if identity(old) == identity(source) else source)
+    previous = old.get('originalCN') or (old if old.get('sourceRegion') == 'cn' else {})
+    if previous or chinese:
+        result['originalCN'] = previous or chinese
+    return result
+
+
 def convert(content, limit=192):
     image = Image.open(io.BytesIO(content)).convert('RGBA')
     image.thumbnail((limit, limit), Image.Resampling.LANCZOS)
@@ -152,7 +198,7 @@ def snapshots_from_upstream():
     for region in ('cn', 'en'):
         commit = api(f'repos/{REPO}/branches/{region}')['commit']['sha']
         entries = []
-        for base, folders in [(ART, ART_FOLDERS), (UI, None), (AVG.rsplit('/', 1)[0], {'images'}), (CC, CC_FOLDERS), (MATRIX, set(MATRIX_FOLDERS))]:
+        for base, folders in [(ART, ART_FOLDERS), (UI, None), (AVG.rsplit('/', 1)[0], {'images'}), (CC, CC_FOLDERS), (MATRIX, set(MATRIX_FOLDERS)), *MODE_ROOTS]:
             listing = api(f'repos/{REPO}/contents/{urllib.parse.quote(base)}?ref={commit}')
             for folder in listing:
                 if folder['type'] != 'dir' or (folders and folder['name'] not in folders):
@@ -185,23 +231,37 @@ def main():
     else:
         snapshots, declared, pictures = snapshots_from_upstream()
     wanted = candidates(snapshots, declared, pictures)
+    chinese = candidates({'cn': snapshots['cn'], 'en': {'tree': []}}, declared, pictures)
     catalogues = {}
     for dest, source_name in SOURCES.items():
-        count = sum(target.startswith(dest + '/') for target in wanted)
+        count = sum(owner(target) == dest for target in wanted)
         # A local review cache predates Contingency Contract art; upstream runs must find it.
         if count < MINIMUM[dest] and (dest == DEST or not args.inventory_cache):
             raise ValueError(f'Incomplete game art inventory under {dest}; preserving published assets')
         source_path = ROOT / source_name
         catalogues[dest] = (source_path, json.loads(source_path.read_text()) if source_path.exists() else {'version': 1, 'repository': REPO, 'assets': {}})
     def catalogue(target):
-        return catalogues[CC_DEST if target.startswith(CC_DEST + '/') else DEST][1]
+        return catalogues[owner(target)][1]
     manifest_path = ROOT / 'asset-manifest.json'
     manifest = json.loads(manifest_path.read_text())
     changed = []
-    pending = [(target, source) for target, source in wanted.items() if target not in manifest['files'] or any(catalogue(target)['assets'].get(target, {}).get(key) != source[key] for key in ('sourceRegion', 'sourceBlob'))]
+    pending = []
+    updated = set()
+    for target, candidate in wanted.items():
+        entries = catalogue(target)['assets']
+        old = entries.get(target, {})
+        source = with_original(candidate, old, chinese.get(target))
+        if target not in manifest['files'] or source.get('sourceBlob') != old.get('sourceBlob') or source.get('sourceRegion') != old.get('sourceRegion'):
+            pending.append((target, source))
+        if old != source:
+            updated.add(owner(target))
+            entries[target] = source
     def download(job):
         target, source = job
-        content, (width, height) = convert(fetch(source['sourceCommit'], source['sourcePath']), size_limit(target))
+        raw = fetch(source['sourceCommit'], source['sourcePath'])
+        if hashlib.sha1(f'blob {len(raw)}\0'.encode() + raw).hexdigest() != source['sourceBlob']:
+            raise ValueError(f'Unexpected image bytes for {target}')
+        content, (width, height) = convert(raw, size_limit(target))
         return target, source, content, width, height
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as executor:
         for target, source, content, width, height in executor.map(download, pending):
@@ -211,17 +271,17 @@ def main():
             manifest['files'][target] = {'bytes': len(content), 'sha256': hashlib.sha256(content).hexdigest(), 'width': width, 'height': height}
             catalogue(target)['assets'][target] = source
             changed.append(target)
-    if changed:
+    if changed or updated:
         manifest['files'] = dict(sorted(manifest['files'].items()))
         manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, separators=(',', ':')) + '\n')
         written = []
         for dest, (source_path, old) in catalogues.items():
-            if not any(target.startswith(dest + '/') for target in changed):
+            if dest not in updated and not any(owner(target) == dest for target in changed):
                 continue
             old['assets'] = dict(sorted(old['assets'].items()))
             source_path.write_text(json.dumps(old, ensure_ascii=False, indent=2) + '\n')
-            written += [SOURCES[dest], dest]
-        subprocess.run(['git', 'add', '--sparse', '--', 'asset-manifest.json', *written], cwd=ROOT, check=True)
+            written.append(SOURCES[dest])
+        subprocess.run(['git', 'add', '--sparse', '--', 'asset-manifest.json', *written, *changed], cwd=ROOT, check=True)
     print(f'IS and CC game art: {len(changed)} files updated; {len(wanted)} native mappings, Global preferred over CN')
 
 

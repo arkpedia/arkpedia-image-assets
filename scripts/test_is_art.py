@@ -57,4 +57,19 @@ class IsArtTests(unittest.TestCase):
         self.assertEqual(size_limit('content-art/contingency-contract/runeicon/r_char_cost_2.webp'), 192)
         self.assertEqual(size_limit('content-art/contingency-contract/recalrune/recalrune_season_1.webp'), 640)
 
+    def test_native_stage_art_and_global_promotion_keep_cn_provenance(self):
+        from sync_is_art import stage_target, with_original, TOWER, SANDBOX, SANDBOX_MAPS
+        self.assertEqual(stage_target(TOWER + '/towerbkg/bkg_tower_n_21.png'), 'content-art/tower_n_21.webp')
+        self.assertEqual(stage_target(SANDBOX + '/topics/[uc]sandbox_2/topic_res_holder/perm_mode_entry.png'), 'content-art/sandbox_2.webp')
+        self.assertEqual(stage_target(SANDBOX_MAPS + '/topics/[uc]sandbox_2/mappreview/s2_16.png'),
+                         'content-art/sandbox_2/mappreview/s2_16.webp')
+        self.assertIsNone(stage_target(SANDBOX_MAPS + '/common/mappreview/frame.png'))
+        cn = dict(sourceRegion='cn', sourcePath='badge.png', sourceBlob='c', sourceCommit='1')
+        en = dict(sourceRegion='en', sourcePath='badge.png', sourceBlob='e', sourceCommit='2')
+        promoted = with_original(en, cn, dict(cn, sourceCommit='3'))
+        self.assertEqual(promoted, dict(en, originalCN=cn))
+        self.assertEqual(with_original(cn, promoted, cn), promoted)
+        self.assertEqual(with_original(dict(en, sourceCommit='4'), promoted, cn), promoted)
+
+
 if __name__ == '__main__': unittest.main()
