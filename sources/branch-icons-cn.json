@@ -1,0 +1,23 @@
+{
+  "source": "Official CN Android client",
+  "resourceVersion": "26-12-16-16-43-14-34448931",
+  "bundle": "spritepack/ui_sub_profession_icon_hub_h2_0.fb36b1.ab",
+  "bundleSha256": "0f047b14eb2be826d3e4a90fb6f0bfa106bd81de23a806059f8c01dc032aa0ba",
+  "transformation": "Decoded sprite, scaled to 48 px on its longer side like the other branch icons, lossless WebP",
+  "files": {
+    "branch-icons/Dispatcher.webp": {
+      "sprite": "sub_dispatcher_icon",
+      "spriteSize": [
+        47,
+        57
+      ]
+    },
+    "branch-icons/Mechanized Rifleman.webp": {
+      "sprite": "sub_mechanizedrifleman_icon",
+      "spriteSize": [
+        60,
+        54
+      ]
+    }
+  }
+}
