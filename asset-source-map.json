@@ -27676,6 +27676,71 @@
       "sourcePath": "enemy/enemy_2157_shadvr.png",
       "maxWidth": 128,
       "sourceBlob": "136e4700a4c4c96df2ec990b352f3ea239ff9061"
+    },
+    "enemies-icons/Cacophonous Rattlefin.webp": {
+      "sourcePath": "enemy/enemy_7072_xbfrog.png",
+      "maxWidth": 128,
+      "sourceBlob": "fbd960b8e204c2347e4807562a8b6fa6e8dc5191"
+    },
+    "enemies-icons/Chest Hermit Crab.webp": {
+      "sourcePath": "enemy/enemy_7068_xbchst.png",
+      "maxWidth": 128,
+      "sourceBlob": "d586422f35da3ffa9fd03a54021499b94761fe65"
+    },
+    "enemies-icons/Drillpecker Fowlbeast.webp": {
+      "sourcePath": "enemy/enemy_7064_xbostrch.png",
+      "maxWidth": 128,
+      "sourceBlob": "cc8d6c8c18ef28c4273163eabdbd6e5016bde94f"
+    },
+    "enemies-icons/Forgotten Colossus.webp": {
+      "sourcePath": "enemy/enemy_7070_xbrckg.png",
+      "maxWidth": 128,
+      "sourceBlob": "7515dc66426d6c6ae61d6c9777ea24b18cf3661f"
+    },
+    "enemies-icons/Forgotten Golem.webp": {
+      "sourcePath": "enemy/enemy_7067_xbcrag.png",
+      "maxWidth": 128,
+      "sourceBlob": "6054111875a7f6160e8fb86c3e85c78875df0896"
+    },
+    "enemies-icons/Giant Treeslug.webp": {
+      "sourcePath": "enemy/enemy_7069_xbtrkg.png",
+      "maxWidth": 128,
+      "sourceBlob": "986e9e061cd638dd02a03262f4f8d80c42d81a5d"
+    },
+    "enemies-icons/Ice Wingbeast.webp": {
+      "sourcePath": "enemy/enemy_7077_xbicdg.png",
+      "maxWidth": 128,
+      "sourceBlob": "dcd1b5148a69392432b52dd742087211a376a140"
+    },
+    "enemies-icons/Rattlefin.webp": {
+      "sourcePath": "enemy/enemy_7066_xbpffr.png",
+      "maxWidth": 128,
+      "sourceBlob": "723e2175e8dfa8d3361b4a1cedbbfa3a7b96bf9c"
+    },
+    "enemies-icons/Treeslug.webp": {
+      "sourcePath": "enemy/enemy_7065_xbpnst.png",
+      "maxWidth": 128,
+      "sourceBlob": "6a27f11c9439f88bd92dd26d7f649c44534a5fc3"
+    },
+    "enemies-icons/Velvetfur.webp": {
+      "sourcePath": "enemy/enemy_7063_xbchpy.png",
+      "maxWidth": 128,
+      "sourceBlob": "89138faf77d738f8cc2f500dfcd167915ad49be6"
+    },
+    "enemies-icons/Wandering Tamer.webp": {
+      "sourcePath": "enemy/enemy_7074_xbtamr.png",
+      "maxWidth": 128,
+      "sourceBlob": "7b51c19a83956a21a192ef7e69e5c1da856fea3f"
+    },
+    "enemies-icons/Wanted Researcher.webp": {
+      "sourcePath": "enemy/enemy_7075_xbthdr.png",
+      "maxWidth": 128,
+      "sourceBlob": "f54ee878766a444e0409fe006cc230fa0a26e7b8"
+    },
+    "enemies-icons/Windbuzzer.webp": {
+      "sourcePath": "enemy/enemy_7073_xblcst.png",
+      "maxWidth": 128,
+      "sourceBlob": "079388f223e9f300c382915fb8af818ff03a1bae"
     }
   },
   "namingSource": {
