@@ -9772,5 +9772,925 @@
     "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/21/adc2460c-7983-420e-af33-d5307bdd24ae.jpg",
     "sha256": "a68aa7b899bf850cc2da3a5f174b6159afeda6448f78a9102dcdfafc8747d1fe",
     "importer": "pack-art"
+  },
+  "stages-images/ro6_b_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_1.png",
+    "sha256": "d94eef9a22790356bfd5ad8b08fb23133bd75973299dd06cab08b4082387f809",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_1_b.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_1_b.png",
+    "sha256": "bc24925eed6569e38453072cd4eb4a8962131dfb9da614485804ebd89646dd02",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_1_b_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_1_b_dlc1.png",
+    "sha256": "bc24925eed6569e38453072cd4eb4a8962131dfb9da614485804ebd89646dd02",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_1_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_1_dlc1.png",
+    "sha256": "d94eef9a22790356bfd5ad8b08fb23133bd75973299dd06cab08b4082387f809",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_2.png",
+    "sha256": "28b18ebccb01e1c93e95a33d90583f4f34548271d7800315d62c67639a941534",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_2_b.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_2_b.png",
+    "sha256": "f9b4cc876e2db30b441ce400b5be1915fea75b4b734ddba96a26cfa4aaf93333",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_2_b_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_2_b_dlc1.png",
+    "sha256": "f9b4cc876e2db30b441ce400b5be1915fea75b4b734ddba96a26cfa4aaf93333",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_2_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_2_dlc1.png",
+    "sha256": "28b18ebccb01e1c93e95a33d90583f4f34548271d7800315d62c67639a941534",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_3.png",
+    "sha256": "8d6f7578f0f5e4b342cd72cbded8ad7f346affb57b3c9fe0d640cc9fee3c9d3d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_3_b.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_3_b.png",
+    "sha256": "531d2bb3e7a5ea0334ba2d34ea1d686231f045d84fafab064376df1a0a03df5c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_3_b_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_3_b_dlc1.png",
+    "sha256": "531d2bb3e7a5ea0334ba2d34ea1d686231f045d84fafab064376df1a0a03df5c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_3_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_3_dlc1.png",
+    "sha256": "8d6f7578f0f5e4b342cd72cbded8ad7f346affb57b3c9fe0d640cc9fee3c9d3d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_4.png",
+    "sha256": "85c87e6495ffb33a2f1b79ae77aba3223c78fd18d4670f5be51db5a5e907d945",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_4_b.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_4_b.png",
+    "sha256": "45ff94a3409746f6ac78700c46d1f7f52b3135fb403b6fbe28ab2b07fa6ba974",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_5.png",
+    "sha256": "884031921d3ccbc68f8960e4184e5391461bf82ea063a55a98dbe84d39dd54b3",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_5_b.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_5_b.png",
+    "sha256": "9358292c2f631e927577410a9d48291e6ae7cea5296b16d5cb165293048fe4c1",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_6.png",
+    "sha256": "153423edbb0bb0eeadc9c5027da85639dc04f2926ddc7c244c1e5e811d7d8620",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_7.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_7.png",
+    "sha256": "4941144190257794d0231430086bac5cd056f32fb9f34ab54236509a8a355091",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_b_7_b.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_b_7_b.png",
+    "sha256": "4941144190257794d0231430086bac5cd056f32fb9f34ab54236509a8a355091",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_1.png",
+    "sha256": "933f353c00f3a9fd126996de8c6213a291e2732d87e526ed09797eee549fa370",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_1_b.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_1_b.png",
+    "sha256": "c444a6dc6b031cb4dfcfa82918b2e9008285407a68520bc084988e6ed96a6464",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_1_c.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_1_c.png",
+    "sha256": "11dd81bd6fa6494385c23416dec823c65c89b60dd7026ac956559d3d6dededa0",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_2.png",
+    "sha256": "9607eac718fe4f95e39551079da61a2f2d7ca0aa97ae3189bb8d900472dea4c0",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_3.png",
+    "sha256": "069320bbf2bd81002d230596db34d2faee1e5930a76dedacaddfc44c6db6373b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_4.png",
+    "sha256": "3cd5b7bc62937f3ac5e8725ffd70dbb78cc860a3c863df1923548b42890a0477",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_5.png",
+    "sha256": "ac712be2ac4368e2c00c00a8bcc6b010700c2c5232167506f3646f2196afec31",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_6.png",
+    "sha256": "53cfc8916a8487e4711fc77a9aac8b0486375acf071a5dede51b087a6f3d61b3",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_7.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_7.png",
+    "sha256": "d2c9895763fdfbb3bda1b455cbbd86e206d5799f7bf1883b03610c8e88506a93",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_8.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_8.png",
+    "sha256": "00de6982c01befd57077a4304d6c4aa77cf47fac8dfa2722e1c6192d7c505ff2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_c_9.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_c_9.png",
+    "sha256": "0e6aa106c4bf15d9dec09b2e9362bffcade082526dacf0e56c4b753fbb81845f",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_duel_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_duel_1.png",
+    "sha256": "5e681e8b5ee198c6057a2aaeac5b17512cce8952a4b6be8f75cb79121c8a7822",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_duel_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_duel_2.png",
+    "sha256": "7bb2843f71aaefb3e39bea98543d5b2fab3b1e8793c4567c93cc4082c4c30431",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_1_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_1_1.png",
+    "sha256": "3fb51baeac12eee197feb9a64e13626412eb1ed673776aaf1e59710c248f3409",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_1_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_1_2.png",
+    "sha256": "8c43c63762eced24df4bdcf2c0571384963adc22b3e185a0fb266843bdffd05e",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_1_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_1_3.png",
+    "sha256": "75c3c27106ac3093a7f256cc7b5ea0734d7779dd4e6092c39750b1964ad3be3e",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_1_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_1_4.png",
+    "sha256": "0d2b7e66c274f9e92a76dc305606839de261c689714427ecfe532b8a8bcfc06f",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_2_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_2_1.png",
+    "sha256": "555ecf02e4a928039fb9a7c2eefe66c00bda837ce276c8bce0aef98d272d3d44",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_2_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_2_2.png",
+    "sha256": "14afaa601314e9146de79edc4c3efcc412711ceb2887c63d8350202aac93e97e",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_2_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_2_3.png",
+    "sha256": "d20b893feb2ff4b6a921265a771c12e47aa9b82ded2cc1b691d36d599a23847d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_2_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_2_4.png",
+    "sha256": "632a437db13cef3ddc815f6fc9c5ad734197244cc42bc671a692560299644ee1",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_2_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_2_5.png",
+    "sha256": "3b4af002b670ef71c2a0b2e2d7892cac820c9d6d7dcfa0edba7649652a77f2f5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_2_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_2_6.png",
+    "sha256": "026ce9371edcfda02b9824823851e280a7c06e228342a122450fbf4677dc60d2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_1.png",
+    "sha256": "8f1ca986e0f84e4e8c8a5bc80101ea73b27a8b8c40e97d8c93ce734f04b6ee98",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_1_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_1_dlc1.png",
+    "sha256": "8f1ca986e0f84e4e8c8a5bc80101ea73b27a8b8c40e97d8c93ce734f04b6ee98",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_2.png",
+    "sha256": "322fb638ea61e38dd928a99cc761e5878c585bb3476a4f6837e05873a30504f2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_2_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_2_dlc1.png",
+    "sha256": "322fb638ea61e38dd928a99cc761e5878c585bb3476a4f6837e05873a30504f2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_3.png",
+    "sha256": "3ceb085d57c6df56a294e8e3130172dc197f5122049149fb5a3fae80a9de044a",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_3_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_3_dlc1.png",
+    "sha256": "3ceb085d57c6df56a294e8e3130172dc197f5122049149fb5a3fae80a9de044a",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_4.png",
+    "sha256": "fa6e652563f1e3ca3421ea1532ddcaf86a4ab4369523f35bd3324604ba6672f7",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_4_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_4_dlc1.png",
+    "sha256": "fa6e652563f1e3ca3421ea1532ddcaf86a4ab4369523f35bd3324604ba6672f7",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_5.png",
+    "sha256": "cc025890f4c2faf3ebd53d649b7ab0cc0eebd0fb70859287a55f669e06183e30",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_5_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_5_dlc1.png",
+    "sha256": "cc025890f4c2faf3ebd53d649b7ab0cc0eebd0fb70859287a55f669e06183e30",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_6.png",
+    "sha256": "a538a4c2ea1613159983c15d477cff5ef9e297c3200b03b2caa5bdcd7bc9a06a",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_6_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_6_dlc1.png",
+    "sha256": "a538a4c2ea1613159983c15d477cff5ef9e297c3200b03b2caa5bdcd7bc9a06a",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_7.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_7.png",
+    "sha256": "250ca727bd39f81ad6017e9f3827281bba7429833cfda681db3163db45cb4aa5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_3_7_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_3_7_dlc1.png",
+    "sha256": "250ca727bd39f81ad6017e9f3827281bba7429833cfda681db3163db45cb4aa5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_1.png",
+    "sha256": "bd91bd3c10c1a3ea4426c4c25de310443c91f1d51c4af719aa84442298913d1b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_1_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_1_dlc1.png",
+    "sha256": "bd91bd3c10c1a3ea4426c4c25de310443c91f1d51c4af719aa84442298913d1b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_2.png",
+    "sha256": "978ad8e667614192fdc142a31d6bd34267417321e713dc28c1d97e8123773a4d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_2_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_2_dlc1.png",
+    "sha256": "978ad8e667614192fdc142a31d6bd34267417321e713dc28c1d97e8123773a4d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_3.png",
+    "sha256": "11377555e43a5aeb8e43fab7026309944c3e8a88794499547c61967ed8a99bdb",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_3_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_3_dlc1.png",
+    "sha256": "11377555e43a5aeb8e43fab7026309944c3e8a88794499547c61967ed8a99bdb",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_4.png",
+    "sha256": "181a222df815f715ca41e0bdfcf2bcd169e40fdf655786d9c6ac6274d2133d38",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_4_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_4_dlc1.png",
+    "sha256": "af4ccd10f4a17731d37d405a5900db99adab26928b8a413167faecf96df1961e",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_5.png",
+    "sha256": "ca3c47b1a1782a019822429c42b35f33edfbd976b4dd2f3de3a40fb7734f631c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_5_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_5_dlc1.png",
+    "sha256": "ca3c47b1a1782a019822429c42b35f33edfbd976b4dd2f3de3a40fb7734f631c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_6.png",
+    "sha256": "5b8e42428bb3fe0596f978ebf27ef3c3903eff4dc4b1081eabb2b32525910bf2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_6_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_6_dlc1.png",
+    "sha256": "5b8e42428bb3fe0596f978ebf27ef3c3903eff4dc4b1081eabb2b32525910bf2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_7.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_7.png",
+    "sha256": "a0458d80ee1c5056fee71b8d6f0daed5a8fd570a5db4866b7783dc44c158bc31",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_7_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_7_dlc1.png",
+    "sha256": "a0458d80ee1c5056fee71b8d6f0daed5a8fd570a5db4866b7783dc44c158bc31",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_8.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_8.png",
+    "sha256": "e28585969afaf5ff37a38022a331caf20eb0029cf65c980341aef3a3d26be966",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_8_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_8_dlc1.png",
+    "sha256": "e28585969afaf5ff37a38022a331caf20eb0029cf65c980341aef3a3d26be966",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_9.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_9.png",
+    "sha256": "c9efccc19cfe9f99a72bbeb75480270d17a4d5763127cb6122bb64c8b20ff6ba",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_4_9_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_4_9_dlc1.png",
+    "sha256": "c9efccc19cfe9f99a72bbeb75480270d17a4d5763127cb6122bb64c8b20ff6ba",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_1.png",
+    "sha256": "89090939d7ba45fe5139ddbe582ec92690282967ccadeeb5b8337d3ae444a2cc",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_1_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_1_dlc1.png",
+    "sha256": "89090939d7ba45fe5139ddbe582ec92690282967ccadeeb5b8337d3ae444a2cc",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_2.png",
+    "sha256": "f33383b7d75625a667ff80dc3bb590224c3e272bc629c1be353af281ac169b7c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_2_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_2_dlc1.png",
+    "sha256": "f33383b7d75625a667ff80dc3bb590224c3e272bc629c1be353af281ac169b7c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_3.png",
+    "sha256": "1e8eb73ebdb6d114e4aa6412a5ebe9079ad5b3c529be42737e39f6b910d11b8b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_3_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_3_dlc1.png",
+    "sha256": "1e8eb73ebdb6d114e4aa6412a5ebe9079ad5b3c529be42737e39f6b910d11b8b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_4.png",
+    "sha256": "c487094199ed24a09a1571475d5e6e118744100c5d642c8f567aae23e7dc3784",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_4_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_4_dlc1.png",
+    "sha256": "c487094199ed24a09a1571475d5e6e118744100c5d642c8f567aae23e7dc3784",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_5.png",
+    "sha256": "3b6cc2be9e34b9c1a584b7d1d89f5e6d53074ff45b6f761e4299d8a04b6e347d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_5_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_5_dlc1.png",
+    "sha256": "3b6cc2be9e34b9c1a584b7d1d89f5e6d53074ff45b6f761e4299d8a04b6e347d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_6.png",
+    "sha256": "3f2751f2efbf2dadc3156b17517bdb4a956b859a9029cadfbc7aea6842557108",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_6_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_6_dlc1.png",
+    "sha256": "3f2751f2efbf2dadc3156b17517bdb4a956b859a9029cadfbc7aea6842557108",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_7.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_7.png",
+    "sha256": "cf86e6f53c8cd16ddcda10ae4cccc200c4b83b7c0c8b1035f2fb66a2d43905aa",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_7_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_7_dlc1.png",
+    "sha256": "cf86e6f53c8cd16ddcda10ae4cccc200c4b83b7c0c8b1035f2fb66a2d43905aa",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_8.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_8.png",
+    "sha256": "cd70ff79502e6895b45fdd5c524aa505d9602f7bc9a770e120889751bbe99832",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_8_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_8_dlc1.png",
+    "sha256": "cd70ff79502e6895b45fdd5c524aa505d9602f7bc9a770e120889751bbe99832",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_9.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_9.png",
+    "sha256": "c35f3074b10662503e512e5b117de2892d7b354bb55bc6720fa37cbba62d17f6",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_5_9_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_5_9_dlc1.png",
+    "sha256": "c35f3074b10662503e512e5b117de2892d7b354bb55bc6720fa37cbba62d17f6",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_6_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_6_1.png",
+    "sha256": "ba41c86c57eb63b911cd8f645d826034ba77e59c92e0420178712fea0c98152c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_6_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_6_2.png",
+    "sha256": "67af0499809e6da9fe814d20307b6b6401a012819d63f285b605a6a0f840d429",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_7_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_7_1.png",
+    "sha256": "0264107a37870735a0806e6e0920edd7715f481278d2f6332ccada479e30dd6c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_7_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_7_2.png",
+    "sha256": "52121a456f032be05660691d1fe9534c6861e336a9b31c241eb5f194167ed04b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_t_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_t_3.png",
+    "sha256": "3f6307be8408345a78436a5274305b321989a0477cec6b52360bf5d41a1b1a92",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_t_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_t_4.png",
+    "sha256": "c018ec60bb1395b0f2ea771171e90e448ac5f28e781206f38723d3d41ca22470",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_e_t_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_e_t_5.png",
+    "sha256": "e29fee8bc57201a3f0dca085ed752a2150a0aea352ab4544914acfe692b47620",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_1_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_1_1.png",
+    "sha256": "3fb51baeac12eee197feb9a64e13626412eb1ed673776aaf1e59710c248f3409",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_1_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_1_2.png",
+    "sha256": "8c43c63762eced24df4bdcf2c0571384963adc22b3e185a0fb266843bdffd05e",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_1_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_1_3.png",
+    "sha256": "75c3c27106ac3093a7f256cc7b5ea0734d7779dd4e6092c39750b1964ad3be3e",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_1_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_1_4.png",
+    "sha256": "0d2b7e66c274f9e92a76dc305606839de261c689714427ecfe532b8a8bcfc06f",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_2_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_2_1.png",
+    "sha256": "555ecf02e4a928039fb9a7c2eefe66c00bda837ce276c8bce0aef98d272d3d44",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_2_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_2_2.png",
+    "sha256": "14afaa601314e9146de79edc4c3efcc412711ceb2887c63d8350202aac93e97e",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_2_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_2_3.png",
+    "sha256": "d20b893feb2ff4b6a921265a771c12e47aa9b82ded2cc1b691d36d599a23847d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_2_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_2_4.png",
+    "sha256": "632a437db13cef3ddc815f6fc9c5ad734197244cc42bc671a692560299644ee1",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_2_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_2_5.png",
+    "sha256": "3b4af002b670ef71c2a0b2e2d7892cac820c9d6d7dcfa0edba7649652a77f2f5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_2_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_2_6.png",
+    "sha256": "026ce9371edcfda02b9824823851e280a7c06e228342a122450fbf4677dc60d2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_1.png",
+    "sha256": "8f1ca986e0f84e4e8c8a5bc80101ea73b27a8b8c40e97d8c93ce734f04b6ee98",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_1_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_1_dlc1.png",
+    "sha256": "8f1ca986e0f84e4e8c8a5bc80101ea73b27a8b8c40e97d8c93ce734f04b6ee98",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_2.png",
+    "sha256": "322fb638ea61e38dd928a99cc761e5878c585bb3476a4f6837e05873a30504f2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_2_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_2_dlc1.png",
+    "sha256": "322fb638ea61e38dd928a99cc761e5878c585bb3476a4f6837e05873a30504f2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_3.png",
+    "sha256": "3ceb085d57c6df56a294e8e3130172dc197f5122049149fb5a3fae80a9de044a",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_3_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_3_dlc1.png",
+    "sha256": "3ceb085d57c6df56a294e8e3130172dc197f5122049149fb5a3fae80a9de044a",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_4.png",
+    "sha256": "fa6e652563f1e3ca3421ea1532ddcaf86a4ab4369523f35bd3324604ba6672f7",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_4_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_4_dlc1.png",
+    "sha256": "fa6e652563f1e3ca3421ea1532ddcaf86a4ab4369523f35bd3324604ba6672f7",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_5.png",
+    "sha256": "24e8c7a91892c5818dd85bf8e37c4c0dac08c1ec3a8ef4c9a51a2d7c7d8e58c5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_5_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_5_dlc1.png",
+    "sha256": "24e8c7a91892c5818dd85bf8e37c4c0dac08c1ec3a8ef4c9a51a2d7c7d8e58c5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_6.png",
+    "sha256": "a538a4c2ea1613159983c15d477cff5ef9e297c3200b03b2caa5bdcd7bc9a06a",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_6_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_6_dlc1.png",
+    "sha256": "a538a4c2ea1613159983c15d477cff5ef9e297c3200b03b2caa5bdcd7bc9a06a",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_7.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_7.png",
+    "sha256": "250ca727bd39f81ad6017e9f3827281bba7429833cfda681db3163db45cb4aa5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_3_7_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_3_7_dlc1.png",
+    "sha256": "250ca727bd39f81ad6017e9f3827281bba7429833cfda681db3163db45cb4aa5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_1.png",
+    "sha256": "bd91bd3c10c1a3ea4426c4c25de310443c91f1d51c4af719aa84442298913d1b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_1_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_1_dlc1.png",
+    "sha256": "bd91bd3c10c1a3ea4426c4c25de310443c91f1d51c4af719aa84442298913d1b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_2.png",
+    "sha256": "978ad8e667614192fdc142a31d6bd34267417321e713dc28c1d97e8123773a4d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_2_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_2_dlc1.png",
+    "sha256": "978ad8e667614192fdc142a31d6bd34267417321e713dc28c1d97e8123773a4d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_3.png",
+    "sha256": "11377555e43a5aeb8e43fab7026309944c3e8a88794499547c61967ed8a99bdb",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_3_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_3_dlc1.png",
+    "sha256": "11377555e43a5aeb8e43fab7026309944c3e8a88794499547c61967ed8a99bdb",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_4.png",
+    "sha256": "181a222df815f715ca41e0bdfcf2bcd169e40fdf655786d9c6ac6274d2133d38",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_4_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_4_dlc1.png",
+    "sha256": "af4ccd10f4a17731d37d405a5900db99adab26928b8a413167faecf96df1961e",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_5.png",
+    "sha256": "ca3c47b1a1782a019822429c42b35f33edfbd976b4dd2f3de3a40fb7734f631c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_5_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_5_dlc1.png",
+    "sha256": "ca3c47b1a1782a019822429c42b35f33edfbd976b4dd2f3de3a40fb7734f631c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_6.png",
+    "sha256": "5b8e42428bb3fe0596f978ebf27ef3c3903eff4dc4b1081eabb2b32525910bf2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_6_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_6_dlc1.png",
+    "sha256": "5b8e42428bb3fe0596f978ebf27ef3c3903eff4dc4b1081eabb2b32525910bf2",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_7.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_7.png",
+    "sha256": "a0458d80ee1c5056fee71b8d6f0daed5a8fd570a5db4866b7783dc44c158bc31",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_7_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_7_dlc1.png",
+    "sha256": "a0458d80ee1c5056fee71b8d6f0daed5a8fd570a5db4866b7783dc44c158bc31",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_8.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_8.png",
+    "sha256": "e28585969afaf5ff37a38022a331caf20eb0029cf65c980341aef3a3d26be966",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_8_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_8_dlc1.png",
+    "sha256": "e28585969afaf5ff37a38022a331caf20eb0029cf65c980341aef3a3d26be966",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_9.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_9.png",
+    "sha256": "c9efccc19cfe9f99a72bbeb75480270d17a4d5763127cb6122bb64c8b20ff6ba",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_4_9_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_4_9_dlc1.png",
+    "sha256": "c9efccc19cfe9f99a72bbeb75480270d17a4d5763127cb6122bb64c8b20ff6ba",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_1.png",
+    "sha256": "89090939d7ba45fe5139ddbe582ec92690282967ccadeeb5b8337d3ae444a2cc",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_1_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_1_dlc1.png",
+    "sha256": "89090939d7ba45fe5139ddbe582ec92690282967ccadeeb5b8337d3ae444a2cc",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_2.png",
+    "sha256": "f33383b7d75625a667ff80dc3bb590224c3e272bc629c1be353af281ac169b7c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_2_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_2_dlc1.png",
+    "sha256": "f33383b7d75625a667ff80dc3bb590224c3e272bc629c1be353af281ac169b7c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_3.png",
+    "sha256": "1e8eb73ebdb6d114e4aa6412a5ebe9079ad5b3c529be42737e39f6b910d11b8b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_3_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_3_dlc1.png",
+    "sha256": "1e8eb73ebdb6d114e4aa6412a5ebe9079ad5b3c529be42737e39f6b910d11b8b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_4.png",
+    "sha256": "acd8335783f7c8fd01ae1db13d99f9136b07b3ee04dbb43baab739e6d811eeb5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_4_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_4_dlc1.png",
+    "sha256": "acd8335783f7c8fd01ae1db13d99f9136b07b3ee04dbb43baab739e6d811eeb5",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_5.png",
+    "sha256": "3b6cc2be9e34b9c1a584b7d1d89f5e6d53074ff45b6f761e4299d8a04b6e347d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_5_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_5_dlc1.png",
+    "sha256": "3b6cc2be9e34b9c1a584b7d1d89f5e6d53074ff45b6f761e4299d8a04b6e347d",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_6.png",
+    "sha256": "3f2751f2efbf2dadc3156b17517bdb4a956b859a9029cadfbc7aea6842557108",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_6_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_6_dlc1.png",
+    "sha256": "3f2751f2efbf2dadc3156b17517bdb4a956b859a9029cadfbc7aea6842557108",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_7.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_7.png",
+    "sha256": "cf86e6f53c8cd16ddcda10ae4cccc200c4b83b7c0c8b1035f2fb66a2d43905aa",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_7_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_7_dlc1.png",
+    "sha256": "cf86e6f53c8cd16ddcda10ae4cccc200c4b83b7c0c8b1035f2fb66a2d43905aa",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_8.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_8.png",
+    "sha256": "cd70ff79502e6895b45fdd5c524aa505d9602f7bc9a770e120889751bbe99832",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_8_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_8_dlc1.png",
+    "sha256": "cd70ff79502e6895b45fdd5c524aa505d9602f7bc9a770e120889751bbe99832",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_9.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_9.png",
+    "sha256": "c35f3074b10662503e512e5b117de2892d7b354bb55bc6720fa37cbba62d17f6",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_5_9_dlc1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_5_9_dlc1.png",
+    "sha256": "c35f3074b10662503e512e5b117de2892d7b354bb55bc6720fa37cbba62d17f6",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_6_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_6_1.png",
+    "sha256": "e76d060c3e01d400e942b71cbd790fa9adf7990888d91925f02878c70322f9b7",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_6_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_6_2.png",
+    "sha256": "67af0499809e6da9fe814d20307b6b6401a012819d63f285b605a6a0f840d429",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_7_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_7_1.png",
+    "sha256": "0264107a37870735a0806e6e0920edd7715f481278d2f6332ccada479e30dd6c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_n_7_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_n_7_2.png",
+    "sha256": "52121a456f032be05660691d1fe9534c6861e336a9b31c241eb5f194167ed04b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_s_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_s_1.png",
+    "sha256": "f44df960cb3b4b95e54da640b1b43adcebca95eb261320c92b8c5e14c5153aa1",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_1.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_1.png",
+    "sha256": "f0514fd94588d874e46761401d62c88987c35d28b23f9e74b02528ed0e14512b",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_10.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_10.png",
+    "sha256": "ffed424e2a89d62e5d052bb93727f973b95e79821cd0bea48554a9b57d6988ec",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_11.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_11.png",
+    "sha256": "4fd8a4434da9a9b394c547fc5eca275202b04dc3428cdf5aedaadef7a6e9eb7c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_12.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_12.png",
+    "sha256": "73cac880da8e650838b45863edc9a2bbd3d58b7317558f1982ad785844d79ca7",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_13.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_13.png",
+    "sha256": "ac712be2ac4368e2c00c00a8bcc6b010700c2c5232167506f3646f2196afec31",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_14.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_14.png",
+    "sha256": "53cfc8916a8487e4711fc77a9aac8b0486375acf071a5dede51b087a6f3d61b3",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_15.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_15.png",
+    "sha256": "d2c9895763fdfbb3bda1b455cbbd86e206d5799f7bf1883b03610c8e88506a93",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_16.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_16.png",
+    "sha256": "0e6aa106c4bf15d9dec09b2e9362bffcade082526dacf0e56c4b753fbb81845f",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_2.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_2.png",
+    "sha256": "3561555e168ffba67c6ece8cdb5ad9f2494af478a70c2047ab84ee334f828e89",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_3.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_3.png",
+    "sha256": "3f6307be8408345a78436a5274305b321989a0477cec6b52360bf5d41a1b1a92",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_4.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_4.png",
+    "sha256": "c018ec60bb1395b0f2ea771171e90e448ac5f28e781206f38723d3d41ca22470",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_5.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_5.png",
+    "sha256": "e29fee8bc57201a3f0dca085ed752a2150a0aea352ab4544914acfe692b47620",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_6.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_6.png",
+    "sha256": "619a18b7ac0293108be0623a24ba3cd188be62fb097531fc9adca0365191336c",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_7.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_7.png",
+    "sha256": "57b630917d880d899a5421caaa130e7737ae677d59e57dcd20d807f2c8aed6d7",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_8.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_8.png",
+    "sha256": "e0a1d68f795fb911a54757c2c1427334358136e7fa0f1735259c34c8713b0373",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_8_b.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_8_b.png",
+    "sha256": "80a4c1ff3a5e90f10b8f4ea5d0e51f7745fe3d49d3e329d18831c99307f2e1d3",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_8_c.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_8_c.png",
+    "sha256": "acee63b6ac1ceb57ef120c9509cec3c13595dc966a767f28f236fe9081a12ed4",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_9.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_9.png",
+    "sha256": "dae0bb4f17e63cbe6dce1fe421aecf62edf4d5ba5a295ad9a8abbe1b617d4896",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_9_b.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_9_b.png",
+    "sha256": "739dceb90a2488f8d45769ce9f05da581bd10041d41d876e6c44c708f3cbe24f",
+    "importer": "is-nodes"
+  },
+  "stages-images/ro6_t_9_c.webp": {
+    "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_9_c.png",
+    "sha256": "ca2c8e3e7baa7df138d480c2460b999263db71de221003e1cea6db01ca8cd693",
+    "importer": "is-nodes"
   }
 }
