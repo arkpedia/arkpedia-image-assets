@@ -27741,6 +27741,36 @@
       "sourcePath": "enemy/enemy_7073_xblcst.png",
       "maxWidth": 128,
       "sourceBlob": "079388f223e9f300c382915fb8af818ff03a1bae"
+    },
+    "base-skill-icons/Mechanist - 'I overslept'.webp": {
+      "sourcePath": "building_skill/bskill_man_spd_mechanist.png",
+      "sourceBlob": "56871b4b529ad591fb19d5d5325a5408712a27df",
+      "maxWidth": 128
+    },
+    "five-star-icons/Amiya - Rippling Moonlight.webp": {
+      "sourcePath": "avatar/char_002_amiya_sale#21.png",
+      "sourceBlob": "3010c6a7d096370d37476121ee082482feb78d88",
+      "maxWidth": 180
+    },
+    "six-star-icons/Ascalon - Upon Pavilions of Jade.webp": {
+      "sourcePath": "avatar/char_4132_ascln_sale#21.png",
+      "sourceBlob": "1b37dfb852545bd5e5ef0991c23d18151a650eca",
+      "maxWidth": 180
+    },
+    "six-star-icons/Logos - Under Wings of Shadow.webp": {
+      "sourcePath": "avatar/char_4133_logos_sale#21.png",
+      "sourceBlob": "2b01c950c99f562f4dde56e48b1c79794f64d46b",
+      "maxWidth": 180
+    },
+    "skill-icons/Mechanist - Combination Defense Techniques.webp": {
+      "sourcePath": "skill/skill_icon_skchr_mcnist_2.png",
+      "sourceBlob": "fd1748fd71223c3c5db9a744e461e39b2af26394",
+      "maxWidth": 128
+    },
+    "skill-icons/Mechanist - Engineering Crux.webp": {
+      "sourcePath": "skill/skill_icon_skchr_mcnist_3.png",
+      "sourceBlob": "4937f37f300485ecd64463a0227755e25fa93026",
+      "maxWidth": 128
     }
   },
   "namingSource": {

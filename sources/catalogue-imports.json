@@ -10692,5 +10692,29 @@
     "url": "https://raw.githubusercontent.com/fexli/ArknightsResource/6def0f62d59cbdf42f07046cb0064d07c53be578/mapreview/ro6_t_9_c.png",
     "sha256": "ca2c8e3e7baa7df138d480c2460b999263db71de221003e1cea6db01ca8cd693",
     "importer": "is-nodes"
+  },
+  "base-skill-icons/Mechanist - 'I overslept'.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/building_skill/bskill_man_spd_mechanist.png",
+    "sha256": "b56809d1bf00554b0343061e0d81bf0000b6726697899121965f828550e44a16"
+  },
+  "five-star-icons/Amiya - Rippling Moonlight.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/avatar/char_002_amiya_sale%2321.png",
+    "sha256": "8d1dbaf710792b56d47dbc358c9e2db7c784755b0bbe1d7863e6b1c8541a4bb4"
+  },
+  "six-star-icons/Ascalon - Upon Pavilions of Jade.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/avatar/char_4132_ascln_sale%2321.png",
+    "sha256": "c2c28b9120306c9cf87aea335a1f441f25da82fed9368ff538f7313cef371a4e"
+  },
+  "six-star-icons/Logos - Under Wings of Shadow.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/avatar/char_4133_logos_sale%2321.png",
+    "sha256": "b4a85b64627d53004bc0d950f987a10b176abd337ac5432bce917c170a18c0ae"
+  },
+  "skill-icons/Mechanist - Combination Defense Techniques.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/skill/skill_icon_skchr_mcnist_2.png",
+    "sha256": "df1c4bb0383df18267907dbb09a10ddfb5a56e57d9e8927e49fa861e7abdc80b"
+  },
+  "skill-icons/Mechanist - Engineering Crux.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/skill/skill_icon_skchr_mcnist_3.png",
+    "sha256": "30ddae10736b0beda4462cc5d15a882bcea6cedd131db1f61e69200f2b1e7c4f"
   }
 }
