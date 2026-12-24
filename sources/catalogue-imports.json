@@ -10716,5 +10716,10 @@
   "skill-icons/Mechanist - Engineering Crux.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/skill/skill_icon_skchr_mcnist_3.png",
     "sha256": "30ddae10736b0beda4462cc5d15a882bcea6cedd131db1f61e69200f2b1e7c4f"
+  },
+  "album-covers/December_Will_Shine_cover.webp": {
+    "url": "https://web.hycdn.cn/siren/pic/20261224/2f417a1a4f9181c4d1e0a82822a971de.png",
+    "sha256": "7720046eceb2889c9d42c65dfcfc848d11268c8d7f231f41900336a497548e44",
+    "importer": "album-covers"
   }
 }
