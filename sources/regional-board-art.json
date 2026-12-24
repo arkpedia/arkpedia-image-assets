@@ -249,6 +249,16 @@
       "bytes": 2173844
     }
   },
+  "regional-board-art/jp/c8cd803c27711b7652d6cae87a2006106a172eed.webp": {
+    "server": "jp",
+    "subject": "[Rerun] Act or Die Rerun",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261222/9302aa61e1fd48120814c27b64bfb4fa.png",
+    "sha1": "c8cd803c27711b7652d6cae87a2006106a172eed",
+    "downloaded": {
+      "sha1": "410c92d8ba32577fc5f70fe770ee4ba56fdd3f88",
+      "bytes": 777323
+    }
+  },
   "regional-board-art/jp/c9a75d0f914e401e4113ca5d0fadc7fd58d94d12.webp": {
     "server": "jp",
     "subject": "Duel Channel: Ivy Vine",
