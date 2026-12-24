@@ -1,9 +1,16 @@
 import io
 import unittest
 from PIL import Image
-from sync_is_art import candidates, cg_ids, convert, icon_ids, size_limit, ART, AVG, CC, MATRIX, UI
+from sync_is_art import candidates, cg_ids, convert, icon_ids, size_limit, ART, AVG, CC, MATRIX, UI, PHANTOM
 
 class IsArtTests(unittest.TestCase):
+    def test_phantom_static_menu_keeps_both_full_size_halves(self):
+        tree = [{'path': PHANTOM + '/' + name + '.png', 'type': 'blob', 'sha': name}
+                for name in ('rg1_mode_bg1', 'rg1_mode_bg2', 'other')]
+        result = candidates({'cn': {'tree': []}, 'en': {'commit': 'e' * 40, 'tree': tree}}, set())
+        self.assertEqual(sorted(result), [f'content-art/integrated-strategies/topics/rogue_1/modecommon/bg/rg1_mode_bg{i}.webp' for i in (1, 2)])
+        self.assertTrue(all(size_limit(target) >= 960 for target in result))
+
     def test_global_sprite_replaces_the_same_cn_path_and_cn_only_remains(self):
         def item(name, sha): return {'path': ART + '/itempic/' + name + '.png', 'type': 'blob', 'sha': sha}
         snapshots = {'cn': {'commit': 'c' * 40, 'tree': [item('shared', 'cn'), item('future', 'future')]}, 'en': {'commit': 'e' * 40, 'tree': [item('shared', 'en')]}}
