@@ -28028,6 +28028,18 @@
         "sourceBlob": "9df02d4d80380b48c5e2c537549308e5fcbe5724"
       }
     },
+    "content-art/integrated-strategies/topics/rogue_1/modecommon/bg/rg1_mode_bg1.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "0d8267abb64083ee0bd940a638a759b3db59fbde",
+      "sourcePath": "assets/assets/torappu/arts/ui/rogueliketopic/topics/[pack]rogue_1/modecommon/bg/rg1_mode_bg1.png",
+      "sourceBlob": "46f65fcdebbe1d64b6682acaec1ec080714cca2e"
+    },
+    "content-art/integrated-strategies/topics/rogue_1/modecommon/bg/rg1_mode_bg2.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "0d8267abb64083ee0bd940a638a759b3db59fbde",
+      "sourcePath": "assets/assets/torappu/arts/ui/rogueliketopic/topics/[pack]rogue_1/modecommon/bg/rg1_mode_bg2.png",
+      "sourceBlob": "476df0bf97a82639c2ab16d752fa3e2e8f175d3f"
+    },
     "content-art/integrated-strategies/topics/rogue_1_update/entrykeyvisuals/rogue_kv_1_2/rg1_mode_kv_bg1.webp": {
       "sourceRegion": "en",
       "sourceCommit": "0d8267abb64083ee0bd940a638a759b3db59fbde",

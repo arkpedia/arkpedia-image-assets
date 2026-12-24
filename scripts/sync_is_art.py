@@ -19,6 +19,8 @@ DEST = 'content-art/integrated-strategies'
 ART_FOLDERS = {'itempic', 'choicepic', 'outerbufficon', 'recruitgrppic', 'rarity'}
 # A theme's key art and title logo: read whole, they are not named by any table.
 KEY_VISUALS = 'entrykeyvisuals'
+# Phantom's original home image is split across the static pack, outside the update gallery.
+PHANTOM = 'assets/assets/torappu/arts/ui/rogueliketopic/topics/[pack]rogue_1/modecommon/bg'
 # Ending pictures are story CGs, named by each ending's bgId.
 AVG = 'assets/dyn/avg/images'
 # Contingency Contract Battleplan: contract glyphs, region logos, area pictures, rank marks, season banners.
@@ -118,7 +120,7 @@ def size_limit(target):
     """Icons stay icon-sized; pictures keep enough to fill a page hero."""
     if owner(target) == STAGE_ART:
         return 1280
-    if f'/{KEY_VISUALS}/' in target:
+    if f'/{KEY_VISUALS}/' in target or '/rogue_1/modecommon/bg/' in target:
         return 1600
     if target.startswith(f'{DEST}/cg/'):
         return 1280
@@ -154,6 +156,8 @@ def candidates(snapshots, declared, pictures=frozenset()):
                     continue
                 if folder == 'itempic' and Path(source).stem.lower() not in declared:
                     continue
+            elif source in (PHANTOM + '/rg1_mode_bg1.png', PHANTOM + '/rg1_mode_bg2.png'):
+                relative = 'topics/rogue_1/modecommon/bg/' + Path(source).name
             elif source.startswith(UI + '/'):
                 if Path(source).stem.lower() not in declared and f'/{KEY_VISUALS}/' not in source:
                     continue
@@ -226,7 +230,8 @@ def snapshots_from_upstream():
     snapshots = {}
     for region in ('cn', 'en'):
         commit = api(f'repos/{REPO}/branches/{region}')['commit']['sha']
-        entries = []
+        entries = api(f'repos/{REPO}/contents/{urllib.parse.quote(PHANTOM)}?ref={commit}') if region == 'en' else []
+        entries = [{**item, 'type': 'blob'} for item in entries if item['type'] == 'file']
         for base, folders in [(ART, ART_FOLDERS), (UI, None), (AVG.rsplit('/', 1)[0], {'images'}), (CC, CC_FOLDERS), (MATRIX, set(MATRIX_FOLDERS)), *MODE_ROOTS]:
             listing = api(f'repos/{REPO}/contents/{urllib.parse.quote(base)}?ref={commit}')
             for folder in listing:
