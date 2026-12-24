@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlparse
 from PIL import Image
 
 from sync_endfield_assets import (
@@ -159,6 +160,67 @@ class EndfieldAssetsTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             list(build_entries(builds))
 
+    def test_narrative_discovery_waits_for_upload_then_upgrades_strip_without_downgrade(self):
+        name = "Tomorrow’s Story: Home!"
+        target = 'endfield/events/tomorrows-story-home.webp'
+        strip = f'File:{name} narrative event.png'
+        cover = f'File:{name} narrative event big.png'
+        uploads = {}
+        pngs = {}
+        names = [name]
+
+        def fetch(url):
+            if url in pngs:
+                return pngs[url]
+            query = parse_qs(urlparse(url).query)
+            if query['action'] == ['cargoquery']:
+                self.assertEqual(query['where'], ['Type="Narrative"'])
+                return json.dumps({'cargoquery': [{'title': {'Event': n}} for n in names]})
+            self.assertNotIn('redirects', query)
+            return json.dumps({'query': {'pages': {
+                title: {'title': title, 'imageinfo': [uploads[title]]}
+                for title in query['titles'][0].split('|') if title in uploads
+            }}})
+
+        def upload(title, size):
+            url = 'https://endfield.wiki.gg/images/' + title
+            pngs[url] = make_png(size)
+            uploads[title] = {'url': url, 'sha1': hashlib.sha1(pngs[url]).hexdigest()}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            data = root / 'endfield-tier-list.json'
+            data.write_text('{}')
+            (root / 'asset-manifest.json').write_text('{"version":1,"files":{}}')
+            sources = root / 'sources/endfield-assets.json'
+
+            def run(**kwargs):
+                return sync_endfield_assets(data, root=root, discover_narratives=True,
+                                            wiki_fetch_fn=fetch, **kwargs)
+
+            self.assertEqual(run()['updated'], [])
+            upload(strip, (1650, 300))
+            names.append('Tomorrows Story Home')
+            self.assertEqual(run()['updated'], [])  # ambiguous slug
+            names.pop()
+            self.assertEqual(run(dry_run=True)['missing'], [target])
+            self.assertFalse(sources.exists())
+            self.assertEqual(run()['updated'], [target])
+            self.assertEqual(json.loads(sources.read_text())[target]['title'], strip)
+            upload(cover, (900, 1200))
+            del pngs[uploads[cover]['url']]
+            self.assertEqual(run()['waiting'], [target])
+            upload(cover, (900, 1200))
+            self.assertEqual(run()['waiting'], [target])
+            self.assertEqual(json.loads(sources.read_text())[target]['title'], strip)
+            upload(cover, (1600, 900))
+            self.assertEqual(run()['updated'], [target])
+            self.assertEqual(json.loads(sources.read_text())[target]['title'], cover)
+            with Image.open(root / target) as image:
+                self.assertEqual(image.size, (1200, 675))
+            del uploads[cover]
+            self.assertEqual(run()['updated'], [])
+
     def test_calendar_assets_use_reviewed_titles_and_keep_permit_and_banner_aspects(self):
         banner = 'endfield/events/protocol-pass-shroom-world.webp'
         permit = 'endfield/events/roaming-wilderpaw-permit.webp'
@@ -184,7 +246,13 @@ class EndfieldAssetsTests(unittest.TestCase):
                 title, = titles
                 return title, {'url': title, 'sha1': hashlib.sha1(files[title]).hexdigest()}
 
-            result = sync_endfield_assets(data_file, root=root, wiki_info_fn=lookup, wiki_fetch_fn=files.__getitem__)
+            def fetch(url):
+                if 'cargoquery' in url:
+                    raise TimeoutError('Wiki unavailable')
+                return files[url]
+
+            result = sync_endfield_assets(data_file, root=root, wiki_info_fn=lookup,
+                                          wiki_fetch_fn=fetch, discover_narratives=True)
             self.assertEqual(result['updated'], [banner, permit])
             for target, expected in ((banner, (1200, 218)), (permit, (256, 256))):
                 with Image.open(root / target) as img:

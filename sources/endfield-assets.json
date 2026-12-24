@@ -328,11 +328,46 @@
     "sha256": "75ec624a2cd17265d71247008be8564f802a6e3df39e1a7dc59f6516518e9b19",
     "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
   },
+  "endfield/events/i-dream-of-honey-waffles.webp": {
+    "title": "File:I Dream of Honey Waffles narrative event big.png",
+    "url": "https://endfield.wiki.gg/images/I_Dream_of_Honey_Waffles_narrative_event_big.png?e0677d",
+    "wikiSha1": "e0677d61f1fa99b8857b9bf902e2a81aebbe9f97",
+    "sha256": "b41706054416b4a7576ba808ef40702b422929ca4f7274996f83788cfb444c1c",
+    "processing": "endfield.wiki.gg (1920x1080) -> 1200x675 WebP"
+  },
+  "endfield/events/let-fire-consume-the-ashen-past.webp": {
+    "title": "File:Let Fire Consume the Ashen Past narrative event big.png",
+    "url": "https://endfield.wiki.gg/images/Let_Fire_Consume_the_Ashen_Past_narrative_event_big.png?3c9d6a",
+    "wikiSha1": "3c9d6ad7ce41af015591b2efb144560d3c9e49b4",
+    "sha256": "cc58c9cc86c666df10bdafd15aa74eea888629539a2b1d62e4760bc4cf956104",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/events/letter-from-a-messenger.webp": {
+    "title": "File:Letter from a Messenger narrative event big.png",
+    "url": "https://endfield.wiki.gg/images/Letter_from_a_Messenger_narrative_event_big.png?4057f7",
+    "wikiSha1": "4057f74de889431e4756eaf49d52ed7fa94fef40",
+    "sha256": "a120053c00a7e42f61ebe07b3fedec54d4185c1c21760d3364ebee68b5653d59",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
   "endfield/events/like-a-star-streaking-through-the-boundaries.webp": {
     "title": "File:Like a Star Streaking Through the Boundaries narrative event big.png",
     "url": "https://endfield.wiki.gg/images/Like_a_Star_Streaking_Through_the_Boundaries_narrative_event_big.png?c5ed7d",
     "wikiSha1": "c5ed7de5ef68406e4a118e42f1f58b70686d0a13",
     "sha256": "37f95476243388eeebfd49843362754ff71011e36d4aeb485da407a2cee0e110",
+    "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
+  },
+  "endfield/events/lone-wolf.webp": {
+    "title": "File:Lone Wolf narrative event.png",
+    "url": "https://endfield.wiki.gg/images/Lone_Wolf_narrative_event.png?b6ca60",
+    "wikiSha1": "b6ca60932669323838f4e3833686a786f72f3294",
+    "sha256": "629a18acb5ea0d949db2f3658b12a2ba461de564a3e46bd55e6c247989dc76eb",
+    "processing": "endfield.wiki.gg (1650x300) -> 1200x218 WebP"
+  },
+  "endfield/events/love-scream-the-prototype.webp": {
+    "title": "File:Love, Scream & The Prototype narrative event big.png",
+    "url": "https://endfield.wiki.gg/images/Love%2C_Scream_%26_The_Prototype_narrative_event_big.png?850e83",
+    "wikiSha1": "850e83669bbcaa09f3b07c0f3b9ff4f1d6955d83",
+    "sha256": "dd449aece748e0584dc7019d326ab8dd3a7075557e18a53d60c29e67b15d3db1",
     "processing": "endfield.wiki.gg (1600x900) -> 1200x675 WebP"
   },
   "endfield/events/main-mission-early-unlock-wuling.webp": {
