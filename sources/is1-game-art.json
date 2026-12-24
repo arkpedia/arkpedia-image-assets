@@ -1,0 +1,969 @@
+{
+  "about": "Ceobe’s Fungimist, Global roguelike_table.json at Kengxxiao/ArknightsGameData 1be695b5f0b768dc2db6702fa6d0c9d8438ed601. Historical itemTable.items.iconId and endings.backgroundId. PRTS squad and collectible numbers checked against original Chinese names. The first two endings share ro_ending_common.",
+  "pages": [
+    "https://prts.wiki/w/刻俄柏的灰蕈迷境",
+    "https://prts.wiki/w/刻俄柏的灰蕈迷境/收藏品图鉴"
+  ],
+  "assets": {
+    "content-art/integrated-strategies/is1/relic_1.webp": {
+      "url": "https://media.prts.wiki/c/cf/%E6%94%B6%E8%97%8F%E5%93%81_1.png",
+      "timestamp": "2020-08-25T12:04:19Z",
+      "sha1": "2b2a163a923f09aeba939263c27956210a8c7381"
+    },
+    "content-art/integrated-strategies/is1/relic_10.webp": {
+      "url": "https://media.prts.wiki/8/84/%E6%94%B6%E8%97%8F%E5%93%81_10.png",
+      "timestamp": "2020-08-25T12:04:25Z",
+      "sha1": "f9eeefbec2ea097ece47c28f058754ff9da7cea7"
+    },
+    "content-art/integrated-strategies/is1/relic_100.webp": {
+      "url": "https://media.prts.wiki/1/17/%E6%94%B6%E8%97%8F%E5%93%81_100.png",
+      "timestamp": "2020-08-25T12:04:58Z",
+      "sha1": "25c4f1c091d21c614c6018936de86d6b503f9616"
+    },
+    "content-art/integrated-strategies/is1/relic_101.webp": {
+      "url": "https://media.prts.wiki/3/32/%E6%94%B6%E8%97%8F%E5%93%81_101.png",
+      "timestamp": "2020-08-25T12:04:58Z",
+      "sha1": "46158d8685d57962d909f3432d8fc3c21f29a074"
+    },
+    "content-art/integrated-strategies/is1/relic_102.webp": {
+      "url": "https://media.prts.wiki/3/3a/%E6%94%B6%E8%97%8F%E5%93%81_102.png",
+      "timestamp": "2020-08-25T12:04:59Z",
+      "sha1": "4241ce8e0c33bd2d763c8cffd1ed518838b5f297"
+    },
+    "content-art/integrated-strategies/is1/relic_103.webp": {
+      "url": "https://media.prts.wiki/2/2e/%E6%94%B6%E8%97%8F%E5%93%81_103.png",
+      "timestamp": "2020-08-25T12:04:59Z",
+      "sha1": "5e4217862c68a34b1b0ad41ca896ddaf48021302"
+    },
+    "content-art/integrated-strategies/is1/relic_104.webp": {
+      "url": "https://media.prts.wiki/7/78/%E6%94%B6%E8%97%8F%E5%93%81_104.png",
+      "timestamp": "2020-08-25T12:04:59Z",
+      "sha1": "386e23a89f70b28f317e3507be05ea3bf9897509"
+    },
+    "content-art/integrated-strategies/is1/relic_105.webp": {
+      "url": "https://media.prts.wiki/2/23/%E6%94%B6%E8%97%8F%E5%93%81_105.png",
+      "timestamp": "2020-08-25T12:05:00Z",
+      "sha1": "8725483a73e9cc68acca27df0ab7a21e971a13ea"
+    },
+    "content-art/integrated-strategies/is1/relic_106.webp": {
+      "url": "https://media.prts.wiki/d/dc/%E6%94%B6%E8%97%8F%E5%93%81_106.png",
+      "timestamp": "2020-08-25T12:05:00Z",
+      "sha1": "91ceafaa79d20d1e4bd464f68c9090f680349554"
+    },
+    "content-art/integrated-strategies/is1/relic_107.webp": {
+      "url": "https://media.prts.wiki/4/4a/%E6%94%B6%E8%97%8F%E5%93%81_107.png",
+      "timestamp": "2020-08-25T12:05:00Z",
+      "sha1": "675205a8216b79bb9b2708123c9f09cb266b5020"
+    },
+    "content-art/integrated-strategies/is1/relic_108.webp": {
+      "url": "https://media.prts.wiki/d/d2/%E6%94%B6%E8%97%8F%E5%93%81_108.png",
+      "timestamp": "2020-08-25T12:05:01Z",
+      "sha1": "262d10deb77564ca174c4317fe3180d12ada29fa"
+    },
+    "content-art/integrated-strategies/is1/relic_109.webp": {
+      "url": "https://media.prts.wiki/1/13/%E6%94%B6%E8%97%8F%E5%93%81_109.png",
+      "timestamp": "2020-08-25T12:05:01Z",
+      "sha1": "bb1ada25e03aa9b78acb7adf4bf08540a1d65e65"
+    },
+    "content-art/integrated-strategies/is1/relic_11.webp": {
+      "url": "https://media.prts.wiki/5/5f/%E6%94%B6%E8%97%8F%E5%93%81_11.png",
+      "timestamp": "2020-08-25T12:04:26Z",
+      "sha1": "027ddf214183094390c0e7d7b22c23bc1a0c291a"
+    },
+    "content-art/integrated-strategies/is1/relic_110.webp": {
+      "url": "https://media.prts.wiki/1/1e/%E6%94%B6%E8%97%8F%E5%93%81_110.png",
+      "timestamp": "2020-08-25T12:05:01Z",
+      "sha1": "f4fdabb1d36ada54a50284a2529ed5393daa886e"
+    },
+    "content-art/integrated-strategies/is1/relic_111.webp": {
+      "url": "https://media.prts.wiki/2/26/%E6%94%B6%E8%97%8F%E5%93%81_111.png",
+      "timestamp": "2020-08-25T12:05:02Z",
+      "sha1": "2af24834cf7997f2baf7f6a561734396c171a530"
+    },
+    "content-art/integrated-strategies/is1/relic_112.webp": {
+      "url": "https://media.prts.wiki/c/cc/%E6%94%B6%E8%97%8F%E5%93%81_112.png",
+      "timestamp": "2020-08-25T12:05:03Z",
+      "sha1": "9bcfa82e4467a4d6cf4a39f380111f10976728eb"
+    },
+    "content-art/integrated-strategies/is1/relic_113.webp": {
+      "url": "https://media.prts.wiki/9/90/%E6%94%B6%E8%97%8F%E5%93%81_113.png",
+      "timestamp": "2020-08-25T12:05:03Z",
+      "sha1": "8ce371f9278ae69d09d7bca92613bc0084f77ba3"
+    },
+    "content-art/integrated-strategies/is1/relic_114.webp": {
+      "url": "https://media.prts.wiki/c/ca/%E6%94%B6%E8%97%8F%E5%93%81_114.png",
+      "timestamp": "2020-08-25T12:05:03Z",
+      "sha1": "6ad96da6412efab3009e352defd70b2111c9e6b5"
+    },
+    "content-art/integrated-strategies/is1/relic_115.webp": {
+      "url": "https://media.prts.wiki/7/78/%E6%94%B6%E8%97%8F%E5%93%81_115.png",
+      "timestamp": "2020-08-25T12:05:04Z",
+      "sha1": "d7989c5c68b7fa3c5a8805ddc509a942f14df7bb"
+    },
+    "content-art/integrated-strategies/is1/relic_116.webp": {
+      "url": "https://media.prts.wiki/0/04/%E6%94%B6%E8%97%8F%E5%93%81_116.png",
+      "timestamp": "2020-08-25T12:05:04Z",
+      "sha1": "85b4814013995ad77ea179a367baa485b0aa35a5"
+    },
+    "content-art/integrated-strategies/is1/relic_117.webp": {
+      "url": "https://media.prts.wiki/5/58/%E6%94%B6%E8%97%8F%E5%93%81_117.png",
+      "timestamp": "2020-08-25T12:05:05Z",
+      "sha1": "d51eedcd7253e3ac1768d0904eae99deb7f14dbc"
+    },
+    "content-art/integrated-strategies/is1/relic_118.webp": {
+      "url": "https://media.prts.wiki/9/95/%E6%94%B6%E8%97%8F%E5%93%81_118.png",
+      "timestamp": "2020-08-25T12:05:05Z",
+      "sha1": "2bfc8998d9493e59a29950f697d0ca953acb61dc"
+    },
+    "content-art/integrated-strategies/is1/relic_119.webp": {
+      "url": "https://media.prts.wiki/4/40/%E6%94%B6%E8%97%8F%E5%93%81_119.png",
+      "timestamp": "2020-08-25T12:05:05Z",
+      "sha1": "40a48ff194235ef5c3462afc4209b4059ac6cc5c"
+    },
+    "content-art/integrated-strategies/is1/relic_12.webp": {
+      "url": "https://media.prts.wiki/8/84/%E6%94%B6%E8%97%8F%E5%93%81_12.png",
+      "timestamp": "2020-08-25T12:04:26Z",
+      "sha1": "d138d2956709f0fa41551e7551d14996c7550e5a"
+    },
+    "content-art/integrated-strategies/is1/relic_120.webp": {
+      "url": "https://media.prts.wiki/3/3b/%E6%94%B6%E8%97%8F%E5%93%81_120.png",
+      "timestamp": "2020-08-25T12:05:06Z",
+      "sha1": "8b942496fce53bf51415097d5306d1a613e5d359"
+    },
+    "content-art/integrated-strategies/is1/relic_121.webp": {
+      "url": "https://media.prts.wiki/b/bf/%E6%94%B6%E8%97%8F%E5%93%81_121.png",
+      "timestamp": "2020-08-25T12:05:06Z",
+      "sha1": "e7ad99bfbf278d91317d7063051cfc7ffea460c8"
+    },
+    "content-art/integrated-strategies/is1/relic_122.webp": {
+      "url": "https://media.prts.wiki/c/cb/%E6%94%B6%E8%97%8F%E5%93%81_122.png",
+      "timestamp": "2020-08-25T12:05:07Z",
+      "sha1": "60065ec6a43704217a77ff016ac4e96303bde63f"
+    },
+    "content-art/integrated-strategies/is1/relic_123.webp": {
+      "url": "https://media.prts.wiki/a/a5/%E6%94%B6%E8%97%8F%E5%93%81_123.png",
+      "timestamp": "2020-08-25T12:05:07Z",
+      "sha1": "53a5e72725df564e89a48c1a514fab6867062f1f"
+    },
+    "content-art/integrated-strategies/is1/relic_124.webp": {
+      "url": "https://media.prts.wiki/0/01/%E6%94%B6%E8%97%8F%E5%93%81_124.png",
+      "timestamp": "2020-08-25T12:05:08Z",
+      "sha1": "c5fd863d4e9f2a095752cde878581356a4ee91f8"
+    },
+    "content-art/integrated-strategies/is1/relic_125.webp": {
+      "url": "https://media.prts.wiki/f/f2/%E6%94%B6%E8%97%8F%E5%93%81_125.png",
+      "timestamp": "2020-08-25T12:05:08Z",
+      "sha1": "b38c7a775113722c47608d3bdcae614a545c2431"
+    },
+    "content-art/integrated-strategies/is1/relic_126.webp": {
+      "url": "https://media.prts.wiki/1/15/%E6%94%B6%E8%97%8F%E5%93%81_126.png",
+      "timestamp": "2020-08-25T12:05:08Z",
+      "sha1": "9329eff3a9d159093753ec36e2a18cc193981aee"
+    },
+    "content-art/integrated-strategies/is1/relic_127.webp": {
+      "url": "https://media.prts.wiki/d/d2/%E6%94%B6%E8%97%8F%E5%93%81_127.png",
+      "timestamp": "2020-08-25T12:05:09Z",
+      "sha1": "a306c7d2f0d77751ba0436887f240192c09cfdd0"
+    },
+    "content-art/integrated-strategies/is1/relic_128.webp": {
+      "url": "https://media.prts.wiki/d/d6/%E6%94%B6%E8%97%8F%E5%93%81_128.png",
+      "timestamp": "2020-08-25T12:05:09Z",
+      "sha1": "0776ecc8cd649b92a9b56a4da97cff5898ab235c"
+    },
+    "content-art/integrated-strategies/is1/relic_129.webp": {
+      "url": "https://media.prts.wiki/d/d4/%E6%94%B6%E8%97%8F%E5%93%81_129.png",
+      "timestamp": "2020-08-25T12:05:10Z",
+      "sha1": "1c87aad8b9800b1a9a58226c77f9064b2c7b9dac"
+    },
+    "content-art/integrated-strategies/is1/relic_13.webp": {
+      "url": "https://media.prts.wiki/2/2b/%E6%94%B6%E8%97%8F%E5%93%81_13.png",
+      "timestamp": "2020-08-25T12:04:26Z",
+      "sha1": "ea1c09d4294bde44244acddcd473a0e8eb6916ee"
+    },
+    "content-art/integrated-strategies/is1/relic_130.webp": {
+      "url": "https://media.prts.wiki/1/11/%E6%94%B6%E8%97%8F%E5%93%81_130.png",
+      "timestamp": "2020-08-25T12:05:10Z",
+      "sha1": "948d7c7eaf00c1e1bf6a095fa7e1aaedfa0a2cb9"
+    },
+    "content-art/integrated-strategies/is1/relic_131.webp": {
+      "url": "https://media.prts.wiki/3/36/%E6%94%B6%E8%97%8F%E5%93%81_131.png",
+      "timestamp": "2020-08-25T12:05:10Z",
+      "sha1": "a1554d74bafcf09bed638f8b3a0f9f72536a1b64"
+    },
+    "content-art/integrated-strategies/is1/relic_132.webp": {
+      "url": "https://media.prts.wiki/9/9b/%E6%94%B6%E8%97%8F%E5%93%81_132.png",
+      "timestamp": "2020-08-25T12:05:11Z",
+      "sha1": "9a574358b42abeb37d10068aa0a6207af7334fa7"
+    },
+    "content-art/integrated-strategies/is1/relic_133.webp": {
+      "url": "https://media.prts.wiki/d/d0/%E6%94%B6%E8%97%8F%E5%93%81_133.png",
+      "timestamp": "2020-08-25T12:05:11Z",
+      "sha1": "88067ef635da42bbac6d6f044c91dde4db06c07e"
+    },
+    "content-art/integrated-strategies/is1/relic_134.webp": {
+      "url": "https://media.prts.wiki/2/26/%E6%94%B6%E8%97%8F%E5%93%81_134.png",
+      "timestamp": "2020-08-25T12:05:12Z",
+      "sha1": "93942b86f40db46aacabbe5048f4df5dea87c69f"
+    },
+    "content-art/integrated-strategies/is1/relic_135.webp": {
+      "url": "https://media.prts.wiki/6/64/%E6%94%B6%E8%97%8F%E5%93%81_135.png",
+      "timestamp": "2020-08-25T12:05:12Z",
+      "sha1": "9585dea3ada75af73c209d016ee66a10ec1c0f93"
+    },
+    "content-art/integrated-strategies/is1/relic_136.webp": {
+      "url": "https://media.prts.wiki/4/48/%E6%94%B6%E8%97%8F%E5%93%81_136.png",
+      "timestamp": "2020-08-25T12:05:12Z",
+      "sha1": "95a67610ed927e1fea344c7d5f776290b5fdbf4e"
+    },
+    "content-art/integrated-strategies/is1/relic_137.webp": {
+      "url": "https://media.prts.wiki/d/d1/%E6%94%B6%E8%97%8F%E5%93%81_137.png",
+      "timestamp": "2020-08-25T12:05:13Z",
+      "sha1": "a7f04d91ee45639aa118a83e598419a124fb7802"
+    },
+    "content-art/integrated-strategies/is1/relic_138.webp": {
+      "url": "https://media.prts.wiki/e/e4/%E6%94%B6%E8%97%8F%E5%93%81_138.png",
+      "timestamp": "2020-08-25T12:05:13Z",
+      "sha1": "c577c9365213a1257b470b4beea688fe36961606"
+    },
+    "content-art/integrated-strategies/is1/relic_139.webp": {
+      "url": "https://media.prts.wiki/0/09/%E6%94%B6%E8%97%8F%E5%93%81_139.png",
+      "timestamp": "2020-08-25T12:05:13Z",
+      "sha1": "ab117c0eb8b5600bd24dedd131503cc7623b74d5"
+    },
+    "content-art/integrated-strategies/is1/relic_14.webp": {
+      "url": "https://media.prts.wiki/e/e1/%E6%94%B6%E8%97%8F%E5%93%81_14.png",
+      "timestamp": "2020-08-25T12:04:27Z",
+      "sha1": "750edb1776fcd0e358cca7829d3939b165eee99b"
+    },
+    "content-art/integrated-strategies/is1/relic_140.webp": {
+      "url": "https://media.prts.wiki/0/0b/%E6%94%B6%E8%97%8F%E5%93%81_140.png",
+      "timestamp": "2020-08-25T12:05:14Z",
+      "sha1": "7973252918e9cdab05feb64573c7868912395e6b"
+    },
+    "content-art/integrated-strategies/is1/relic_141.webp": {
+      "url": "https://media.prts.wiki/c/c6/%E6%94%B6%E8%97%8F%E5%93%81_141.png",
+      "timestamp": "2020-08-25T12:05:14Z",
+      "sha1": "f0e98db3922816c61cdcf19e051107b1940008e8"
+    },
+    "content-art/integrated-strategies/is1/relic_142.webp": {
+      "url": "https://media.prts.wiki/a/a7/%E6%94%B6%E8%97%8F%E5%93%81_142.png",
+      "timestamp": "2020-08-25T12:05:14Z",
+      "sha1": "b9123cb45e92e9aed8ca53981fcb46c6701dca81"
+    },
+    "content-art/integrated-strategies/is1/relic_143.webp": {
+      "url": "https://media.prts.wiki/7/7c/%E6%94%B6%E8%97%8F%E5%93%81_143.png",
+      "timestamp": "2020-08-25T12:05:15Z",
+      "sha1": "59f55b4d2dcf92fcfaa14623fd823740c314a38f"
+    },
+    "content-art/integrated-strategies/is1/relic_144.webp": {
+      "url": "https://media.prts.wiki/3/39/%E6%94%B6%E8%97%8F%E5%93%81_144.png",
+      "timestamp": "2020-08-25T12:05:15Z",
+      "sha1": "29538a041054e5fb89142ee9c16c6d87281c14d2"
+    },
+    "content-art/integrated-strategies/is1/relic_145.webp": {
+      "url": "https://media.prts.wiki/5/5f/%E6%94%B6%E8%97%8F%E5%93%81_145.png",
+      "timestamp": "2020-08-25T12:05:15Z",
+      "sha1": "c4e0e96cbfdc76e8c9957cb3cc462da9be728d2a"
+    },
+    "content-art/integrated-strategies/is1/relic_146.webp": {
+      "url": "https://media.prts.wiki/e/ea/%E6%94%B6%E8%97%8F%E5%93%81_146.png",
+      "timestamp": "2020-08-25T12:05:16Z",
+      "sha1": "a92b8eb4dd3df2eca64a4c4d70bd12cd43222945"
+    },
+    "content-art/integrated-strategies/is1/relic_147.webp": {
+      "url": "https://media.prts.wiki/7/77/%E6%94%B6%E8%97%8F%E5%93%81_147.png",
+      "timestamp": "2020-08-25T12:05:16Z",
+      "sha1": "094125b4260e3d8c55c7aeb9dfc3762ca53c42b0"
+    },
+    "content-art/integrated-strategies/is1/relic_148.webp": {
+      "url": "https://media.prts.wiki/3/31/%E6%94%B6%E8%97%8F%E5%93%81_148.png",
+      "timestamp": "2020-08-25T12:05:17Z",
+      "sha1": "d12cac4481f86ccac3f60c2227977dc2aef4b4f9"
+    },
+    "content-art/integrated-strategies/is1/relic_149.webp": {
+      "url": "https://media.prts.wiki/6/64/%E6%94%B6%E8%97%8F%E5%93%81_149.png",
+      "timestamp": "2020-08-25T12:05:17Z",
+      "sha1": "d95735e22c9878ebeef62366faede0d14f4e68df"
+    },
+    "content-art/integrated-strategies/is1/relic_15.webp": {
+      "url": "https://media.prts.wiki/5/5e/%E6%94%B6%E8%97%8F%E5%93%81_15.png",
+      "timestamp": "2020-08-25T12:04:27Z",
+      "sha1": "79849f54735a1ab896625616cc01a4cc5395b9e0"
+    },
+    "content-art/integrated-strategies/is1/relic_150.webp": {
+      "url": "https://media.prts.wiki/1/17/%E6%94%B6%E8%97%8F%E5%93%81_150.png",
+      "timestamp": "2020-08-25T12:05:17Z",
+      "sha1": "3572687e07874e5acc3c63681d8f2a3504c713ca"
+    },
+    "content-art/integrated-strategies/is1/relic_151.webp": {
+      "url": "https://media.prts.wiki/5/56/%E6%94%B6%E8%97%8F%E5%93%81_151.png",
+      "timestamp": "2020-08-25T12:05:18Z",
+      "sha1": "d7526d6fde5d208233e28d29b586f249c8910bef"
+    },
+    "content-art/integrated-strategies/is1/relic_152.webp": {
+      "url": "https://media.prts.wiki/6/60/%E6%94%B6%E8%97%8F%E5%93%81_152.png",
+      "timestamp": "2020-08-25T12:05:18Z",
+      "sha1": "cc64c91ddc955d5eccbd5a99983d03e518e5a951"
+    },
+    "content-art/integrated-strategies/is1/relic_153.webp": {
+      "url": "https://media.prts.wiki/8/8a/%E6%94%B6%E8%97%8F%E5%93%81_153.png",
+      "timestamp": "2020-08-25T12:05:18Z",
+      "sha1": "43904c7922ffc2c79a87e099448f4f134f922b1d"
+    },
+    "content-art/integrated-strategies/is1/relic_154.webp": {
+      "url": "https://media.prts.wiki/2/2a/%E6%94%B6%E8%97%8F%E5%93%81_154.png",
+      "timestamp": "2020-08-25T12:05:19Z",
+      "sha1": "36eb55f22aada8857a8802cdbdbe48e110ab2d46"
+    },
+    "content-art/integrated-strategies/is1/relic_155.webp": {
+      "url": "https://media.prts.wiki/8/89/%E6%94%B6%E8%97%8F%E5%93%81_155.png",
+      "timestamp": "2020-08-25T12:05:19Z",
+      "sha1": "68f7f04b09a45f34af36abcb217e23aa3ee2a994"
+    },
+    "content-art/integrated-strategies/is1/relic_156.webp": {
+      "url": "https://media.prts.wiki/1/13/%E6%94%B6%E8%97%8F%E5%93%81_156.png",
+      "timestamp": "2020-08-25T12:05:20Z",
+      "sha1": "bc76393d265944341d57cd5b92cbf0a5b645e4e7"
+    },
+    "content-art/integrated-strategies/is1/relic_157.webp": {
+      "url": "https://media.prts.wiki/e/eb/%E6%94%B6%E8%97%8F%E5%93%81_157.png",
+      "timestamp": "2020-08-25T12:05:20Z",
+      "sha1": "8d09b68fded870d70de63b916b7dfc16d8287cae"
+    },
+    "content-art/integrated-strategies/is1/relic_158.webp": {
+      "url": "https://media.prts.wiki/8/8a/%E6%94%B6%E8%97%8F%E5%93%81_158.png",
+      "timestamp": "2020-08-25T12:05:20Z",
+      "sha1": "dec30db6048524dfe8b865ee5dc3b90dc745534f"
+    },
+    "content-art/integrated-strategies/is1/relic_159.webp": {
+      "url": "https://media.prts.wiki/5/51/%E6%94%B6%E8%97%8F%E5%93%81_159.png",
+      "timestamp": "2020-08-25T12:05:21Z",
+      "sha1": "f9628be06fb50132a91129c7a5d11e58d9a7d420"
+    },
+    "content-art/integrated-strategies/is1/relic_16.webp": {
+      "url": "https://media.prts.wiki/e/ef/%E6%94%B6%E8%97%8F%E5%93%81_16.png",
+      "timestamp": "2020-08-25T12:04:27Z",
+      "sha1": "49f7bcaec43e5cf2da369a198aade3d326192753"
+    },
+    "content-art/integrated-strategies/is1/relic_160.webp": {
+      "url": "https://media.prts.wiki/9/97/%E6%94%B6%E8%97%8F%E5%93%81_160.png",
+      "timestamp": "2020-08-25T12:05:21Z",
+      "sha1": "fe24564c1edca6e8bf19209142dadf6eab9f9d46"
+    },
+    "content-art/integrated-strategies/is1/relic_161.webp": {
+      "url": "https://media.prts.wiki/3/3a/%E6%94%B6%E8%97%8F%E5%93%81_161.png",
+      "timestamp": "2020-08-25T12:05:21Z",
+      "sha1": "17efa67a3080b54b5f8a87a704a70070bd4ff912"
+    },
+    "content-art/integrated-strategies/is1/relic_162.webp": {
+      "url": "https://media.prts.wiki/e/e6/%E6%94%B6%E8%97%8F%E5%93%81_162.png",
+      "timestamp": "2020-08-25T12:05:22Z",
+      "sha1": "f2f64cd1bf0a5850fc9e6bbe0ea0f1ac236a3ed6"
+    },
+    "content-art/integrated-strategies/is1/relic_163.webp": {
+      "url": "https://media.prts.wiki/b/b3/%E6%94%B6%E8%97%8F%E5%93%81_163.png",
+      "timestamp": "2020-08-25T12:05:22Z",
+      "sha1": "c51ba5d03f232af1f6b73d0f9cd56de54cb30105"
+    },
+    "content-art/integrated-strategies/is1/relic_164.webp": {
+      "url": "https://media.prts.wiki/a/a9/%E6%94%B6%E8%97%8F%E5%93%81_164.png",
+      "timestamp": "2020-08-25T12:05:23Z",
+      "sha1": "7de6dd29c298c9f39a83995e85cf20c12cf0122c"
+    },
+    "content-art/integrated-strategies/is1/relic_165.webp": {
+      "url": "https://media.prts.wiki/8/87/%E6%94%B6%E8%97%8F%E5%93%81_165.png",
+      "timestamp": "2020-08-25T12:05:23Z",
+      "sha1": "bbab5204723503352015f6ef1dc8528862d3e311"
+    },
+    "content-art/integrated-strategies/is1/relic_166.webp": {
+      "url": "https://media.prts.wiki/1/19/%E6%94%B6%E8%97%8F%E5%93%81_166.png",
+      "timestamp": "2020-08-25T12:05:23Z",
+      "sha1": "117a10923df6f663c53daa422f5a48c328c7ee99"
+    },
+    "content-art/integrated-strategies/is1/relic_167.webp": {
+      "url": "https://media.prts.wiki/2/2e/%E6%94%B6%E8%97%8F%E5%93%81_167.png",
+      "timestamp": "2020-08-25T12:05:24Z",
+      "sha1": "f1d8e019fc5dcf97d37a36a28fb327ccc1bc9c3f"
+    },
+    "content-art/integrated-strategies/is1/relic_168.webp": {
+      "url": "https://media.prts.wiki/1/14/%E6%94%B6%E8%97%8F%E5%93%81_168.png",
+      "timestamp": "2020-08-25T12:05:24Z",
+      "sha1": "4d6dc83b34eccb27ff588201c62a977e33be72a1"
+    },
+    "content-art/integrated-strategies/is1/relic_169.webp": {
+      "url": "https://media.prts.wiki/c/cc/%E6%94%B6%E8%97%8F%E5%93%81_169.png",
+      "timestamp": "2020-08-25T12:05:24Z",
+      "sha1": "44c8dab1023ae8473fd5b1374bf20e9d34323d94"
+    },
+    "content-art/integrated-strategies/is1/relic_17.webp": {
+      "url": "https://media.prts.wiki/6/60/%E6%94%B6%E8%97%8F%E5%93%81_17.png",
+      "timestamp": "2020-08-25T12:04:28Z",
+      "sha1": "67a1ca749b55cdeb6897e3d166233b214a3f02b0"
+    },
+    "content-art/integrated-strategies/is1/relic_170.webp": {
+      "url": "https://media.prts.wiki/5/54/%E6%94%B6%E8%97%8F%E5%93%81_170.png",
+      "timestamp": "2020-08-25T12:05:25Z",
+      "sha1": "333bf10ab52f56c3438c6fd266f60a103e94ec34"
+    },
+    "content-art/integrated-strategies/is1/relic_171.webp": {
+      "url": "https://media.prts.wiki/e/e4/%E6%94%B6%E8%97%8F%E5%93%81_171.png",
+      "timestamp": "2020-08-25T12:05:25Z",
+      "sha1": "c4c05efbb49f60480ece26f45e2b9a82930876bb"
+    },
+    "content-art/integrated-strategies/is1/relic_172.webp": {
+      "url": "https://media.prts.wiki/b/b3/%E6%94%B6%E8%97%8F%E5%93%81_172.png",
+      "timestamp": "2020-08-25T12:05:26Z",
+      "sha1": "4339b8b832cce51c254fc7b71697411ed5e20d4a"
+    },
+    "content-art/integrated-strategies/is1/relic_173.webp": {
+      "url": "https://media.prts.wiki/d/d0/%E6%94%B6%E8%97%8F%E5%93%81_173.png",
+      "timestamp": "2020-08-25T12:05:26Z",
+      "sha1": "3e9dc6b55201db98c43a9790b8110cfe125a1d8b"
+    },
+    "content-art/integrated-strategies/is1/relic_174.webp": {
+      "url": "https://media.prts.wiki/7/79/%E6%94%B6%E8%97%8F%E5%93%81_174.png",
+      "timestamp": "2020-08-25T12:05:26Z",
+      "sha1": "f8b6c1a70715a75be15cf9ce82bbeea6c1fbdb90"
+    },
+    "content-art/integrated-strategies/is1/relic_175.webp": {
+      "url": "https://media.prts.wiki/1/1f/%E6%94%B6%E8%97%8F%E5%93%81_175.png",
+      "timestamp": "2020-08-25T12:05:27Z",
+      "sha1": "fbbc96cb74556735e9260fa29866bcf7959512ea"
+    },
+    "content-art/integrated-strategies/is1/relic_176.webp": {
+      "url": "https://media.prts.wiki/8/81/%E6%94%B6%E8%97%8F%E5%93%81_176.png",
+      "timestamp": "2020-08-25T12:05:27Z",
+      "sha1": "b830f8a3e1ad2ac94ae70185d654879d3bef8375"
+    },
+    "content-art/integrated-strategies/is1/relic_177.webp": {
+      "url": "https://media.prts.wiki/3/3d/%E6%94%B6%E8%97%8F%E5%93%81_177.png",
+      "timestamp": "2020-08-25T12:05:28Z",
+      "sha1": "030e35468c98997a0dd1e77caccafb6fef3c5162"
+    },
+    "content-art/integrated-strategies/is1/relic_178.webp": {
+      "url": "https://media.prts.wiki/b/b6/%E6%94%B6%E8%97%8F%E5%93%81_178.png",
+      "timestamp": "2020-08-25T12:05:28Z",
+      "sha1": "4fa26a744dc8ef18188c4ee9002b73c9bd2f34a6"
+    },
+    "content-art/integrated-strategies/is1/relic_179.webp": {
+      "url": "https://media.prts.wiki/3/3b/%E6%94%B6%E8%97%8F%E5%93%81_179.png",
+      "timestamp": "2020-08-25T12:05:28Z",
+      "sha1": "fea04a9b5bacab449ab5941beff109e67b8dd56f"
+    },
+    "content-art/integrated-strategies/is1/relic_18.webp": {
+      "url": "https://media.prts.wiki/4/4b/%E6%94%B6%E8%97%8F%E5%93%81_18.png",
+      "timestamp": "2020-08-25T12:04:28Z",
+      "sha1": "257c68c4a4ab472823eaee1d8b3a695dd73f6c4c"
+    },
+    "content-art/integrated-strategies/is1/relic_180.webp": {
+      "url": "https://media.prts.wiki/e/e5/%E6%94%B6%E8%97%8F%E5%93%81_180.png",
+      "timestamp": "2020-08-25T12:05:29Z",
+      "sha1": "1a3732f570d2977d7b56b8944d8ec600261289c6"
+    },
+    "content-art/integrated-strategies/is1/relic_181.webp": {
+      "url": "https://media.prts.wiki/2/22/%E6%94%B6%E8%97%8F%E5%93%81_181.png",
+      "timestamp": "2020-08-25T12:05:29Z",
+      "sha1": "3c6ce8d6af82e7eae921ee8c02de40b93f4d3349"
+    },
+    "content-art/integrated-strategies/is1/relic_182.webp": {
+      "url": "https://media.prts.wiki/0/0b/%E6%94%B6%E8%97%8F%E5%93%81_182.png",
+      "timestamp": "2020-08-25T12:05:29Z",
+      "sha1": "e1e7064138d1268aaf74231c2a66d58437d3f47b"
+    },
+    "content-art/integrated-strategies/is1/relic_19.webp": {
+      "url": "https://media.prts.wiki/7/71/%E6%94%B6%E8%97%8F%E5%93%81_19.png",
+      "timestamp": "2020-08-25T12:04:28Z",
+      "sha1": "2343b9d03a2014de48cbfb2c67a6fd5a5dd35edc"
+    },
+    "content-art/integrated-strategies/is1/relic_2.webp": {
+      "url": "https://media.prts.wiki/7/72/%E6%94%B6%E8%97%8F%E5%93%81_2.png",
+      "timestamp": "2020-08-25T12:04:22Z",
+      "sha1": "29a80173b9eb631424ca59132415a893b4058027"
+    },
+    "content-art/integrated-strategies/is1/relic_20.webp": {
+      "url": "https://media.prts.wiki/a/ac/%E6%94%B6%E8%97%8F%E5%93%81_20.png",
+      "timestamp": "2020-08-25T12:04:29Z",
+      "sha1": "32ab8ab4777dfe6596e81314efe6086f5bea2d7d"
+    },
+    "content-art/integrated-strategies/is1/relic_21.webp": {
+      "url": "https://media.prts.wiki/2/2a/%E6%94%B6%E8%97%8F%E5%93%81_21.png",
+      "timestamp": "2020-08-25T12:04:29Z",
+      "sha1": "b3faf720126d55f3fa205c0dd475e4cdd7dd0d65"
+    },
+    "content-art/integrated-strategies/is1/relic_22.webp": {
+      "url": "https://media.prts.wiki/a/aa/%E6%94%B6%E8%97%8F%E5%93%81_22.png",
+      "timestamp": "2020-08-25T12:04:30Z",
+      "sha1": "b9db2a6604577b7f23d9a0cb0d67ae01e53c2fee"
+    },
+    "content-art/integrated-strategies/is1/relic_23.webp": {
+      "url": "https://media.prts.wiki/0/05/%E6%94%B6%E8%97%8F%E5%93%81_23.png",
+      "timestamp": "2021-02-27T13:00:42Z",
+      "sha1": "f6d76b5b0e6f54a4151558d48444f5371a93f597"
+    },
+    "content-art/integrated-strategies/is1/relic_24.webp": {
+      "url": "https://media.prts.wiki/9/97/%E6%94%B6%E8%97%8F%E5%93%81_24.png",
+      "timestamp": "2020-08-25T12:04:30Z",
+      "sha1": "532f05464d43055050ff4d06dcc3c0ea4672c32e"
+    },
+    "content-art/integrated-strategies/is1/relic_25.webp": {
+      "url": "https://media.prts.wiki/4/4e/%E6%94%B6%E8%97%8F%E5%93%81_25.png",
+      "timestamp": "2020-08-25T12:04:31Z",
+      "sha1": "551135c39ccbbea1d0f73375a85752d5840d6368"
+    },
+    "content-art/integrated-strategies/is1/relic_26.webp": {
+      "url": "https://media.prts.wiki/e/ea/%E6%94%B6%E8%97%8F%E5%93%81_26.png",
+      "timestamp": "2020-08-25T12:04:31Z",
+      "sha1": "83e029d2d1004e65f7f32a582d4d2a9e939792a6"
+    },
+    "content-art/integrated-strategies/is1/relic_27.webp": {
+      "url": "https://media.prts.wiki/a/ac/%E6%94%B6%E8%97%8F%E5%93%81_27.png",
+      "timestamp": "2020-08-25T12:04:32Z",
+      "sha1": "8c9c892d1ca45c735df1ba094690d9f4571b77f8"
+    },
+    "content-art/integrated-strategies/is1/relic_28.webp": {
+      "url": "https://media.prts.wiki/4/40/%E6%94%B6%E8%97%8F%E5%93%81_28.png",
+      "timestamp": "2020-08-25T12:04:32Z",
+      "sha1": "20bd70886f03f5a0dddd45d7df63019c1c412e94"
+    },
+    "content-art/integrated-strategies/is1/relic_29.webp": {
+      "url": "https://media.prts.wiki/9/91/%E6%94%B6%E8%97%8F%E5%93%81_29.png",
+      "timestamp": "2020-08-25T12:04:32Z",
+      "sha1": "005d3def4e58e9edf6a220bf5d39def72ebabbb5"
+    },
+    "content-art/integrated-strategies/is1/relic_3.webp": {
+      "url": "https://media.prts.wiki/9/99/%E6%94%B6%E8%97%8F%E5%93%81_3.png",
+      "timestamp": "2020-08-25T12:04:22Z",
+      "sha1": "5b462fa4950e0e5a306a267ba54b5f90e396265d"
+    },
+    "content-art/integrated-strategies/is1/relic_30.webp": {
+      "url": "https://media.prts.wiki/0/0c/%E6%94%B6%E8%97%8F%E5%93%81_30.png",
+      "timestamp": "2020-08-25T12:04:32Z",
+      "sha1": "9de05927485de0f042d83043bff049183ae4f715"
+    },
+    "content-art/integrated-strategies/is1/relic_31.webp": {
+      "url": "https://media.prts.wiki/7/70/%E6%94%B6%E8%97%8F%E5%93%81_31.png",
+      "timestamp": "2020-08-25T12:04:33Z",
+      "sha1": "471bfec1ea982e88037905c9d516065c52f1fdfc"
+    },
+    "content-art/integrated-strategies/is1/relic_32.webp": {
+      "url": "https://media.prts.wiki/0/01/%E6%94%B6%E8%97%8F%E5%93%81_32.png",
+      "timestamp": "2020-08-25T12:04:33Z",
+      "sha1": "7e9d03ee37b9c76cc0ec93d3cdbbf81ebe73a407"
+    },
+    "content-art/integrated-strategies/is1/relic_33.webp": {
+      "url": "https://media.prts.wiki/e/ec/%E6%94%B6%E8%97%8F%E5%93%81_33.png",
+      "timestamp": "2020-08-25T12:04:34Z",
+      "sha1": "a2a9913de88d7bebb24bdb70c91f515d2342ccf7"
+    },
+    "content-art/integrated-strategies/is1/relic_34.webp": {
+      "url": "https://media.prts.wiki/7/75/%E6%94%B6%E8%97%8F%E5%93%81_34.png",
+      "timestamp": "2020-08-25T12:04:34Z",
+      "sha1": "a2fe69fefb63570e2d05be235df65d30c0346a00"
+    },
+    "content-art/integrated-strategies/is1/relic_35.webp": {
+      "url": "https://media.prts.wiki/9/9e/%E6%94%B6%E8%97%8F%E5%93%81_35.png",
+      "timestamp": "2020-08-25T12:04:34Z",
+      "sha1": "7113f50be5c5dae4cdbe1e3a70947fae026e5072"
+    },
+    "content-art/integrated-strategies/is1/relic_36.webp": {
+      "url": "https://media.prts.wiki/d/dd/%E6%94%B6%E8%97%8F%E5%93%81_36.png",
+      "timestamp": "2020-08-25T12:04:35Z",
+      "sha1": "55f52f70e832b372ef395d04d5ebf815987b08f6"
+    },
+    "content-art/integrated-strategies/is1/relic_37.webp": {
+      "url": "https://media.prts.wiki/d/db/%E6%94%B6%E8%97%8F%E5%93%81_37.png",
+      "timestamp": "2020-08-25T12:04:35Z",
+      "sha1": "8f3e1c43471aa1d83bd709d6cc1b0d2635958f71"
+    },
+    "content-art/integrated-strategies/is1/relic_38.webp": {
+      "url": "https://media.prts.wiki/a/ad/%E6%94%B6%E8%97%8F%E5%93%81_38.png",
+      "timestamp": "2020-08-25T12:04:35Z",
+      "sha1": "fd8133590826408ba0deabe81450662b4bd75748"
+    },
+    "content-art/integrated-strategies/is1/relic_39.webp": {
+      "url": "https://media.prts.wiki/3/3f/%E6%94%B6%E8%97%8F%E5%93%81_39.png",
+      "timestamp": "2020-08-25T12:04:36Z",
+      "sha1": "39b0a1f8baf3682012ce8b2d5c07266db12e0b77"
+    },
+    "content-art/integrated-strategies/is1/relic_4.webp": {
+      "url": "https://media.prts.wiki/f/ff/%E6%94%B6%E8%97%8F%E5%93%81_4.png",
+      "timestamp": "2020-08-25T12:04:23Z",
+      "sha1": "a25950a1bd5dbc5e6aea8bfbd1dddb152dd7d3a0"
+    },
+    "content-art/integrated-strategies/is1/relic_40.webp": {
+      "url": "https://media.prts.wiki/1/1e/%E6%94%B6%E8%97%8F%E5%93%81_40.png",
+      "timestamp": "2020-08-25T12:04:36Z",
+      "sha1": "604909d54b5dcc9db7788213fb97d9e34382d166"
+    },
+    "content-art/integrated-strategies/is1/relic_41.webp": {
+      "url": "https://media.prts.wiki/f/fc/%E6%94%B6%E8%97%8F%E5%93%81_41.png",
+      "timestamp": "2020-08-25T12:04:36Z",
+      "sha1": "4426d44ecaf8ff7afe429dd1cc9e557c0b29f756"
+    },
+    "content-art/integrated-strategies/is1/relic_42.webp": {
+      "url": "https://media.prts.wiki/9/92/%E6%94%B6%E8%97%8F%E5%93%81_42.png",
+      "timestamp": "2020-08-25T12:04:37Z",
+      "sha1": "1ab9f7207e90319610791a46a9036dc1c1e32e3b"
+    },
+    "content-art/integrated-strategies/is1/relic_43.webp": {
+      "url": "https://media.prts.wiki/3/31/%E6%94%B6%E8%97%8F%E5%93%81_43.png",
+      "timestamp": "2020-08-25T12:04:37Z",
+      "sha1": "f5f1c8c824678c43012b3ce3f25bec7e20341007"
+    },
+    "content-art/integrated-strategies/is1/relic_44.webp": {
+      "url": "https://media.prts.wiki/f/fd/%E6%94%B6%E8%97%8F%E5%93%81_44.png",
+      "timestamp": "2020-08-25T12:04:37Z",
+      "sha1": "b5aef3869126be531eeb5093ba7629c46160fea6"
+    },
+    "content-art/integrated-strategies/is1/relic_45.webp": {
+      "url": "https://media.prts.wiki/e/e1/%E6%94%B6%E8%97%8F%E5%93%81_45.png",
+      "timestamp": "2020-08-25T12:04:38Z",
+      "sha1": "87d7a57ccad260d143f8f3f97a046cd9d06078b7"
+    },
+    "content-art/integrated-strategies/is1/relic_46.webp": {
+      "url": "https://media.prts.wiki/1/1a/%E6%94%B6%E8%97%8F%E5%93%81_46.png",
+      "timestamp": "2020-08-25T12:04:38Z",
+      "sha1": "d51511e33b1440d16bb0917e1ba609ce9204e39a"
+    },
+    "content-art/integrated-strategies/is1/relic_47.webp": {
+      "url": "https://media.prts.wiki/4/4d/%E6%94%B6%E8%97%8F%E5%93%81_47.png",
+      "timestamp": "2020-08-25T12:04:38Z",
+      "sha1": "8436f54b238d26c6c0d81e36d0e4a832ef28f835"
+    },
+    "content-art/integrated-strategies/is1/relic_48.webp": {
+      "url": "https://media.prts.wiki/2/24/%E6%94%B6%E8%97%8F%E5%93%81_48.png",
+      "timestamp": "2020-08-25T12:04:39Z",
+      "sha1": "5aac9334ab27aff2a4145726063896453dc2dffd"
+    },
+    "content-art/integrated-strategies/is1/relic_49.webp": {
+      "url": "https://media.prts.wiki/f/f0/%E6%94%B6%E8%97%8F%E5%93%81_49.png",
+      "timestamp": "2020-08-25T12:04:39Z",
+      "sha1": "288c39cdd6244008cc6b2142ed51ee3b4d305a30"
+    },
+    "content-art/integrated-strategies/is1/relic_5.webp": {
+      "url": "https://media.prts.wiki/6/63/%E6%94%B6%E8%97%8F%E5%93%81_5.png",
+      "timestamp": "2020-08-25T12:04:23Z",
+      "sha1": "ae3b96358a0cd71bbe17b65de13b1adb7391e149"
+    },
+    "content-art/integrated-strategies/is1/relic_50.webp": {
+      "url": "https://media.prts.wiki/f/fb/%E6%94%B6%E8%97%8F%E5%93%81_50.png",
+      "timestamp": "2020-08-25T12:04:39Z",
+      "sha1": "379c93089c8cb9d648c65c87f21ae9e505954b71"
+    },
+    "content-art/integrated-strategies/is1/relic_51.webp": {
+      "url": "https://media.prts.wiki/5/5a/%E6%94%B6%E8%97%8F%E5%93%81_51.png",
+      "timestamp": "2020-08-25T12:04:40Z",
+      "sha1": "a6d4c4ce93dcf3af3367c91ab4d250a0904eaa2e"
+    },
+    "content-art/integrated-strategies/is1/relic_52.webp": {
+      "url": "https://media.prts.wiki/0/0f/%E6%94%B6%E8%97%8F%E5%93%81_52.png",
+      "timestamp": "2020-08-25T12:04:40Z",
+      "sha1": "f3690626de7bed068a19061511736ab285bb9683"
+    },
+    "content-art/integrated-strategies/is1/relic_53.webp": {
+      "url": "https://media.prts.wiki/f/fa/%E6%94%B6%E8%97%8F%E5%93%81_53.png",
+      "timestamp": "2020-08-25T12:04:41Z",
+      "sha1": "06c4fce91ed981b54e22eb1fe07408c2fa927d37"
+    },
+    "content-art/integrated-strategies/is1/relic_54.webp": {
+      "url": "https://media.prts.wiki/7/74/%E6%94%B6%E8%97%8F%E5%93%81_54.png",
+      "timestamp": "2020-08-25T12:04:41Z",
+      "sha1": "51728d0a7e617d1d0a685a0d8184c30c8f1592bc"
+    },
+    "content-art/integrated-strategies/is1/relic_55.webp": {
+      "url": "https://media.prts.wiki/6/67/%E6%94%B6%E8%97%8F%E5%93%81_55.png",
+      "timestamp": "2020-08-25T12:04:41Z",
+      "sha1": "03934971a7a29958cd05e0fa299aea3c0574ae4a"
+    },
+    "content-art/integrated-strategies/is1/relic_56.webp": {
+      "url": "https://media.prts.wiki/d/de/%E6%94%B6%E8%97%8F%E5%93%81_56.png",
+      "timestamp": "2020-08-25T12:04:42Z",
+      "sha1": "1d942280b3715733c22e21693ee934417a79e089"
+    },
+    "content-art/integrated-strategies/is1/relic_57.webp": {
+      "url": "https://media.prts.wiki/7/76/%E6%94%B6%E8%97%8F%E5%93%81_57.png",
+      "timestamp": "2020-08-25T12:04:42Z",
+      "sha1": "d443d4f954ae6bc8803b91a3b6abb56b7f70dd62"
+    },
+    "content-art/integrated-strategies/is1/relic_58.webp": {
+      "url": "https://media.prts.wiki/0/03/%E6%94%B6%E8%97%8F%E5%93%81_58.png",
+      "timestamp": "2020-08-25T12:04:42Z",
+      "sha1": "0dc3abbedbdc67f783912a0313f664e2155dc7a6"
+    },
+    "content-art/integrated-strategies/is1/relic_59.webp": {
+      "url": "https://media.prts.wiki/d/d3/%E6%94%B6%E8%97%8F%E5%93%81_59.png",
+      "timestamp": "2020-08-25T12:04:43Z",
+      "sha1": "a32c0d1ddb2339342b63884b933c2800c2594fd5"
+    },
+    "content-art/integrated-strategies/is1/relic_6.webp": {
+      "url": "https://media.prts.wiki/9/92/%E6%94%B6%E8%97%8F%E5%93%81_6.png",
+      "timestamp": "2020-08-25T12:04:23Z",
+      "sha1": "f1fb6e294203aa48b3459f976e347ca9a66b5226"
+    },
+    "content-art/integrated-strategies/is1/relic_60.webp": {
+      "url": "https://media.prts.wiki/d/db/%E6%94%B6%E8%97%8F%E5%93%81_60.png",
+      "timestamp": "2020-08-25T12:04:43Z",
+      "sha1": "e5a82ecb997c94a135b6a7006b40274e4bda5d5a"
+    },
+    "content-art/integrated-strategies/is1/relic_61.webp": {
+      "url": "https://media.prts.wiki/7/71/%E6%94%B6%E8%97%8F%E5%93%81_61.png",
+      "timestamp": "2020-08-25T12:04:43Z",
+      "sha1": "22d74ca9213baa467fe0b3783deb8e7ad44dd7b0"
+    },
+    "content-art/integrated-strategies/is1/relic_62.webp": {
+      "url": "https://media.prts.wiki/d/dc/%E6%94%B6%E8%97%8F%E5%93%81_62.png",
+      "timestamp": "2020-08-25T12:04:44Z",
+      "sha1": "afb0dbedb7baa28dd8f05576236f5ab5a744bf25"
+    },
+    "content-art/integrated-strategies/is1/relic_63.webp": {
+      "url": "https://media.prts.wiki/f/fb/%E6%94%B6%E8%97%8F%E5%93%81_63.png",
+      "timestamp": "2020-08-25T12:04:44Z",
+      "sha1": "9a2ac80bcf70f114667ec1d3c2c7e27387066bb3"
+    },
+    "content-art/integrated-strategies/is1/relic_64.webp": {
+      "url": "https://media.prts.wiki/a/a4/%E6%94%B6%E8%97%8F%E5%93%81_64.png",
+      "timestamp": "2020-08-25T12:04:45Z",
+      "sha1": "40901bd3ffb192d6283fb2c2e2703f8c56c01fb5"
+    },
+    "content-art/integrated-strategies/is1/relic_65.webp": {
+      "url": "https://media.prts.wiki/4/46/%E6%94%B6%E8%97%8F%E5%93%81_65.png",
+      "timestamp": "2020-08-25T12:04:45Z",
+      "sha1": "e5b8b284ad068581e22787252fda7730b45dbed7"
+    },
+    "content-art/integrated-strategies/is1/relic_66.webp": {
+      "url": "https://media.prts.wiki/2/27/%E6%94%B6%E8%97%8F%E5%93%81_66.png",
+      "timestamp": "2020-08-25T12:04:45Z",
+      "sha1": "d0888519d86e1ec1c44b4c3fbec34662ce6f1a0c"
+    },
+    "content-art/integrated-strategies/is1/relic_67.webp": {
+      "url": "https://media.prts.wiki/b/b5/%E6%94%B6%E8%97%8F%E5%93%81_67.png",
+      "timestamp": "2020-08-25T12:04:46Z",
+      "sha1": "a86fb16d186f0b5dccf3380ede67cece5a2497e7"
+    },
+    "content-art/integrated-strategies/is1/relic_68.webp": {
+      "url": "https://media.prts.wiki/f/f7/%E6%94%B6%E8%97%8F%E5%93%81_68.png",
+      "timestamp": "2020-08-25T12:04:46Z",
+      "sha1": "94c50f7efce1cf4cd83efef28c5af439017d1120"
+    },
+    "content-art/integrated-strategies/is1/relic_69.webp": {
+      "url": "https://media.prts.wiki/2/2f/%E6%94%B6%E8%97%8F%E5%93%81_69.png",
+      "timestamp": "2020-08-25T12:04:46Z",
+      "sha1": "c0117f2830131d4d653b70f09ebdfaf6ff7dfe86"
+    },
+    "content-art/integrated-strategies/is1/relic_7.webp": {
+      "url": "https://media.prts.wiki/b/b3/%E6%94%B6%E8%97%8F%E5%93%81_7.png",
+      "timestamp": "2020-08-25T12:04:24Z",
+      "sha1": "b59ef18bd35b64b805f7e010af7993e84d5fc087"
+    },
+    "content-art/integrated-strategies/is1/relic_70.webp": {
+      "url": "https://media.prts.wiki/7/7b/%E6%94%B6%E8%97%8F%E5%93%81_70.png",
+      "timestamp": "2020-08-25T12:04:47Z",
+      "sha1": "394a0375673e8be12f4cdcd52e798636b1e13b5e"
+    },
+    "content-art/integrated-strategies/is1/relic_71.webp": {
+      "url": "https://media.prts.wiki/4/4e/%E6%94%B6%E8%97%8F%E5%93%81_71.png",
+      "timestamp": "2020-08-25T12:04:47Z",
+      "sha1": "a078d66dbdfadf7f5651f32c29caa53d7d5aec72"
+    },
+    "content-art/integrated-strategies/is1/relic_72.webp": {
+      "url": "https://media.prts.wiki/6/6b/%E6%94%B6%E8%97%8F%E5%93%81_72.png",
+      "timestamp": "2020-08-25T12:04:47Z",
+      "sha1": "afa9037549afd8c07a1b61401fddad0bdd2715f1"
+    },
+    "content-art/integrated-strategies/is1/relic_73.webp": {
+      "url": "https://media.prts.wiki/c/c1/%E6%94%B6%E8%97%8F%E5%93%81_73.png",
+      "timestamp": "2020-08-25T12:04:48Z",
+      "sha1": "efb819b8c07e5b66c0f101062dbf78eee3bd2223"
+    },
+    "content-art/integrated-strategies/is1/relic_74.webp": {
+      "url": "https://media.prts.wiki/e/e6/%E6%94%B6%E8%97%8F%E5%93%81_74.png",
+      "timestamp": "2020-08-25T12:04:48Z",
+      "sha1": "0e507a5d8e6cc51feed6189cff97384dbed1342c"
+    },
+    "content-art/integrated-strategies/is1/relic_75.webp": {
+      "url": "https://media.prts.wiki/2/24/%E6%94%B6%E8%97%8F%E5%93%81_75.png",
+      "timestamp": "2020-08-25T12:04:49Z",
+      "sha1": "83ec6691b054b84b9cd90133ab5e12c12b898a67"
+    },
+    "content-art/integrated-strategies/is1/relic_76.webp": {
+      "url": "https://media.prts.wiki/6/6f/%E6%94%B6%E8%97%8F%E5%93%81_76.png",
+      "timestamp": "2020-08-25T12:04:49Z",
+      "sha1": "fa9e203b67193d56e3189de5bbe11c60762ae322"
+    },
+    "content-art/integrated-strategies/is1/relic_77.webp": {
+      "url": "https://media.prts.wiki/a/a1/%E6%94%B6%E8%97%8F%E5%93%81_77.png",
+      "timestamp": "2020-08-25T12:04:49Z",
+      "sha1": "d6e1fa5a47e73278bd1fbd8db28f24a3b8ca6dbc"
+    },
+    "content-art/integrated-strategies/is1/relic_78.webp": {
+      "url": "https://media.prts.wiki/2/28/%E6%94%B6%E8%97%8F%E5%93%81_78.png",
+      "timestamp": "2020-08-25T12:04:50Z",
+      "sha1": "3cc3540132d1500fd7c2c11e074ba13443523774"
+    },
+    "content-art/integrated-strategies/is1/relic_79.webp": {
+      "url": "https://media.prts.wiki/3/32/%E6%94%B6%E8%97%8F%E5%93%81_79.png",
+      "timestamp": "2020-08-25T12:04:50Z",
+      "sha1": "20cd461e55a04507afdec47a3c72173adc3d4bc1"
+    },
+    "content-art/integrated-strategies/is1/relic_8.webp": {
+      "url": "https://media.prts.wiki/8/84/%E6%94%B6%E8%97%8F%E5%93%81_8.png",
+      "timestamp": "2020-08-25T12:04:24Z",
+      "sha1": "dc09b15721d8f158539ca5d25741eb9deba8156b"
+    },
+    "content-art/integrated-strategies/is1/relic_80.webp": {
+      "url": "https://media.prts.wiki/c/c7/%E6%94%B6%E8%97%8F%E5%93%81_80.png",
+      "timestamp": "2020-08-25T12:04:51Z",
+      "sha1": "d66b78fae436a169f1c23384405bf4edba24b9ee"
+    },
+    "content-art/integrated-strategies/is1/relic_81.webp": {
+      "url": "https://media.prts.wiki/9/9c/%E6%94%B6%E8%97%8F%E5%93%81_81.png",
+      "timestamp": "2020-08-25T12:04:51Z",
+      "sha1": "b702183155f8ee20e2b911ca66a15725862d44d4"
+    },
+    "content-art/integrated-strategies/is1/relic_82.webp": {
+      "url": "https://media.prts.wiki/1/19/%E6%94%B6%E8%97%8F%E5%93%81_82.png",
+      "timestamp": "2020-08-25T12:04:51Z",
+      "sha1": "e5019e53d4aa53c1b81f383090334076cf49ae29"
+    },
+    "content-art/integrated-strategies/is1/relic_83.webp": {
+      "url": "https://media.prts.wiki/3/38/%E6%94%B6%E8%97%8F%E5%93%81_83.png",
+      "timestamp": "2020-08-25T12:04:52Z",
+      "sha1": "8291f59b75b0c379621427c51bd00c72e0f97a0e"
+    },
+    "content-art/integrated-strategies/is1/relic_84.webp": {
+      "url": "https://media.prts.wiki/d/d3/%E6%94%B6%E8%97%8F%E5%93%81_84.png",
+      "timestamp": "2020-08-25T12:04:52Z",
+      "sha1": "80dd1c98bc5bb0ca9c8de2dda75e70df267baf1c"
+    },
+    "content-art/integrated-strategies/is1/relic_85.webp": {
+      "url": "https://media.prts.wiki/d/d5/%E6%94%B6%E8%97%8F%E5%93%81_85.png",
+      "timestamp": "2020-08-25T12:04:52Z",
+      "sha1": "d6e06e7b3c782ded27d7769bd0ee18e183eaf6c1"
+    },
+    "content-art/integrated-strategies/is1/relic_86.webp": {
+      "url": "https://media.prts.wiki/0/06/%E6%94%B6%E8%97%8F%E5%93%81_86.png",
+      "timestamp": "2020-08-25T12:04:53Z",
+      "sha1": "dc4fba3687955e5f8260bc798cf4eadaaef6bc4f"
+    },
+    "content-art/integrated-strategies/is1/relic_87.webp": {
+      "url": "https://media.prts.wiki/5/50/%E6%94%B6%E8%97%8F%E5%93%81_87.png",
+      "timestamp": "2020-08-25T12:04:53Z",
+      "sha1": "8690d7590fefe11489c3019a8ab59f4f9d6efe0f"
+    },
+    "content-art/integrated-strategies/is1/relic_88.webp": {
+      "url": "https://media.prts.wiki/4/4b/%E6%94%B6%E8%97%8F%E5%93%81_88.png",
+      "timestamp": "2020-08-25T12:04:54Z",
+      "sha1": "44bef850b4617ed96363e0cec9b5c007ce210448"
+    },
+    "content-art/integrated-strategies/is1/relic_89.webp": {
+      "url": "https://media.prts.wiki/0/04/%E6%94%B6%E8%97%8F%E5%93%81_89.png",
+      "timestamp": "2020-08-25T12:04:54Z",
+      "sha1": "6801fe054af464e9ccb76a7f766a1b3e88772323"
+    },
+    "content-art/integrated-strategies/is1/relic_9.webp": {
+      "url": "https://media.prts.wiki/3/39/%E6%94%B6%E8%97%8F%E5%93%81_9.png",
+      "timestamp": "2020-08-25T12:04:25Z",
+      "sha1": "965281bf1f763a58168a58e890c910f87d5fb6ba"
+    },
+    "content-art/integrated-strategies/is1/relic_90.webp": {
+      "url": "https://media.prts.wiki/a/a3/%E6%94%B6%E8%97%8F%E5%93%81_90.png",
+      "timestamp": "2020-08-25T12:04:55Z",
+      "sha1": "0737c05502f0b4251655204e083299e87b21e2e9"
+    },
+    "content-art/integrated-strategies/is1/relic_91.webp": {
+      "url": "https://media.prts.wiki/e/eb/%E6%94%B6%E8%97%8F%E5%93%81_91.png",
+      "timestamp": "2020-08-25T12:04:55Z",
+      "sha1": "c3f7f3410c9002b5dda51269d41cd4066d6fff16"
+    },
+    "content-art/integrated-strategies/is1/relic_92.webp": {
+      "url": "https://media.prts.wiki/0/09/%E6%94%B6%E8%97%8F%E5%93%81_92.png",
+      "timestamp": "2020-08-25T12:04:55Z",
+      "sha1": "5fc9f16add2f0d9f8e30b82860db6b877baeef4a"
+    },
+    "content-art/integrated-strategies/is1/relic_93.webp": {
+      "url": "https://media.prts.wiki/1/11/%E6%94%B6%E8%97%8F%E5%93%81_93.png",
+      "timestamp": "2020-08-25T12:04:56Z",
+      "sha1": "414af9b1adb6581a7810f6684ddb3e982e889b8d"
+    },
+    "content-art/integrated-strategies/is1/relic_94.webp": {
+      "url": "https://media.prts.wiki/2/29/%E6%94%B6%E8%97%8F%E5%93%81_94.png",
+      "timestamp": "2020-08-25T12:04:56Z",
+      "sha1": "83277f0d8bc95e3a4d955ae90adb927566999e87"
+    },
+    "content-art/integrated-strategies/is1/relic_95.webp": {
+      "url": "https://media.prts.wiki/a/a8/%E6%94%B6%E8%97%8F%E5%93%81_95.png",
+      "timestamp": "2020-08-25T12:04:56Z",
+      "sha1": "cd76fbf3201088f552bdb89d8b47f6cdfe242d33"
+    },
+    "content-art/integrated-strategies/is1/relic_96.webp": {
+      "url": "https://media.prts.wiki/1/1a/%E6%94%B6%E8%97%8F%E5%93%81_96.png",
+      "timestamp": "2020-08-25T12:04:57Z",
+      "sha1": "b2cae6423f65d4f7a80db4051022595d339df132"
+    },
+    "content-art/integrated-strategies/is1/relic_97.webp": {
+      "url": "https://media.prts.wiki/0/0a/%E6%94%B6%E8%97%8F%E5%93%81_97.png",
+      "timestamp": "2020-08-25T12:04:57Z",
+      "sha1": "8990a3ec039d0bb496ca90ddc212558097eeedc6"
+    },
+    "content-art/integrated-strategies/is1/relic_98.webp": {
+      "url": "https://media.prts.wiki/f/f8/%E6%94%B6%E8%97%8F%E5%93%81_98.png",
+      "timestamp": "2020-08-25T12:04:57Z",
+      "sha1": "e0ad2cda20010602dcc21e8820027c0b5b8f385e"
+    },
+    "content-art/integrated-strategies/is1/relic_99.webp": {
+      "url": "https://media.prts.wiki/d/dd/%E6%94%B6%E8%97%8F%E5%93%81_99.png",
+      "timestamp": "2020-08-25T12:04:58Z",
+      "sha1": "5bbdfccbafe997314e708a87baf7918908867b78"
+    },
+    "content-art/integrated-strategies/is1/relic_b1.webp": {
+      "url": "https://media.prts.wiki/8/89/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_%E5%88%86%E9%98%9F_1.png",
+      "timestamp": "2020-08-25T12:10:22Z",
+      "sha1": "e6603723cf2aded4b9fc07b7479e051dddd18761"
+    },
+    "content-art/integrated-strategies/is1/relic_b2.webp": {
+      "url": "https://media.prts.wiki/e/e3/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_%E5%88%86%E9%98%9F_2.png",
+      "timestamp": "2020-08-25T12:10:23Z",
+      "sha1": "6e1abe7b327e42ad3835921a9ae84faee58fe090"
+    },
+    "content-art/integrated-strategies/is1/relic_b3.webp": {
+      "url": "https://media.prts.wiki/6/6d/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_%E5%88%86%E9%98%9F_3.png",
+      "timestamp": "2020-08-25T12:10:23Z",
+      "sha1": "4a14a8d8802d206d32e00cd0a52f2e2be429844e"
+    },
+    "content-art/integrated-strategies/is1/relic_b4.webp": {
+      "url": "https://media.prts.wiki/f/fe/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_%E5%88%86%E9%98%9F_4.png",
+      "timestamp": "2020-08-25T12:10:24Z",
+      "sha1": "afede12bba1c0649529202a3deaad277d21b530a"
+    },
+    "content-art/integrated-strategies/is1/relic_b5.webp": {
+      "url": "https://media.prts.wiki/5/5c/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_%E5%88%86%E9%98%9F_5.png",
+      "timestamp": "2020-08-25T12:10:24Z",
+      "sha1": "4c56a234811a1ea58e50ba81df6b58deadc158a2"
+    },
+    "content-art/integrated-strategies/is1/relic_b6.webp": {
+      "url": "https://media.prts.wiki/1/12/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_%E5%88%86%E9%98%9F_6.png",
+      "timestamp": "2020-08-25T12:10:24Z",
+      "sha1": "e513b8f90570be3b7af2d564e5cb8b573194cfc1"
+    },
+    "content-art/integrated-strategies/is1/relic_b7.webp": {
+      "url": "https://media.prts.wiki/3/3c/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_%E5%88%86%E9%98%9F_7.png",
+      "timestamp": "2020-08-25T12:10:25Z",
+      "sha1": "4e8a8707625cb91c7b4a36fac39e364b4d57f095"
+    },
+    "content-art/integrated-strategies/is1/relic_b8.webp": {
+      "url": "https://media.prts.wiki/7/70/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_%E5%88%86%E9%98%9F_8.png",
+      "timestamp": "2020-08-25T12:10:25Z",
+      "sha1": "b5b0f0fc6d7d422c0caabc3e0b0d8ce1f5def58f"
+    },
+    "content-art/integrated-strategies/is1/ro_ending_3.webp": {
+      "url": "https://media.prts.wiki/3/3e/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_1_ending_3.png",
+      "timestamp": "2020-08-30T10:30:39Z",
+      "sha1": "f34070b0142a442226308fd2bfc5d1a7980c2fdd"
+    },
+    "content-art/integrated-strategies/is1/ro_ending_common.webp": {
+      "url": "https://media.prts.wiki/1/1b/%E9%9B%86%E6%88%90%E6%88%98%E7%95%A5_1_ending_common.png",
+      "timestamp": "2020-08-30T10:30:18Z",
+      "sha1": "dd1e56242bc718c18f74dd2d393e494ccd0f3710"
+    }
+  }
+}
