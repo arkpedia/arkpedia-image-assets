@@ -16,6 +16,7 @@ import os
 import re
 import ssl
 import subprocess
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -527,7 +528,7 @@ def skill_icon_lookup(data_file, fetcher):
     return pin, icons
 
 
-def wiki_image_info(titles, fetcher=fetch_url_curl):
+def wiki_image_info(titles, fetcher=fetch_url_curl, *, exact=False):
     """Query endfield.wiki.gg MediaWiki API for the first existing File title."""
     if not titles:
         return None
@@ -535,7 +536,7 @@ def wiki_image_info(titles, fetcher=fetch_url_curl):
         'action': 'query',
         'prop': 'imageinfo',
         'iiprop': 'url|sha1',
-        'redirects': 1,
+        **({} if exact else {'redirects': 1}),
         'format': 'json',
         'titles': '|'.join(titles),
     })
@@ -556,7 +557,7 @@ def wiki_image_info(titles, fetcher=fetch_url_curl):
         return redirects.get(step, step)
 
     for title in titles:
-        resolved = resolve(title)
+        resolved = title if exact else resolve(title)
         if resolved in found:
             return title, found[resolved]
     return None
@@ -728,6 +729,43 @@ def default_data_file(root):
     return root.parent / 'arkpedia-data' / 'source' / 'data' / 'endfield-tier-list.json'
 
 
+def discover_narrative_art(sources, files, fetcher):
+    """Query the Events table behind Event/Narrative, independent of data release timing."""
+    query = urllib.parse.urlencode({
+        'action': 'cargoquery', 'tables': 'Events', 'fields': 'Event',
+        'where': 'Type="Narrative"', 'limit': 500, 'format': 'json',
+    })
+    rows = json.loads(fetcher(f'{WIKI_API}?{query}'))['cargoquery']
+    if not rows or len(rows) >= 500:
+        raise ValueError('Empty or potentially truncated narrative event list')
+    names = {}
+    for row in rows:
+        name = row['title']['Event'].strip()
+        slug = unicodedata.normalize('NFKD', name).lower().replace("'", '').replace('’', '')
+        slug = re.sub('[^a-z0-9]+', '-', slug).strip('-')
+        if slug and not re.search(r'[|/\\#]', name):
+            names.setdefault(f'endfield/events/{slug}.webp', set()).add(name)
+
+    discovered = {}
+    for target, candidates in names.items():
+        if len(candidates) != 1:
+            continue
+        name, = candidates
+        big = f'File:{name} narrative event big.png'
+        strip = f'File:{name} narrative event.png'
+        # Preserve manually mapped paths and never downgrade a full cover.
+        if target in files or target in sources:
+            if sources.get(target, {}).get('title') != strip:
+                continue
+            titles = [big]
+        else:
+            titles = [big, strip]
+        hit = wiki_image_info(titles, fetcher=fetcher, exact=True)
+        if hit and hit[1]['url'].startswith('https://endfield.wiki.gg/images/'):
+            discovered[target] = hit
+    return discovered
+
+
 def sync_endfield_assets(
     data_file,
     root=ROOT,
@@ -739,6 +777,7 @@ def sync_endfield_assets(
     wiki_fetch_fn=fetch_url_curl,
     reference_file=None,
     table_fetch_fn=fetch_url_curl,
+    discover_narratives=False,
 ):
     """Run the incremental Endfield asset sync and return a structured result dict."""
     root = Path(root)
@@ -757,7 +796,14 @@ def sync_endfield_assets(
     builds_file = Path(data_file).with_name('endfield-builds.json')
     if builds_file.is_file():
         entries.extend(build_entries(json.loads(builds_file.read_text())))
-    entries.extend(event_entries(sources))
+    discoveries = {}
+    if discover_narratives:
+        try:
+            discoveries = discover_narrative_art(sources, manifest['files'], wiki_fetch_fn)
+        except (OSError, subprocess.SubprocessError, KeyError, TypeError, ValueError, AttributeError) as error:
+            print(f'::warning::Narrative discovery unavailable, retrying next run ({type(error).__name__})')
+    calendar = {**sources, **{path: {'title': hit[0]} for path, hit in discoveries.items()}}
+    entries.extend(event_entries(calendar))
     map_lookup = build_map_lookup(data)
     gh_client = gh_client or EndfieldAssetsClient()
 
@@ -767,7 +813,7 @@ def sync_endfield_assets(
 
     for entry in entries:
         target = entry['target']
-        if target in manifest['files']:
+        if target in manifest['files'] and target not in discoveries:
             prov = sources.get(target, {})
             if refresh_wiki and prov.get('title') and prov.get('wikiSha1'):
                 wiki_refresh_candidates.append((entry, prov))
@@ -816,12 +862,22 @@ def sync_endfield_assets(
                 waiting.append(target)
                 continue
             entry['sprite'] = sprite
-        if sprite in sprite_cache:
+        if target in discoveries:
+            try:
+                resolved = resolve_missing_asset(
+                    entry, map_lookup, gh_client, wiki_info_fn=lambda _: discoveries[target],
+                    wiki_fetch_fn=wiki_download,
+                )
+            except (OSError, subprocess.SubprocessError, KeyError):
+                waiting.append(target)
+                continue
+        elif sprite in sprite_cache:
             resolved = sprite_cache[sprite]
         else:
             resolved = resolve_missing_asset(
                 entry, map_lookup, gh_client,
-                wiki_info_fn=lambda titles: wiki_lookup(tuple(titles)), wiki_fetch_fn=wiki_download,
+                wiki_info_fn=lambda titles: wiki_lookup(tuple(titles)),
+                wiki_fetch_fn=wiki_download,
             )
             if sprite:
                 sprite_cache[sprite] = resolved
@@ -840,7 +896,20 @@ def sync_endfield_assets(
             if art.get('artist'):
                 prov['artist'] = art['artist']
         label = prov.pop('_label')
-        webp_bytes, (orig_w, orig_h), (out_w, out_h) = convert_image(raw_bytes, entry['category'])
+        try:
+            webp_bytes, (orig_w, orig_h), (out_w, out_h) = convert_image(raw_bytes, entry['category'])
+        except (OSError, ValueError, Image.DecompressionBombError):
+            if target not in discoveries:
+                raise
+            waiting.append(target)
+            continue
+        if target in discoveries:
+            is_big = prov['title'].endswith(' narrative event big.png')
+            ratio = orig_w / orig_h
+            if orig_w < 800 or not (1.7 <= ratio <= 1.85 if is_big else 5 <= ratio <= 6):
+                print(f'::warning::Unexpected narrative event artwork dimensions: {target} {orig_w}x{orig_h}')
+                waiting.append(target)
+                continue
         prov['processing'] = f'{label} ({orig_w}x{orig_h}) -> {out_w}x{out_h} WebP'
 
         out_path = root / target
@@ -916,6 +985,7 @@ def main(argv=None):
     parser.add_argument('--reference-file', type=Path, help='Optional endfield-reference.json (defaults to the file alongside the tier list when present)')
     parser.add_argument('--root', type=Path, default=ROOT, help='Path to arkpedia-image-assets repository root')
     parser.add_argument('--dry-run', action='store_true', help='Report missing assets without fetching or writing files')
+    parser.add_argument('--discover-narratives', action='store_true', help='Check the English narrative calendar for new covers and strip upgrades, including in dry runs')
     parser.add_argument('--refresh-wiki', action='store_true', help='Also refresh wiki-backed assets whose wikiSha1 changed')
     parser.add_argument('--stage', action='store_true', help='Stage updated manifest, provenance, and endfield/ assets with git add --sparse')
     args = parser.parse_args(argv)
@@ -930,6 +1000,7 @@ def main(argv=None):
         root=args.root,
         dry_run=args.dry_run,
         refresh_wiki=args.refresh_wiki,
+        discover_narratives=args.discover_narratives,
         stage=args.stage,
     )
 

@@ -283,7 +283,7 @@ jobs:
       - name: Sync missing Endfield assets
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/sync_endfield_assets.py --data-file "$RUNNER_TEMP/arkpedia-data/source/data/endfield-tier-list.json" --stage
+        run: python scripts/sync_endfield_assets.py --data-file "$RUNNER_TEMP/arkpedia-data/source/data/endfield-tier-list.json" --discover-narratives --stage
       - name: Validate changed media and complete inventory
         run: python scripts/validate_images.py --staged
       - name: Publish validated Endfield assets
