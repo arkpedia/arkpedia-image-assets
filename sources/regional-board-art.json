@@ -49,6 +49,16 @@
       "bytes": 1757684
     }
   },
+  "regional-board-art/jp/410c92d8ba32577fc5f70fe770ee4ba56fdd3f88.webp": {
+    "server": "jp",
+    "subject": "[Rerun] Act or Die Rerun",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261222/9302aa61e1fd48120814c27b64bfb4fa.png",
+    "sha1": "410c92d8ba32577fc5f70fe770ee4ba56fdd3f88",
+    "downloaded": {
+      "sha1": "410c92d8ba32577fc5f70fe770ee4ba56fdd3f88",
+      "bytes": 777323
+    }
+  },
   "regional-board-art/jp/45696ef456a42e25f1bef9daf37128a7bfaff179.webp": {
     "server": "jp",
     "subject": "Sharpened by Flame Rerun",
@@ -437,6 +447,16 @@
     "downloaded": {
       "sha1": "5c0184fb049da8c7c6ad2a68ca540a700b98df55",
       "bytes": 92838
+    }
+  },
+  "regional-board-art/kr/5d51fa5d43446fcf43057fe6584c39d6629b4f13.webp": {
+    "server": "kr",
+    "subject": "[Rerun] Act or Die Rerun",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261224/aca85c5f07995e48f03652fb4d07c4bd.jpg?imageMogr2/cut/890x291x67x1414/format/webp",
+    "sha1": "5d51fa5d43446fcf43057fe6584c39d6629b4f13",
+    "downloaded": {
+      "sha1": "5d51fa5d43446fcf43057fe6584c39d6629b4f13",
+      "bytes": 95658
     }
   },
   "regional-board-art/kr/5e034a32a4e86ab0ed2b6e50be796366ca9a62f6.webp": {
