@@ -58,9 +58,11 @@
     "sourcePage": "https://www.arknights.global/news/5092"
   },
   "event-poster/[Side Story] Act or Die.webp": {
-    "title": "File:EN Act or Die banner.png",
-    "url": "https://arknights.wiki.gg/images/EN_Act_or_Die_banner.png?a82454",
-    "sha1": "a82454f7bc85b7df53631dbbf7d7c0f3a83dba13"
+    "title": "SIDESTORY: ACT OR DIE RERUN",
+    "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/23/d53a6e1f-abc5-4149-8b35-39fd31b88598.png",
+    "sha1": "469192e7da3eabcdf4062b550fc31e1ce38b3469",
+    "sourcePage": "https://www.arknights.global/news/5435",
+    "sourceSha256": "774e3d3aa453c4910defa3f20d25e54184b2e85bcadfc78548a90300bef39e67"
   },
   "event-poster/[Side Story] People, A People.webp": {
     "title": "File:EN People, A People banner.png",
