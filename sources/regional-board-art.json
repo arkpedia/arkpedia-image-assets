@@ -209,6 +209,16 @@
       "bytes": 1685224
     }
   },
+  "regional-board-art/jp/b02f923826916c016423c3141c5fd7f41a1734eb.webp": {
+    "server": "jp",
+    "subject": "Dithyramb Unending Rerun",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261224/3aef6192362fc57bf1e8289179bf3c7d.png",
+    "sha1": "b02f923826916c016423c3141c5fd7f41a1734eb",
+    "downloaded": {
+      "sha1": "3d7fc9f3314a59858b7724bfcad74586ee3c2bd1",
+      "bytes": 2860699
+    }
+  },
   "regional-board-art/jp/b076e32901d9a4b202c988c07d0f47049d63dd39.webp": {
     "server": "jp",
     "subject": "Kernel #67 (Global)",
