@@ -27771,6 +27771,46 @@
       "sourcePath": "skill/skill_icon_skchr_mcnist_3.png",
       "sourceBlob": "4937f37f300485ecd64463a0227755e25fa93026",
       "maxWidth": 128
+    },
+    "enemies-icons/Sarkaz Scion Parasite.webp": {
+      "sourcePath": "enemy/enemy_9030_acpara.png",
+      "maxWidth": 128,
+      "sourceBlob": "ddd2bd72b11e89bdb3687086a35b1e1ded5c28be"
+    },
+    "enemies-icons/OpFor Mirror Wave.webp": {
+      "sourcePath": "enemy/enemy_9031_acrefd.png",
+      "maxWidth": 128,
+      "sourceBlob": "6c841c5d48f1d06d77f282ce6a6fbe8c65d82cab"
+    },
+    "enemies-icons/OpFor Shadow Servant.webp": {
+      "sourcePath": "enemy/enemy_9034_acblk.png",
+      "maxWidth": 128,
+      "sourceBlob": "aa6243fe74596c51622beabbf913399f2527599e"
+    },
+    "enemies-icons/OpFor Mirror Eye.webp": {
+      "sourcePath": "enemy/enemy_9039_acrefm.png",
+      "maxWidth": 128,
+      "sourceBlob": "f78fc233597dd22663bdc0e4b72a3810eb07a6ff"
+    },
+    "enemies-icons/OpFor Overgrowth.webp": {
+      "sourcePath": "enemy/enemy_9040_accrit.png",
+      "maxWidth": 128,
+      "sourceBlob": "5d1f1ee321f5aa55852ab69080d57cab615ae0db"
+    },
+    "enemies-icons/OpFor Mech.webp": {
+      "sourcePath": "enemy/enemy_9029_acfnc.png",
+      "maxWidth": 128,
+      "sourceBlob": "1cc8ce03ebd192182b01ee9a396ae659c51b44ba"
+    },
+    "enemies-icons/OpFor Cocoon.webp": {
+      "sourcePath": "enemy/enemy_9035_acspider.png",
+      "maxWidth": 128,
+      "sourceBlob": "a975a49af4c469fbd2d6060042994942c5fbcb89"
+    },
+    "enemies-icons/OpFor Fin.webp": {
+      "sourcePath": "enemy/enemy_9037_aceel.png",
+      "maxWidth": 128,
+      "sourceBlob": "c6d0dea2ac8552cc12def3788a261fd23e2a274f"
     }
   },
   "namingSource": {

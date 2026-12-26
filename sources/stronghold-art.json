@@ -585,5 +585,53 @@
     "processing": "prts.wiki Tactical Training glyph (132x132) -> 128x128 WebP q88, as the other seven",
     "gameId": "REBORN",
     "note": "Named by the site's provisional English for the CN season; if Global names it differently, rename the file and keep gameId."
+  },
+  "enemies-icons/Sarkaz Scion Parasite.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/e875067a9df03240987eb3b4939144be840abdfd/enemy/enemy_9030_acpara.png",
+    "sha256": "5ff5064e9e54ac024577b06084b1aaa16fd863068b1b22e60489744c95620c2d",
+    "processing": "scripts/sync_images.py (158x158 PNG to 128x128 WebP q90)",
+    "gameId": "enemy_9030_acpara"
+  },
+  "enemies-icons/OpFor Mirror Wave.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/e875067a9df03240987eb3b4939144be840abdfd/enemy/enemy_9031_acrefd.png",
+    "sha256": "119352a4828d22863a9c918a069081a87da120207738a9b7527595a21eacae33",
+    "processing": "scripts/sync_images.py (158x158 PNG to 128x128 WebP q90)",
+    "gameId": "enemy_9031_acrefd"
+  },
+  "enemies-icons/OpFor Shadow Servant.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/e875067a9df03240987eb3b4939144be840abdfd/enemy/enemy_9034_acblk.png",
+    "sha256": "0b050d4e32b9119f6d46fe6a337f1daa0a37d97b8f9cdb57f99ca7b1222b0d64",
+    "processing": "scripts/sync_images.py (158x158 PNG to 128x128 WebP q90)",
+    "gameId": "enemy_9034_acblk"
+  },
+  "enemies-icons/OpFor Mirror Eye.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/e875067a9df03240987eb3b4939144be840abdfd/enemy/enemy_9039_acrefm.png",
+    "sha256": "859d5e07b90a98552b7cba81abbf7fec0d9d7c771674482a24c1df3701dc20af",
+    "processing": "scripts/sync_images.py (158x158 PNG to 128x128 WebP q90)",
+    "gameId": "enemy_9039_acrefm"
+  },
+  "enemies-icons/OpFor Overgrowth.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/e875067a9df03240987eb3b4939144be840abdfd/enemy/enemy_9040_accrit.png",
+    "sha256": "b72915f3dd65d59ec32b3f2dd8a384933a582bec1cba83fc2302636973e6d20e",
+    "processing": "scripts/sync_images.py (158x158 PNG to 128x128 WebP q90)",
+    "gameId": "enemy_9040_accrit"
+  },
+  "enemies-icons/OpFor Mech.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/e875067a9df03240987eb3b4939144be840abdfd/enemy/enemy_9029_acfnc.png",
+    "sha256": "456ff20a2113635ea74bc21e0391ae3339b79f4ae247fce0b990fbeb10a28449",
+    "processing": "scripts/sync_images.py (158x158 PNG to 128x128 WebP q90)",
+    "gameId": "enemy_9029_acfnc"
+  },
+  "enemies-icons/OpFor Cocoon.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/e875067a9df03240987eb3b4939144be840abdfd/enemy/enemy_9035_acspider.png",
+    "sha256": "ae59dc7f5e70bfab3d696959684addb6ee4cccf4f3fce09893501d2823d74703",
+    "processing": "scripts/sync_images.py (158x158 PNG to 128x128 WebP q90)",
+    "gameId": "enemy_9035_acspider"
+  },
+  "enemies-icons/OpFor Fin.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/e875067a9df03240987eb3b4939144be840abdfd/enemy/enemy_9037_aceel.png",
+    "sha256": "2cfb38290c0283b1b1ec9c66b81a0e5f394b26c9c1b1bd9d2b79e5e8262be46a",
+    "processing": "scripts/sync_images.py (158x158 PNG to 128x128 WebP q90)",
+    "gameId": "enemy_9037_aceel"
   }
 }
