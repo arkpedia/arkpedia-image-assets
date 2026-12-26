@@ -259,6 +259,16 @@
       "bytes": 2187126
     }
   },
+  "regional-board-art/jp/be8f5a0e5f012e014613e0ce1ee0c842da5e46ed.webp": {
+    "server": "jp",
+    "subject": "Dithyramb Unending Rerun",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261224/91f0ababdd4e2b997ab6974d2491989b.png",
+    "sha1": "be8f5a0e5f012e014613e0ce1ee0c842da5e46ed",
+    "downloaded": {
+      "sha1": "be8f5a0e5f012e014613e0ce1ee0c842da5e46ed",
+      "bytes": 2838729
+    }
+  },
   "regional-board-art/jp/c89fc4161d5e7f17073393117744c3b796e8e1a8.webp": {
     "server": "jp",
     "subject": "[Rerun] A Flurry to the Flame Rerun",
