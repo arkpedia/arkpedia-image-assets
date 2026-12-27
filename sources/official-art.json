@@ -587,10 +587,6 @@
     "sha256": "922767ee32010f9d0490fd2dd89be43867bf98853fd545069a06febab5f6f486",
     "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/10/09/MaWQ_U75.jpg"
   },
-  "content-art/official-26ab6c674d629d013051b18f.webp": {
-    "sha256": "2ac40483afbc401ec58beb772bb7605bf3e45b1ff3a4b4575747f659a2da859e",
-    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261214/65dd6aafecc5c171414a4c1cdbe1b04e.jpg"
-  },
   "content-art/official-2704dfbf03b7bc70ec006ad0.webp": {
     "sha256": "dc8943cd28005e3758e970287f35efe5113dbcd3cfbcfa903aa5cc8c7c494373",
     "url": "https://webusstatic.yo-star.com/uy0news/ae/f9c17619fb265d5b62edf51f92213213.png"
@@ -630,10 +626,6 @@
   "content-art/official-2e4e67dd4c691c3282bc602b.webp": {
     "sha256": "1eb433694ae41f74e457959eebc9cd42c017105fdc333699a248b4117e2f2342",
     "url": "https://webusstatic.yo-star.com/uy0news/ae/0950fb92c2f475ed1d70eebb9341499b.jpg"
-  },
-  "content-art/official-2e9a1a2dfa78ce949eb5efd2.webp": {
-    "sha256": "cf65af36881d7597ebb876ee963ea659599b73067cd6486bc78390aeba5fe306",
-    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261208/cbb234cee1cb341e16af47c486635054.jpg"
   },
   "content-art/official-2f04e8b37c45517abe844c5e.webp": {
     "sha256": "fd99cdcf69cc2163350f8fdde3a00cbf5b59880e937d49daeec44ff88fd5d196",
@@ -710,10 +702,6 @@
   "content-art/official-370626368f0cbf091de9aedc.webp": {
     "sha256": "c96c1cd4f4eea31d681e402c4f7288d8a01b5b73603b5cc6eed1609beb87ea77",
     "url": "https://webusstatic.yo-star.com/uy0news/ae/820725ace649d064c693765ccef521d3.png"
-  },
-  "content-art/official-3843a9a34322a087f118f6f0.webp": {
-    "sha256": "89109c4d364bc4b2e8fada2ac419f1db9bcf8854a41bc493179725ad884b1d7e",
-    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261224/aca85c5f07995e48f03652fb4d07c4bd.jpg"
   },
   "content-art/official-3882497c17b38e5e0a0dac02.webp": {
     "sha256": "f3afb30e73e0d7f81065abb179ac76505a20fed498f7c1d5f68be52cb91ba058",
@@ -899,6 +887,10 @@
     "sha256": "3ab0c829a27c445ca320021907e276418abc613ed623e06eddd166cad0ac5e2f",
     "url": "https://webusstatic.yo-star.com/uy0news/ae/694aff1406731b3980f18f069f350791.jpg"
   },
+  "content-art/official-533e1d2545ef7e5195f526db.webp": {
+    "sha256": "32749f651582f3cf5780b7d7cdadbb38a96534c830b1d58d17afc7a15d06698a",
+    "url": "https://webusstatic.yo-star.com/uy0news/ae/61515e6b61f4b6d685c1d009d99f5e60.JPG"
+  },
   "content-art/official-53409e32ff805af92d121700.webp": {
     "sha256": "de6a1a52c814898fd08f5b09cfcf63fe49d58a62d5ad7a1a0547c5e814867615",
     "url": "https://webusstatic.yo-star.com/uy0news/ae/f95bd03e3c661f6069f99870ac5ff995.png"
@@ -982,10 +974,6 @@
   "content-art/official-62d25aefd146d25cbc40c51d.webp": {
     "sha256": "22f7daa5933127f89c950f893da95299b2fec1382beeddfc34de0225f56f8c99",
     "url": "https://ark-us-static-online.yo-star.com/announce/images/20261110/1fd5c16404e3533060d991c139f36b26.jpg"
-  },
-  "content-art/official-62ecbacfd288fe1cdc84024a.webp": {
-    "sha256": "a9a34b8972ba6c059fdc340aa844997dcf1afe8c53685b928695883fee09bcb0",
-    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261103/d91944bf0b590cefe530d20689341461.jpg"
   },
   "content-art/official-62f9354a6f46dac317be3f0a.webp": {
     "sha256": "685ddc091c9ea2752bd9819c5ee82d41f0ab3cdf8a0e0dc5e99550643bda2582",
@@ -1831,10 +1819,6 @@
     "sha256": "1e40cdce247a91df74deaf4a926984e91206923da173b11c07543cc1052906f5",
     "url": "https://webusstatic.yo-star.com/web-cms-prod/upload/content/2026/06/18/d62AsY3E.jpeg"
   },
-  "content-art/official-e7d028f32f05632c743f8405.webp": {
-    "sha256": "aee96aa397762088fb2fe4024744312d1513ed9be2fd854dc1c9d513421db35e",
-    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261211/6bb1d8ffbcf63cd57cccaeaa69120347.jpg"
-  },
   "content-art/official-e829438a10700a018dd45cc7.webp": {
     "sha256": "614d10b29965bd5e9f490d43ccc30b89a1daee12ae251a31cf5bc66857e21457",
     "url": "https://webusstatic.yo-star.com/uy0news/ae/d524eeed7d6acd3a160c275aa1de850d.png"
@@ -1914,10 +1898,6 @@
   "content-art/official-f16d70178618cc7d5f059504.webp": {
     "sha256": "f218a8d0953e5fb26ed44ae37b85e3da5dba0a98ef195556c503333c0dcd4649",
     "url": "https://webusstatic.yo-star.com/uy0news/ae/250f27b3c103c2eaebfd6ca6b04970d7.png"
-  },
-  "content-art/official-f3a01de6b4ca6059e2470575.webp": {
-    "sha256": "2ca0ef41906c9f314880c10dcc6767bef683c6386d67fcdeafe4c7c1649a2404",
-    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261120/8dbd6ae01877e4ee2c183a29c003bf7e.jpg"
   },
   "content-art/official-f57014fc995e1fd3c2ccd269.webp": {
     "sha256": "f256d4426460811998dd5eeb411addcf37eb45db58ef8b60f4dd1355ad790dc9",
