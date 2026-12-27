@@ -16,6 +16,9 @@ Icons, banner art, event art, and other image media used by [Arkpedia](https://g
 | `cursors/` | The site's cursors. |
 | `endfield/` | Endfield tier-list art, operator illustrations in `splash/`, tall headhunting portraits in `gacha/`, skill group icons in `skill/`, inventory images in `weapons/` and interface icons in `icon/`. |
 | `endfield/potential/` | Full operator snapshots by picture item ID, with small, uncropped previews in `thumb/`. |
+| `endfield/polls/` | Original official poll images by media ID and their 1200px WebP previews in `thumb/`. See `sources/polls-and-collaborations.json`. |
+| `endfield/previews/` | Broadcast thumbnails by YouTube video ID. Preserve the separation from `endfield/patches/` so a preview cannot unlock the version artwork in the archive. See `sources/endfield-previews.json`. |
+| `content-art/endfield-*.webp` | English news and calendar art by source URL hash. Initial provenance in `sources/endfield-notices.json`, later imports in `sources/catalogue-imports.json`. |
 | `endfield/events/` | English calendar art, Protocol Pass strips and event-specific headhunting permits. |
 | `endfield/gear/`, `endfield/materials/` | Craftable gear and operator leveling materials keyed by inventory item ID. |
 | `advertisements/` | Sponsor artwork supplied by the advertiser, one folder per sponsor, and Arkpedia's own promotional banners under `arkpedia/`. The uploaded files are kept unchanged under `originals/advertisements/`; provenance is in `sources/lootbar-advertisements.json` and `sources/arkpedia-advertisements.json`. The website shows a file only while a campaign in arkpedia-data's `sponsor-campaigns.json` names it. |
