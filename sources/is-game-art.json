@@ -260,6 +260,402 @@
         "sourceBlob": "9a8c7ed11c1bd2e74e444d7da94f1b3052b47b41"
       }
     },
+    "content-art/integrated-strategies/cg/pic_rogue_6_1.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_1.png",
+      "sourceBlob": "ff22cb46fb9836b2bb38bfb21b3cf13f39ef0541",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_1.png",
+        "sourceBlob": "ff22cb46fb9836b2bb38bfb21b3cf13f39ef0541"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_10.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_10.png",
+      "sourceBlob": "59ce62deb309d0493e58677659f6ca28e8fb8093",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_10.png",
+        "sourceBlob": "59ce62deb309d0493e58677659f6ca28e8fb8093"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_11.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_11.png",
+      "sourceBlob": "35bfa42deb2adeeac49729e23af29c3094790197",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_11.png",
+        "sourceBlob": "35bfa42deb2adeeac49729e23af29c3094790197"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_12.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_12.png",
+      "sourceBlob": "127d77cfcdfd7c497870f289d8efc8dfabbb88e5",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_12.png",
+        "sourceBlob": "127d77cfcdfd7c497870f289d8efc8dfabbb88e5"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_13.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_13.png",
+      "sourceBlob": "5617f28a9c44b89270ecc8696c6148f60404bff7",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_13.png",
+        "sourceBlob": "5617f28a9c44b89270ecc8696c6148f60404bff7"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_14.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_14.png",
+      "sourceBlob": "f70e3d71e2eccc151d0919ae875e966fa3bd1f30",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_14.png",
+        "sourceBlob": "f70e3d71e2eccc151d0919ae875e966fa3bd1f30"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_15.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_15.png",
+      "sourceBlob": "be3fb3715ef201759da3726920387b0017fda52e",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_15.png",
+        "sourceBlob": "be3fb3715ef201759da3726920387b0017fda52e"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_16.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_16.png",
+      "sourceBlob": "b16b5c030c87d9d6d503fdc61d2eb248126a3586",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_16.png",
+        "sourceBlob": "b16b5c030c87d9d6d503fdc61d2eb248126a3586"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_17.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_17.png",
+      "sourceBlob": "82dc880d80c07a6ee04cc2c7e71f54ba5c02214a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_17.png",
+        "sourceBlob": "82dc880d80c07a6ee04cc2c7e71f54ba5c02214a"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_18.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_18.png",
+      "sourceBlob": "17250bc56631c9f94bb29ca26447bb295ed866d6",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_18.png",
+        "sourceBlob": "17250bc56631c9f94bb29ca26447bb295ed866d6"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_19.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_19.png",
+      "sourceBlob": "edcf6248182f232fe9e2552a287972194d9b0e8b",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_19.png",
+        "sourceBlob": "edcf6248182f232fe9e2552a287972194d9b0e8b"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_2.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_2.png",
+      "sourceBlob": "db6c4f5a94f17333339789504e08afb0e821e0a4",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_2.png",
+        "sourceBlob": "db6c4f5a94f17333339789504e08afb0e821e0a4"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_20.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_20.png",
+      "sourceBlob": "2ef6b474502fddfc6199d4e6a03161b8f955ea08",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_20.png",
+        "sourceBlob": "2ef6b474502fddfc6199d4e6a03161b8f955ea08"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_21.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_21.png",
+      "sourceBlob": "b0b228bf90a99531cfa02fc0991b7aaabede0bf0",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_21.png",
+        "sourceBlob": "b0b228bf90a99531cfa02fc0991b7aaabede0bf0"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_22.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_22.png",
+      "sourceBlob": "7a6bd064a7780df3773713c81bc78217df474d87",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_22.png",
+        "sourceBlob": "7a6bd064a7780df3773713c81bc78217df474d87"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_23.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_23.png",
+      "sourceBlob": "1a48b1251f161aaea285ce1af1fbcb270a55df2c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_23.png",
+        "sourceBlob": "1a48b1251f161aaea285ce1af1fbcb270a55df2c"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_24.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_24.png",
+      "sourceBlob": "5e2d95b207818c07bf86cc06c154c3d637a7174c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_24.png",
+        "sourceBlob": "5e2d95b207818c07bf86cc06c154c3d637a7174c"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_25.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_25.png",
+      "sourceBlob": "9f1b8d3a57b27ef746c63fcad9d5ae11abac8395",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_25.png",
+        "sourceBlob": "9f1b8d3a57b27ef746c63fcad9d5ae11abac8395"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_27.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_27.png",
+      "sourceBlob": "38515e958f66b7cb50c5808d7ddb676a432cc0e0",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_27.png",
+        "sourceBlob": "38515e958f66b7cb50c5808d7ddb676a432cc0e0"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_28.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_28.png",
+      "sourceBlob": "c8d3c843af44de61dcc2130f506a60fb5dec5acf",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_28.png",
+        "sourceBlob": "c8d3c843af44de61dcc2130f506a60fb5dec5acf"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_29.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_29.png",
+      "sourceBlob": "3c8176798d1a39a34365ea9df0f6c09b216ed693",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_29.png",
+        "sourceBlob": "3c8176798d1a39a34365ea9df0f6c09b216ed693"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_3.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_3.png",
+      "sourceBlob": "01928da8ffed9489b38104c533d1966e5c0b1f0a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_3.png",
+        "sourceBlob": "01928da8ffed9489b38104c533d1966e5c0b1f0a"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_30.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_30.png",
+      "sourceBlob": "03776de246cfdcecf1e2deccf7580b09a242227a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_30.png",
+        "sourceBlob": "03776de246cfdcecf1e2deccf7580b09a242227a"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_31.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_31.png",
+      "sourceBlob": "761d8a0dc004a09c15f5f55ff1457bcdb582d4a3",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_31.png",
+        "sourceBlob": "761d8a0dc004a09c15f5f55ff1457bcdb582d4a3"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_32.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_32.png",
+      "sourceBlob": "0c7e04921cae581ad6b0455fbc32808c942a347d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_32.png",
+        "sourceBlob": "0c7e04921cae581ad6b0455fbc32808c942a347d"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_33.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_33.png",
+      "sourceBlob": "2e1dfb19a4441a38d14761ef82a3cf6ae585416e",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_33.png",
+        "sourceBlob": "2e1dfb19a4441a38d14761ef82a3cf6ae585416e"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_34.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_34.png",
+      "sourceBlob": "b0d645f70595fb17009a21dccb6107089f8619e9",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_34.png",
+        "sourceBlob": "b0d645f70595fb17009a21dccb6107089f8619e9"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_35.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_35.png",
+      "sourceBlob": "b88b4b80be80638e1b36d064a166374bbe2d29b8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_35.png",
+        "sourceBlob": "b88b4b80be80638e1b36d064a166374bbe2d29b8"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_36.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_36.png",
+      "sourceBlob": "39f1900efa6ce7d9f1eb2502e26437ca8db2bee6",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_36.png",
+        "sourceBlob": "39f1900efa6ce7d9f1eb2502e26437ca8db2bee6"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_37.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_37.png",
+      "sourceBlob": "5cc68271796b6ba1111b62fdcc483a439ac8e3f2",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_37.png",
+        "sourceBlob": "5cc68271796b6ba1111b62fdcc483a439ac8e3f2"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_38.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_38.png",
+      "sourceBlob": "7c0d000ce5c30ef856c8c172c4b7e28ff7265806",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_38.png",
+        "sourceBlob": "7c0d000ce5c30ef856c8c172c4b7e28ff7265806"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_39.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_39.png",
+      "sourceBlob": "4f2a84597f899f141345cf626b345466d8b8f569",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_39.png",
+        "sourceBlob": "4f2a84597f899f141345cf626b345466d8b8f569"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_4.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_4.png",
+      "sourceBlob": "a05c754614b52cce48084906c33b60367327451a",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_4.png",
+        "sourceBlob": "a05c754614b52cce48084906c33b60367327451a"
+      }
+    },
     "content-art/integrated-strategies/cg/pic_rogue_6_41.webp": {
       "sourceRegion": "en",
       "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
@@ -306,6 +702,66 @@
         "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
         "sourcePath": "assets/dyn/avg/images/pic_rogue_6_48.png",
         "sourceBlob": "4776ccb1077cda68c877e2ee39b54b88ef589864"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_5.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_5.png",
+      "sourceBlob": "ef194623456bbd02c925c5a856fbf80aa7fa46fb",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_5.png",
+        "sourceBlob": "ef194623456bbd02c925c5a856fbf80aa7fa46fb"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_6.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_6.png",
+      "sourceBlob": "56dd914af26618f513e3d8f4e9748aa698fcfb7c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_6.png",
+        "sourceBlob": "56dd914af26618f513e3d8f4e9748aa698fcfb7c"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_7.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_7.png",
+      "sourceBlob": "1c7f23b06c0d2a9b9a4daf568fd74ea6a57effc7",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_7.png",
+        "sourceBlob": "1c7f23b06c0d2a9b9a4daf568fd74ea6a57effc7"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_8.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_8.png",
+      "sourceBlob": "00814b5cf1ba59a6e5fd57b2ab78c7a72c4d4d06",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_8.png",
+        "sourceBlob": "00814b5cf1ba59a6e5fd57b2ab78c7a72c4d4d06"
+      }
+    },
+    "content-art/integrated-strategies/cg/pic_rogue_6_9.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/dyn/avg/images/pic_rogue_6_9.png",
+      "sourceBlob": "9c395dd881b01661eb6247136b9fac904ec00f15",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/dyn/avg/images/pic_rogue_6_9.png",
+        "sourceBlob": "9c395dd881b01661eb6247136b9fac904ec00f15"
       }
     },
     "content-art/integrated-strategies/choicepic/adventure.webp": {
@@ -30306,6 +30762,330 @@
         "sourceCommit": "774d93398fc56df29b4f55e406edda1a9df451e9",
         "sourcePath": "assets/dyn/ui/rogueliketopic/topics/rogue_6/misc/variation_9.png",
         "sourceBlob": "bce6f46fb7a9535cefd54711b12df94ae945182d"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_battle_boss_cadejo.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_boss_cadejo.png",
+      "sourceBlob": "c396d1f7c624676ef6e9ffd77028ca3e0a515696",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_boss_cadejo.png",
+        "sourceBlob": "c396d1f7c624676ef6e9ffd77028ca3e0a515696"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_battle_boss_shchmr.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_boss_shchmr.png",
+      "sourceBlob": "c689e775ab31fb426f654649aeadc07b23650f47",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_boss_shchmr.png",
+        "sourceBlob": "c689e775ab31fb426f654649aeadc07b23650f47"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_battle_boss_shorbb.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_boss_shorbb.png",
+      "sourceBlob": "f0e78315a18138857b0cbcc35c2a1fd7ea6e9390",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_boss_shorbb.png",
+        "sourceBlob": "f0e78315a18138857b0cbcc35c2a1fd7ea6e9390"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_battle_elite.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_elite.png",
+      "sourceBlob": "8f8e02b98596b0fc44120f66bd22457b61adcd86",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_elite.png",
+        "sourceBlob": "8f8e02b98596b0fc44120f66bd22457b61adcd86"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_battle_mid_boss_shdbjg.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_mid_boss_shdbjg.png",
+      "sourceBlob": "a59b42431cdfe0396f12b889d4ce88c89e01427c",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_mid_boss_shdbjg.png",
+        "sourceBlob": "a59b42431cdfe0396f12b889d4ce88c89e01427c"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_battle_mid_boss_shsgzd.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_mid_boss_shsgzd.png",
+      "sourceBlob": "80dbe4a259f1cdc123944619c6a26be6b4a37ff9",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_mid_boss_shsgzd.png",
+        "sourceBlob": "80dbe4a259f1cdc123944619c6a26be6b4a37ff9"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_battle_mid_boss_shwksc.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_mid_boss_shwksc.png",
+      "sourceBlob": "7372f8b27e7fe373b946dc80572a89f0dec2b166",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_mid_boss_shwksc.png",
+        "sourceBlob": "7372f8b27e7fe373b946dc80572a89f0dec2b166"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_battle_normal.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_normal.png",
+      "sourceBlob": "7aff3b5e26f3980a59e92b2ae5e347229206c33d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_normal.png",
+        "sourceBlob": "7aff3b5e26f3980a59e92b2ae5e347229206c33d"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_battle_savage.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_savage.png",
+      "sourceBlob": "de68b5bf486c0595e3b6da2e37b91e2d8f794f20",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_battle_savage.png",
+        "sourceBlob": "de68b5bf486c0595e3b6da2e37b91e2d8f794f20"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_door.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_door.png",
+      "sourceBlob": "0ada07d9e34014077168ab8bd243e0413d328d46",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_door.png",
+        "sourceBlob": "0ada07d9e34014077168ab8bd243e0413d328d46"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_duel.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_duel.png",
+      "sourceBlob": "0e8503626cda5dfe1510a1724716acddd2b1b832",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_duel.png",
+        "sourceBlob": "0e8503626cda5dfe1510a1724716acddd2b1b832"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_employ.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_employ.png",
+      "sourceBlob": "9ffcaaee89f0d3c89a0d984b8639a7d297582446",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_employ.png",
+        "sourceBlob": "9ffcaaee89f0d3c89a0d984b8639a7d297582446"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_empty.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_empty.png",
+      "sourceBlob": "1f79969aa3be57d5cbb1540933c353f73928b223",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_empty.png",
+        "sourceBlob": "1f79969aa3be57d5cbb1540933c353f73928b223"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_evacuate.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_evacuate.png",
+      "sourceBlob": "9670febb69bff8ccce53c593ff7c9004387ad6fd",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_evacuate.png",
+        "sourceBlob": "9670febb69bff8ccce53c593ff7c9004387ad6fd"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_expedition.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_expedition.png",
+      "sourceBlob": "9a0916ee567a99a7ca538806b56e25b5623b1e99",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_expedition.png",
+        "sourceBlob": "9a0916ee567a99a7ca538806b56e25b5623b1e99"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_final.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_final.png",
+      "sourceBlob": "0dfa72f5b5ddeb004665cd5685d61b38b9a7c7c7",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_final.png",
+        "sourceBlob": "0dfa72f5b5ddeb004665cd5685d61b38b9a7c7c7"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_hide_battle.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_hide_battle.png",
+      "sourceBlob": "d3c8d131ee26c8825a06837608027c676823a09f",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_hide_battle.png",
+        "sourceBlob": "d3c8d131ee26c8825a06837608027c676823a09f"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_hide_invisible.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_hide_invisible.png",
+      "sourceBlob": "46d2efa25baa3634a33de8b505d30b2f8fa1b86d",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_hide_invisible.png",
+        "sourceBlob": "46d2efa25baa3634a33de8b505d30b2f8fa1b86d"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_incident.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_incident.png",
+      "sourceBlob": "ed93d0783aebbf4fdcc9ce6e452178349bacebb6",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_incident.png",
+        "sourceBlob": "ed93d0783aebbf4fdcc9ce6e452178349bacebb6"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_light.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_light.png",
+      "sourceBlob": "4565277688084fef43800872061fe39039aed392",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_light.png",
+        "sourceBlob": "4565277688084fef43800872061fe39039aed392"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_portal.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_portal.png",
+      "sourceBlob": "6eddbca38ab423a1bb43307d6a376b0e76b835f8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_portal.png",
+        "sourceBlob": "6eddbca38ab423a1bb43307d6a376b0e76b835f8"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_rest.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_rest.png",
+      "sourceBlob": "4831847cd29fb8d7ffdf0c49986c479daf6e8dd3",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_rest.png",
+        "sourceBlob": "4831847cd29fb8d7ffdf0c49986c479daf6e8dd3"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_sacrifice.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_sacrifice.png",
+      "sourceBlob": "2861e886c8853b043b3c1785def2b39b237d8434",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_sacrifice.png",
+        "sourceBlob": "2861e886c8853b043b3c1785def2b39b237d8434"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_scrap_shop.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_scrap_shop.png",
+      "sourceBlob": "111b06d7867a9e82abb9e222a74f7ce45eb90dac",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_scrap_shop.png",
+        "sourceBlob": "111b06d7867a9e82abb9e222a74f7ce45eb90dac"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_shop.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_shop.png",
+      "sourceBlob": "b856e532a5e2a071eb8c154382c8b0e1f08d38d8",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_shop.png",
+        "sourceBlob": "b856e532a5e2a071eb8c154382c8b0e1f08d38d8"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_story.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_story.png",
+      "sourceBlob": "75898e6c3df2d6da89e6904ef6a1863c84ef0437",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_story.png",
+        "sourceBlob": "75898e6c3df2d6da89e6904ef6a1863c84ef0437"
+      }
+    },
+    "content-art/integrated-strategies/topics/rogue_6/zone/nodetypeicons/icon_wish.webp": {
+      "sourceRegion": "en",
+      "sourceCommit": "06f52e6466fe885d03abe99f47d38b3937191fc3",
+      "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_wish.png",
+      "sourceBlob": "e7f202f319b107e3e0ad523e296554b38c8f0f59",
+      "originalCN": {
+        "sourceRegion": "cn",
+        "sourceCommit": "727b9742c9f09db96e5365edfda5188752a8ab5e",
+        "sourcePath": "assets/assets/torappu/arts/ui/roguelike/topics/rogue_6/zone/nodetypeicons/icon_wish.png",
+        "sourceBlob": "e7f202f319b107e3e0ad523e296554b38c8f0f59"
       }
     },
     "content-art/integrated-strategies/topics/rogue_6_update/endingstats/rogue_6_complete_icon_1a.webp": {
