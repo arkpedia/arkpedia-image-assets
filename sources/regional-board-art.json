@@ -249,6 +249,16 @@
       "bytes": 2575737
     }
   },
+  "regional-board-art/jp/b513191abd20c9022c443587bbaeb0e9f43a75ce.webp": {
+    "server": "jp",
+    "subject": "Kernel #68 (Global)",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261224/93024b330e03efe57dc5cc52e263c4e4.png",
+    "sha1": "b513191abd20c9022c443587bbaeb0e9f43a75ce",
+    "downloaded": {
+      "sha1": "afe7c92c33d9826bff95cd0e1803d4c633efeb9e",
+      "bytes": 1676110
+    }
+  },
   "regional-board-art/jp/bc64678790782bef04b5ae72ca0c5883fab0d8e7.webp": {
     "server": "jp",
     "subject": "Standard Pool #182 (Global)",
