@@ -1,0 +1,5691 @@
+{
+  "description": "Location review for the 97 story miniatures in the local Terra atlas. Coordinates are art placement decisions and offsets for legibility. They do not assert canonical coordinates, chronology or story links.",
+  "coordinates": "Each pair is [x, y]. Logical origins use east right, north up. Previous refers to V20 and current to V50. The previous support was one terrain hex. The current origin is the centroid of the listed rows of whole cells. On large sites the two end rows shift in opposite directions to fit the lattice. The V50 projected center turns the ground plane by −8 degrees about [600, 380], with a 0.75 north–south projection factor, before applying elevation and miniature geometry. Scale is the authored scale multiplied by render.mapScale and any site-specific mapFit for the atlas. A moved flag denotes a changed projected center. The region is the illustrative territory under each scene. Unassigned corridors, open sea and icefields have no region.",
+  "evidence": "Story-reader lines are one-based in section.text at the data revision below. Summary matches are identified separately. The attached script path is the Global source for that section. Modes rely on the illustration inventory. The Chinese chapter uses its original scripts. The community map and articles provide broad corroboration. Mobile, symbolic and underground places share the surface plane with nearby narrative anchors.",
+  "classification": {
+    "named": "Story names the locality or its immediate setting. The display offset is approximate.",
+    "region": "The region is supported. A precise town or spot remains uncertain.",
+    "mobile": "The subject moves or belongs aboard a vehicle. This position illustrates one narrative stage or groups connected interiors.",
+    "symbolic": "The scene combines layers, eras or fictional spaces. Its display position is interpretive."
+  },
+  "communityMap": {
+    "source": "https://arknights.wiki.gg/wiki/Map:Terra_World_Map?oldid=783520",
+    "revision": 783520,
+    "coordinates": "Community marker x, y are source pixels. The approximate presurface correspondence is [0.435 x, 0.435 y − 400]. Article descriptions and narrative evidence can outweigh the marker. No exact match is implied."
+  },
+  "dataRevision": "54919c883fd541e2cdaa074d0132ee432538e35e",
+  "previousSourceSha256": "6137be26b3d8b16ca8bf7a0ad0b1bd00a75da6db3db782c5158dcc93b4ea723b",
+  "sourceSha256": "b8101e257aa4ee0d0297ffc7d46050ac94eb872d70d61a6e9cb54d9c43f02f8a",
+  "counts": {
+    "sites": 97,
+    "moved": 96,
+    "unchanged": 1,
+    "native": 90,
+    "mode": 6,
+    "cn": 1,
+    "withCommunityMarkers": 56,
+    "withArticles": 15,
+    "region": 22,
+    "named": 57,
+    "symbolic": 6,
+    "mobile": 12
+  },
+  "models": {
+    "sami": {
+      "story": "act15mini",
+      "title": "The Black Forest Wills A Dream",
+      "setting": "Sami sacred forest",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          315,
+          156
+        ],
+        "projectedCenter": [
+          315,
+          129
+        ],
+        "scale": 0.88375,
+        "region": "Sami",
+        "surface": "land",
+        "elevation": 24.67535537274989,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          307.5,
+          156
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          269,
+          166
+        ],
+        "scale": 0.88375,
+        "region": "Sami",
+        "surface": "land",
+        "elevation": 24.67535537274989
+      },
+      "moved": true,
+      "basis": "The sacred tree and flooded timber camp belong within Sami’s inhabited forest belt, south of the icefield.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act15mini",
+        "modelCue": "backgrounds/40_g5_samitribe.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act15mini/level_act15mini_st03.txt",
+          "section": "Shadows of Trees",
+          "term": "Sami",
+          "readerLine": 25
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "ursus": {
+      "story": "main_16",
+      "title": "Abnormal Spectrum",
+      "setting": "Bresk, far northern Ursus",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          645,
+          136.5
+        ],
+        "projectedCenter": [
+          645,
+          124.5
+        ],
+        "scale": 0.98,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 10.755458755264726,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          630,
+          146.25
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          586.5,
+          138
+        ],
+        "scale": 0.98,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 10.755458755264726
+      },
+      "moved": true,
+      "basis": "The apartment courtyard belongs to Bresk. The Romanization in the English scene slate takes precedence over the art filename.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_16",
+        "modelCue": "backgrounds/66_g1_bleskstreet.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_16-03_beg.txt",
+          "section": "16-3",
+          "term": "Bresk, Far North",
+          "readerLine": 295
+        }
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "higashi": {
+      "story": "act44side",
+      "title": "Ato",
+      "setting": "Mitsukue, Higashi",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          1012.5,
+          204.75
+        ],
+        "projectedCenter": [
+          1012.5,
+          165
+        ],
+        "scale": 0.9975,
+        "region": "Higashi",
+        "surface": "land",
+        "elevation": 38.45249343092917,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          1020,
+          204.75
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          983.5,
+          127.5
+        ],
+        "scale": 0.9975,
+        "region": "Higashi",
+        "surface": "land",
+        "elevation": 38.45249343092917
+      },
+      "moved": true,
+      "basis": "The English slate identifies Mitsukue, while Jinda is the internal filename for its streets. The urban avenue is separate from Roka.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act44side",
+        "modelCue": "backgrounds/64_g2_jindastreet_n.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act44side/level_act44side_st01.txt",
+          "section": "AT-ST-1",
+          "term": "Mitsukue",
+          "readerLine": 16
+        },
+        "communityMarkers": [
+          {
+            "label": "Mitsukue",
+            "x": 2200,
+            "y": 1400
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "kazimierz": {
+      "story": "act13side",
+      "title": "Near Light",
+      "setting": "Kawalerielki, Kazimierz",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          517.5,
+          282.75
+        ],
+        "projectedCenter": [
+          517,
+          268
+        ],
+        "scale": 1.1025,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 15.84837422624554,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          517.5,
+          273
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          498.5,
+          271.5
+        ],
+        "scale": 1.1025,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 15.84837422624554
+      },
+      "moved": true,
+      "basis": "The arena anchors the main tournament city and its surrounding vignettes.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act13side",
+        "modelCue": "backgrounds/bg_23_g01.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act13side/level_act13side_st01.txt",
+          "section": "NL-ST-1",
+          "term": "Grand Knight Territory",
+          "readerLine": 27
+        },
+        "communityMarkers": [
+          {
+            "label": "Kawalerielki",
+            "x": 1212,
+            "y": 1595
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "columbia": {
+      "story": "act28side",
+      "title": "Come Catastrophes or Wakes of Vultures",
+      "setting": "Davistown, Columbian frontier",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          277.5,
+          341.25
+        ],
+        "projectedCenter": [
+          277.5,
+          311.5
+        ],
+        "scale": 0.9625,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 28.825763405914586,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          270,
+          341.25
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          266,
+          350.5
+        ],
+        "scale": 0.9625,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 28.825763405914586
+      },
+      "moved": true,
+      "basis": "The model depicts the mining basin in the Davistown story. The precise frontier settlement location is uncertain.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act28side",
+        "modelCue": "images/42_i01.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act28side/level_act28side_01_beg.txt",
+          "section": "CV-1",
+          "term": "Davistown",
+          "readerLine": 16
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "kjerag": {
+      "story": "act14side",
+      "title": "Break the Ice",
+      "setting": "Holy mountain, Kjerag",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          450,
+          331.5
+        ],
+        "projectedCenter": [
+          450,
+          301.5
+        ],
+        "scale": 1.02375,
+        "region": "Kjerag",
+        "surface": "land",
+        "elevation": 28.663574844703817,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          450,
+          321.75
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          440.5,
+          311.5
+        ],
+        "scale": 1.02375,
+        "region": "Kjerag",
+        "surface": "land",
+        "elevation": 28.663574844703817
+      },
+      "moved": true,
+      "basis": "The mountain and temple anchor the three-clan homeland above the later train scenes.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act14side",
+        "modelCue": "backgrounds/24_g2_temple_indoor.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act14side/level_act14side_01_end.txt",
+          "section": "BI-1",
+          "term": "Kjerag",
+          "readerLine": 30
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "lungmen": {
+      "story": "main_5",
+      "title": "Necessary Solutions",
+      "setting": "Lungmen, Yan",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          780,
+          273
+        ],
+        "projectedCenter": [
+          780,
+          242
+        ],
+        "scale": 1.00625,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 26.697625339105684,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          795,
+          282.75
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          775,
+          235.5
+        ],
+        "scale": 1.00625,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 26.697625339105684
+      },
+      "moved": true,
+      "basis": "The harbor skyline anchors the western Yan city and its city-district episodes.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_5",
+        "modelCue": "backgrounds/bg_uptown_1.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_05-02_beg.txt",
+          "section": "5-2",
+          "term": "Lungmen",
+          "readerLine": 24
+        },
+        "communityMarkers": [
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "leithania": {
+      "story": "act18side",
+      "title": "Lingering Echoes",
+      "setting": "Vyseheim, Leithanien",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          630,
+          351
+        ],
+        "projectedCenter": [
+          630,
+          334.5
+        ],
+        "scale": 0.93625,
+        "region": "Leithanien",
+        "surface": "land",
+        "elevation": 15.23821754351411,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          630,
+          341.25
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          622.5,
+          325.5
+        ],
+        "scale": 0.93625,
+        "region": "Leithanien",
+        "surface": "land",
+        "elevation": 15.23821754351411
+      },
+      "moved": true,
+      "basis": "The hall and its streets belong with the musical city, separate from the Twin Spires.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act18side",
+        "modelCue": "backgrounds/28_g7_concerthall_outside.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act18side/level_act18side_st01.txt",
+          "section": "LE-ST-1",
+          "term": "Vyseheim",
+          "readerLine": 5
+        },
+        "communityMarkers": [
+          {
+            "label": "Vyseheim",
+            "x": 1431,
+            "y": 1750
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "sui": {
+      "story": "act23side",
+      "title": "Where Vernal Winds Will Never Blow",
+      "setting": "Yumen, northern Yan frontier",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          937.5,
+          243.75
+        ],
+        "projectedCenter": [
+          937.5,
+          211
+        ],
+        "scale": 1.05875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 33.190225253145854,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          937.5,
+          234
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          907,
+          172
+        ],
+        "scale": 1.05875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 33.190225253145854
+      },
+      "moved": true,
+      "basis": "The frontier tower is the northern anchor of the Yan city group, above Dahuang.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act23side",
+        "modelCue": "backgrounds/35_g3_yumenobservationtower_d.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act23side/level_act23side_st01.txt",
+          "section": "WB-ST-1",
+          "term": "Yumen",
+          "readerLine": 17
+        },
+        "communityMarkers": [
+          {
+            "label": "Yumen",
+            "x": 2268,
+            "y": 1420
+          }
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Yumen"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "bolivar": {
+      "story": "act12side",
+      "title": "Dossoles Holiday",
+      "setting": "Dossoles, Bolívar",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          210,
+          292.5
+        ],
+        "projectedCenter": [
+          210,
+          283.5
+        ],
+        "scale": 0.945,
+        "region": "Bolívar",
+        "surface": "land",
+        "elevation": 11.01286994259408,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          210,
+          282.75
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          195.5,
+          319.5
+        ],
+        "scale": 0.945,
+        "region": "Bolívar",
+        "surface": "land",
+        "elevation": 11.01286994259408
+      },
+      "moved": true,
+      "basis": "The race is on Dossoles’ artificial bay. A position inland can represent this setting.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act12side",
+        "modelCue": "images/20_i01.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act12side/level_act12side_st01.txt",
+          "section": "DH-ST-1",
+          "term": "Dossoles",
+          "readerLine": 39
+        },
+        "communityMarkers": [
+          {
+            "label": "Dossoles",
+            "x": 530,
+            "y": 1543
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "victoria": {
+      "story": "main_10",
+      "title": "Shatterpoint",
+      "setting": "Londinium, Victoria",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          525,
+          429
+        ],
+        "projectedCenter": [
+          525,
+          412
+        ],
+        "scale": 1.05875,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 17,
+        "radius": 18
+      },
+      "current": {
+        "origin": [
+          540,
+          438.75
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          551.5,
+          431.5
+        ],
+        "scale": 1.05875,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 17
+      },
+      "moved": true,
+      "basis": "The industrial district anchors the capital cluster. Districts and palace scenes fan out nearby.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_10",
+        "modelCue": "backgrounds/27_g9_lightinduarea_street_d.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_10-04_beg.txt",
+          "section": "10-5",
+          "term": "Londinium",
+          "readerLine": 3
+        },
+        "communityMarkers": [
+          {
+            "label": "Londinium",
+            "x": 1232,
+            "y": 1914
+          }
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Londinium"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "siracusa": {
+      "story": "act21side",
+      "title": "IL Siracusano",
+      "setting": "Old Volsinii, Siracusa",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          712.5,
+          360.75
+        ],
+        "projectedCenter": [
+          712.5,
+          350
+        ],
+        "scale": 1.015,
+        "region": "Siracusa",
+        "surface": "land",
+        "elevation": 10.7568548116883,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          720,
+          360.75
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          715.5,
+          342.5
+        ],
+        "scale": 1.015,
+        "region": "Siracusa",
+        "surface": "land",
+        "elevation": 10.7568548116883
+      },
+      "moved": true,
+      "basis": "The loggia and canals represent old Volsinii, sharing the region with the newer settlement.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act21side",
+        "modelCue": "backgrounds/33_g1_srcstreet.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act21side/level_act21side_st01.txt",
+          "section": "IS-ST-1",
+          "term": "Volsinii",
+          "readerLine": 139
+        },
+        "communityMarkers": [
+          {
+            "label": "Volsinii",
+            "x": 1636,
+            "y": 1750
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "laterano": {
+      "story": "act16side",
+      "title": "Guide Ahead",
+      "setting": "Basilica, Laterano",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          660,
+          468
+        ],
+        "projectedCenter": [
+          660,
+          445
+        ],
+        "scale": 0.98875,
+        "region": "Laterano",
+        "surface": "land",
+        "elevation": 20.182542717650335,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          667.5,
+          468
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          683,
+          441.5
+        ],
+        "scale": 0.9492,
+        "region": "Laterano",
+        "surface": "land",
+        "elevation": 20.182542717650335
+      },
+      "moved": true,
+      "basis": "The cathedral anchors the city-state and remains distinct from the nearby Shrine of Nurtury.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act16side",
+        "modelCue": "backgrounds/26_g1_laterano_cathedralfront.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act16side/level_act16side_st01.txt",
+          "section": "GA-ST-1",
+          "term": "Laterano",
+          "readerLine": 28
+        }
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "rim-billiton": {
+      "story": "act16mini",
+      "title": "To the Grinning Valley",
+      "setting": "Grinning Valley, Rim Billiton",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          817.5,
+          477.75
+        ],
+        "projectedCenter": [
+          817.5,
+          461
+        ],
+        "scale": 1.00625,
+        "region": "Rim Billiton",
+        "surface": "land",
+        "elevation": 15.834608726004717,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          832.5,
+          487.5
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          850,
+          444
+        ],
+        "scale": 1.00625,
+        "region": "Rim Billiton",
+        "surface": "land",
+        "elevation": 15.834608726004717
+      },
+      "moved": true,
+      "basis": "The mining town represents one stop on the truck route through Rim Billiton.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act16mini",
+        "modelCue": "backgrounds/46_g3_rmbttown.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act16mini/level_act16mini_st01.txt",
+          "section": "Boiling Point",
+          "term": "Grinning Valley",
+          "readerLine": 371
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "siesta": {
+      "story": "act3d0",
+      "title": "Heart of Surging Flame",
+      "setting": "Original Siesta, volcano and festival site",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          457.5,
+          497.25
+        ],
+        "projectedCenter": [
+          458,
+          490.5
+        ],
+        "scale": 1.0325,
+        "region": "Siesta",
+        "surface": "land",
+        "elevation": 11.104500017350006,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          457.5,
+          507
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          482.5,
+          516.5
+        ],
+        "scale": 1.0325,
+        "region": "Siesta",
+        "surface": "land",
+        "elevation": 11.104500017350006
+      },
+      "moved": true,
+      "basis": "The volcanic coast anchors the old city and its festival before relocation.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act3d0",
+        "modelCue": "images/bg_island.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act3d0/level_act3d0_st01.txt",
+          "section": "OF-ST1",
+          "term": "Siesta",
+          "readerLine": 17
+        },
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Siesta"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "sargon": {
+      "story": "act35side",
+      "title": "Adventure That Cannot Wait for the Sun",
+      "setting": "Menat-Ha’mait, Sargon",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          315,
+          546
+        ],
+        "projectedCenter": [
+          315,
+          510.5
+        ],
+        "scale": 0.98,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 33.303877875920534,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          315,
+          536.25
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          347,
+          533.5
+        ],
+        "scale": 0.98,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 33.303877875920534
+      },
+      "moved": true,
+      "basis": "The temple gate and canal are the city’s defining features.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act35side",
+        "modelCue": "backgrounds/53_g3_menatmainstreet_river.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act35side/level_act35side_st01.txt",
+          "section": "AS-ST-1",
+          "term": "Menat-Ha",
+          "readerLine": 25
+        },
+        "communityMarkers": [
+          {
+            "label": "Menat-Ha'mait",
+            "x": 750,
+            "y": 2100
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "temple": {
+      "story": "act12d0",
+      "title": "The Great Chief Returns",
+      "setting": "Acahualla, Sargon",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          397.5,
+          555.75
+        ],
+        "projectedCenter": [
+          397.5,
+          532
+        ],
+        "scale": 0.91,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 28.010563550116558,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          382.5,
+          565.5
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          419,
+          565.5
+        ],
+        "scale": 0.91,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 28.010563550116558
+      },
+      "moved": true,
+      "basis": "The temple stage belongs in the southern rainforest. Zeruertza is shown beside it to represent depth.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act12d0",
+        "modelCue": "backgrounds/bg_temple_1.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act12d0/level_act12d0_02_beg.txt",
+          "section": "RI-2",
+          "term": "Acahualla",
+          "readerLine": 27
+        },
+        "communityMarkers": [
+          {
+            "label": "Acahualla",
+            "x": 988,
+            "y": 2100
+          }
+        ]
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "iberia": {
+      "story": "act39side",
+      "title": "Exodus from the Pale Sea",
+      "setting": "Iberian Salt Flat",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          630,
+          585
+        ],
+        "projectedCenter": [
+          630,
+          574.5
+        ],
+        "scale": 1.12,
+        "region": "Iberia",
+        "surface": "land",
+        "elevation": 10.7723571066781,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          637.5,
+          585
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          675,
+          573
+        ],
+        "scale": 1.12,
+        "region": "Iberia",
+        "surface": "land",
+        "elevation": 10.7723571066781
+      },
+      "moved": true,
+      "basis": "The sailboat crosses the Salt Flat in Iberia, a separate location from the flagship offshore.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act39side",
+        "modelCue": "backgrounds/57_g9_community_d.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act39side/level_act39side_st01.txt",
+          "section": "EP-ST-1",
+          "term": "Salt Flat",
+          "readerLine": 62
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "aegir": {
+      "story": "act34side",
+      "title": "Path of Life",
+      "setting": "Milliarium, Ægir",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          660,
+          780
+        ],
+        "projectedCenter": [
+          660,
+          780
+        ],
+        "scale": 1.0675,
+        "region": null,
+        "surface": "sea",
+        "elevation": 0,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          667.5,
+          780
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          741,
+          773.5
+        ],
+        "scale": 1.0675,
+        "region": null,
+        "surface": "sea",
+        "elevation": 0
+      },
+      "moved": true,
+      "basis": "The underwater city is placed in the sea south of Iberia. The exact depth has no flat projection.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act34side",
+        "modelCue": "backgrounds/51_g4_aegirstreet_1.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act34side/level_act34side_01_beg.txt",
+          "section": "BP-1",
+          "term": "Milliarium",
+          "readerLine": 44
+        },
+        "communityMarkers": [
+          {
+            "label": "Milliarium",
+            "x": 1520,
+            "y": 2660
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "chernobog": {
+      "story": "main_0",
+      "title": "Evil Time Part 1",
+      "setting": "Chernobog, southeastern Ursus",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          727.5,
+          204.75
+        ],
+        "projectedCenter": [
+          728,
+          187.5
+        ],
+        "scale": 1.0675,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 13.22653750561949,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          727.5,
+          195
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          692,
+          170.5
+        ],
+        "scale": 1.0675,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 13.22653750561949
+      },
+      "moved": true,
+      "basis": "The disaster site sits on the Ursus side of the approach to Lungmen, separate from its mobile core.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_0",
+        "modelCue": "backgrounds/bg_cher_1.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_00-01_beg.txt",
+          "section": "0-1",
+          "term": "Chernobog",
+          "readerLine": 20
+        },
+        "communityMarkers": [
+          {
+            "label": "Chernobog",
+            "x": 1721,
+            "y": 1481
+          }
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Chernobog"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "rhine-lab": {
+      "story": "act25side",
+      "title": "Lone Trail",
+      "setting": "Trimounts, Columbia",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          330,
+          292.5
+        ],
+        "projectedCenter": [
+          330,
+          274
+        ],
+        "scale": 1.02375,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 15.448421845420853,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          330,
+          282.75
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          314.5,
+          297.5
+        ],
+        "scale": 1.02375,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 15.448421845420853
+      },
+      "moved": true,
+      "basis": "The skyline marks the city of the launch. The experimental test site is nearby.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act25side",
+        "modelCue": "backgrounds/29_g6_mainstreet.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act25side/level_act25side_st01.txt",
+          "section": "CW-ST-1",
+          "term": "Trimounts",
+          "readerLine": 85
+        },
+        "communityMarkers": [
+          {
+            "label": "Trimounts",
+            "x": 800,
+            "y": 1598
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "minos": {
+      "story": "act48side",
+      "title": "Medjehtiqedti Bound",
+      "setting": "Delphi Canal, Athenius, Minos",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          390,
+          429
+        ],
+        "projectedCenter": [
+          390,
+          431
+        ],
+        "scale": 0.98875,
+        "region": "Minos",
+        "surface": "canal",
+        "elevation": 2.5,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          367.5,
+          429
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          379,
+          457.5
+        ],
+        "scale": 0.98875,
+        "region": "Minos",
+        "surface": "canal",
+        "elevation": 2.5
+      },
+      "moved": true,
+      "basis": "The quay is a canal scene, so the miniature belongs inside the Minoan settlement rather than offshore.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act48side",
+        "modelCue": "backgrounds/69_g1_rivercrossing.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act48side/level_act48side_st01.txt",
+          "section": "ME-ST-1",
+          "term": "Athenius",
+          "readerLine": 17
+        }
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "kazdel": {
+      "story": "act17mini",
+      "title": "A Kazdelian Rescue",
+      "setting": "Kazdel square",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          802.5,
+          321.75
+        ],
+        "projectedCenter": [
+          802.5,
+          318
+        ],
+        "scale": 0.9975,
+        "region": "Kazdel",
+        "surface": "land",
+        "elevation": 5.136814145019798,
+        "radius": 19.5
+      },
+      "current": {
+        "origin": [
+          802.5,
+          331.5
+        ],
+        "rows": [
+          3,
+          5,
+          6,
+          5,
+          3
+        ],
+        "projectedCenter": [
+          791.5,
+          311.5
+        ],
+        "scale": 0.9975,
+        "region": "Kazdel",
+        "surface": "land",
+        "elevation": 5.136814145019798
+      },
+      "moved": true,
+      "basis": "The open furnace and square serve as the hub for Kazdel stories from several periods.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act17mini",
+        "modelCue": "backgrounds/52_mini01_katzdalesquare_d.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act17mini/level_act17mini_st01.txt",
+          "section": "Falling Like Fireworks",
+          "term": "Kazdel",
+          "readerLine": 11
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "who-is-real": {
+      "story": "act16d5",
+      "title": "Who Is Real",
+      "setting": "Mount Hui-ch’i and the painted world, Yan",
+      "classification": "symbolic",
+      "previous": {
+        "terrainHex": [
+          922.5,
+          341.25
+        ],
+        "projectedCenter": [
+          923,
+          319.5
+        ],
+        "scale": 0.49,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 19.275098658810748,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          937.5,
+          341.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          927,
+          289.5
+        ],
+        "scale": 0.49,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 19.275098658810748
+      },
+      "moved": true,
+      "basis": "The landscape is contained within a painting. Place it with Yan’s mountain stories and avoid a claim of a real painted settlement.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act16d5",
+        "modelCue": "backgrounds/bg_landscape.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act16d5/level_act16d5_01_beg.txt",
+          "section": "WR-1",
+          "term": "Mount Hui",
+          "readerLine": 135
+        }
+      },
+      "suggestion": "Describe this as a story setting and avoid claiming a fixed place on Terra."
+    },
+    "under-tides": {
+      "story": "act18d3",
+      "title": "Under Tides",
+      "setting": "Sal Viento, eastern Iberian coast",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          645,
+          643.5
+        ],
+        "projectedCenter": [
+          645,
+          641
+        ],
+        "scale": 0.809375,
+        "region": "Iberia",
+        "surface": "shore",
+        "elevation": 0.18,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          645,
+          643.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          693.5,
+          635.5
+        ],
+        "scale": 0.809375,
+        "region": "Iberia",
+        "surface": "shore",
+        "elevation": 0.18
+      },
+      "moved": true,
+      "basis": "The abandoned town sits on a coastal cliff northeast of the Gran Faro and flagship group. The community pin is less easterly than the setting description.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act18d3",
+        "modelCue": "backgrounds/bg_ibcoastd.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act18d3/level_act18d3_02_end.txt",
+          "section": "SV-2",
+          "term": "Sal Viento",
+          "readerLine": 39
+        },
+        "communityMarkers": [
+          {
+            "label": "Sal Viento",
+            "x": 1465,
+            "y": 2338
+          }
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Sal_Viento"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "stultifera-navis": {
+      "story": "act17side",
+      "title": "Stultifera Navis",
+      "setting": "Off Gran Faro, Iberia",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          600,
+          702
+        ],
+        "projectedCenter": [
+          600,
+          704
+        ],
+        "scale": 0.91,
+        "region": null,
+        "surface": "sea",
+        "elevation": 0,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          600,
+          702
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          660,
+          702
+        ],
+        "scale": 0.91,
+        "region": null,
+        "surface": "sea",
+        "elevation": 0
+      },
+      "moved": true,
+      "basis": "The ship and Eye of Iberia form a single vignette offshore. The lighthouse and ship have a shared model center.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act17side",
+        "modelCue": "backgrounds/27_g21_goldenboat_deck.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act17side/level_act17side_05_end.txt",
+          "section": "SN-5",
+          "term": "Gran Faro",
+          "readerLine": 76
+        },
+        "communityMarkers": [
+          {
+            "label": "Gran Faro",
+            "x": 1329,
+            "y": 2396
+          },
+          {
+            "label": "Stultifera Navis",
+            "x": 1396,
+            "y": 2514
+          }
+        ]
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "ideal-city": {
+      "story": "act20side",
+      "title": "Ideal City: Endless Carnival",
+      "setting": "Zeruertza, below Acahualla",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          427.5,
+          594.75
+        ],
+        "projectedCenter": [
+          427,
+          578.5
+        ],
+        "scale": 0.8225,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 19.63243747585284,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          427.5,
+          594.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          469,
+          593
+        ],
+        "scale": 0.551075,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 19.63243747585284
+      },
+      "moved": true,
+      "basis": "The underground water park sits beside the jungle temple in projection because the two levels cannot occupy one visible tile.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act20side",
+        "modelCue": "backgrounds/30_g2_fountainlake.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act20side/level_act20side_02_beg.txt",
+          "section": "IC-2",
+          "term": "Zeruertza",
+          "readerLine": 54
+        },
+        "communityMarkers": [
+          {
+            "label": "Zeruertza",
+            "x": 1005,
+            "y": 2130
+          },
+          {
+            "label": "Acahualla",
+            "x": 988,
+            "y": 2100
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "caerula-arbor": {
+      "story": "rogue_2",
+      "title": "Mizuki & Caerula Arbor",
+      "setting": "Caerula Arbor, submerged southern sea",
+      "classification": "symbolic",
+      "previous": {
+        "terrainHex": [
+          742.5,
+          750.75
+        ],
+        "projectedCenter": [
+          742.5,
+          750
+        ],
+        "scale": 0.95375,
+        "region": null,
+        "surface": "sea",
+        "elevation": 0,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          742.5,
+          750.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          810,
+          733.5
+        ],
+        "scale": 0.95375,
+        "region": null,
+        "surface": "sea",
+        "elevation": 0
+      },
+      "moved": true,
+      "basis": "This alternate-future composite combines underwater ruins and branching forms. Keep it offshore without assigning an ocean coordinate in the main timeline.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/rogue_2",
+        "modelCue": "images/pic_rogue_2_56.png",
+        "illustratedSetting": [
+          "images/pic_rogue_2_56.png",
+          "images/pic_rogue_2_28.png",
+          "images/pic_rogue_2_51.png",
+          "images/pic_rogue_2_kv1.png"
+        ]
+      },
+      "suggestion": "Describe this as a story setting and avoid claiming a fixed place on Terra."
+    },
+    "lake-silberneherze": {
+      "story": "act30side",
+      "title": "The Rides to Lake Silberneherze",
+      "setting": "Lake Silberneherze, Kjerag",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          397.5,
+          341.25
+        ],
+        "projectedCenter": [
+          397.5,
+          312.5
+        ],
+        "scale": 1.015,
+        "region": "Kjerag",
+        "surface": "land",
+        "elevation": 28.017453118339063,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          390,
+          351
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          386.5,
+          346.5
+        ],
+        "scale": 1.015,
+        "region": "Kjerag",
+        "surface": "land",
+        "elevation": 28.017453118339063
+      },
+      "moved": true,
+      "basis": "The lake, monument and train share the Kjerag mountain basin.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act30side",
+        "modelCue": "backgrounds/45_g9_underkjerastastue.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act30side/level_act30side_st01.txt",
+          "section": "RS-ST-1",
+          "term": "Silberneherze",
+          "readerLine": 98
+        }
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "karlan-pass": {
+      "story": "act46side",
+      "title": "Retracing Our Steps",
+      "setting": "Karlan rail route, Kjerag",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          472.5,
+          360.75
+        ],
+        "projectedCenter": [
+          472.5,
+          347.5
+        ],
+        "scale": 0.825125,
+        "region": "Kjerag",
+        "surface": "land",
+        "elevation": 14.783597520531202,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          457.5,
+          360.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          455.5,
+          364.5
+        ],
+        "scale": 0.825125,
+        "region": "Kjerag",
+        "surface": "land",
+        "elevation": 14.783597520531202
+      },
+      "moved": true,
+      "basis": "The avalanche and observatory share one cutaway on the slope beside the Kjerag basin. Their separation is schematic.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act46side",
+        "modelCue": "backgrounds/67_g1_stationruins.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act46side/level_act46side_01_beg.txt",
+          "section": "OS-1",
+          "term": "Kjerag",
+          "readerLine": 8
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "wolumonde": {
+      "story": "act11d0",
+      "title": "Twilight of Wolumonde",
+      "setting": "Wolumonde, Leithanien",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          570,
+          370.5
+        ],
+        "projectedCenter": [
+          570,
+          340.5
+        ],
+        "scale": 0.95375,
+        "region": "Leithanien",
+        "surface": "land",
+        "elevation": 28.918018741707783,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          570,
+          331.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          561.5,
+          307
+        ],
+        "scale": 0.95375,
+        "region": "Leithanien",
+        "surface": "land",
+        "elevation": 28.918018741707783
+      },
+      "moved": true,
+      "basis": "The Rathaus and tower belong to the nomadic Leithanien town.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act11d0",
+        "modelCue": "backgrounds/bg_ltstreet1.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act11d0/level_act11d0_01_beg.txt",
+          "section": "TW-1",
+          "term": "Wolumonde",
+          "readerLine": 3
+        },
+        "communityMarkers": [
+          {
+            "label": "Wolumonde",
+            "x": 1465,
+            "y": 1686
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "zwillingsturme": {
+      "story": "act29side",
+      "title": "Zwillingstürme im Herbst",
+      "setting": "Zwillingstürme, Leithanien",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          622.5,
+          399.75
+        ],
+        "projectedCenter": [
+          622.5,
+          385.5
+        ],
+        "scale": 1.00625,
+        "region": "Leithanien",
+        "surface": "land",
+        "elevation": 12.665715630184081,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          652.5,
+          399.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          655.5,
+          381.5
+        ],
+        "scale": 1.00625,
+        "region": "Leithanien",
+        "surface": "land",
+        "elevation": 12.665715630184081
+      },
+      "moved": true,
+      "basis": "The pair of towers marks the capital and its central court.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act29side",
+        "modelCue": "backgrounds/44_g8_towersquare.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act29side/level_act29side_06_beg.txt",
+          "section": "ZT-6",
+          "term": "Zwillingstürme",
+          "readerLine": 136
+        },
+        "communityMarkers": [
+          {
+            "label": "Zwillingstürme",
+            "x": 1472,
+            "y": 1733
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "hortus-de-escapismo": {
+      "story": "act26side",
+      "title": "Hortus de Escapismo",
+      "setting": "Sanctilaminium Ambrosii",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          615,
+          507
+        ],
+        "projectedCenter": [
+          615.5,
+          496
+        ],
+        "scale": 0.9625,
+        "region": "Laterano",
+        "surface": "land",
+        "elevation": 10.810551492314971,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          622.5,
+          516.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          647.5,
+          504
+        ],
+        "scale": 0.9625,
+        "region": "Laterano",
+        "surface": "land",
+        "elevation": 10.810551492314971
+      },
+      "moved": true,
+      "basis": "The isolated moving monastery is placed near the Lateran region. Its route varies over time.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act26side",
+        "modelCue": "backgrounds/39_g1_monasteryentrance.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act26side/level_act26side_st01.txt",
+          "section": "HE-ST-1",
+          "term": "Ambrosii",
+          "readerLine": 347
+        },
+        "communityMarkers": [
+          {
+            "label": "Sanctilaminium Ambrosii",
+            "x": 1448,
+            "y": 2045
+          }
+        ]
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "shrine-of-nurtury": {
+      "story": "act42side",
+      "title": "The Masses' Travels",
+      "setting": "Shrine of Nurtury, Laterano",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          705,
+          507
+        ],
+        "projectedCenter": [
+          705,
+          495
+        ],
+        "scale": 0.9975,
+        "region": "Laterano",
+        "surface": "land",
+        "elevation": 10.728627697743377,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          697.5,
+          516.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          722,
+          495
+        ],
+        "scale": 0.9975,
+        "region": "Laterano",
+        "surface": "land",
+        "elevation": 10.728627697743377
+      },
+      "moved": true,
+      "basis": "The square is distinct from the Basilica and remains within its local group.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act42side",
+        "modelCue": "backgrounds/61_g1_nurserytemplesquare.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act42side/level_act42side_01_beg.txt",
+          "section": "MT-1",
+          "term": "Shrine of Nurtury",
+          "readerLine": 56
+        }
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "mansfield": {
+      "story": "act15d0",
+      "title": "Mansfield Break",
+      "setting": "Mansfield State Prison, Columbia",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          360,
+          390
+        ],
+        "projectedCenter": [
+          359.5,
+          360
+        ],
+        "scale": 0.98875,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 32.61593297449372,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          360,
+          390
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          364,
+          388
+        ],
+        "scale": 0.90965,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 32.61593297449372
+      },
+      "moved": true,
+      "basis": "A mobile prison plate cannot be assigned a permanent town coordinate. The community marker supplies a regional guide.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act15d0",
+        "modelCue": "backgrounds/bg_prison_corridor.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act15d0/level_act15d0_02_end.txt",
+          "section": "MB-2",
+          "term": "Mansfield",
+          "readerLine": 123
+        },
+        "communityMarkers": [
+          {
+            "label": "Mansfield State Prison",
+            "x": 818,
+            "y": 1688
+          }
+        ]
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "nuova-volsinii": {
+      "story": "act38side",
+      "title": "I Portatori dei Velluti",
+      "setting": "Nuova Volsinii, Siracusa",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          750,
+          409.5
+        ],
+        "projectedCenter": [
+          750,
+          384.5
+        ],
+        "scale": 0.945,
+        "region": "Siracusa",
+        "surface": "land",
+        "elevation": 24.92056628259354,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          757.5,
+          419.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          763.5,
+          379.5
+        ],
+        "scale": 0.9261,
+        "region": "Siracusa",
+        "surface": "land",
+        "elevation": 24.92056628259354
+      },
+      "moved": true,
+      "basis": "The port and wet boulevard belong alongside old Volsinii, with space for separate models.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act38side",
+        "modelCue": "backgrounds/56_g2_newvolsiniistreet_n.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act38side/level_act38side_st01.txt",
+          "section": "PV-ST-1",
+          "term": "Nuova Volsinii",
+          "readerLine": 19
+        },
+        "communityMarkers": [
+          {
+            "label": "Volsinii",
+            "x": 1636,
+            "y": 1750
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "crossing-cellar": {
+      "story": "act20mini",
+      "title": "Crossing",
+      "setting": "Concert cellar, Siracusa",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          697.5,
+          419.25
+        ],
+        "projectedCenter": [
+          697.5,
+          397.5
+        ],
+        "scale": 0.9625,
+        "region": "Siracusa",
+        "surface": "land",
+        "elevation": 22.030153766262856,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          705,
+          429
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          713,
+          398
+        ],
+        "scale": 0.9625,
+        "region": "Siracusa",
+        "surface": "land",
+        "elevation": 22.030153766262856
+      },
+      "moved": true,
+      "basis": "The Red Wine Murder supplies the concert cellar. It represents a chapter stop in the Siracusan city group.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act20mini",
+        "modelCue": "backgrounds/56_g12_saluzzowinery.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act20mini/level_act20mini_st01.txt",
+          "section": "The Red Wine Murder",
+          "term": "Siracusa",
+          "readerLine": 100
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "dahuang-weir": {
+      "story": "act31side",
+      "title": "Here A People Sows",
+      "setting": "Dahuang, northern Yan",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          982.5,
+          243.75
+        ],
+        "projectedCenter": [
+          982,
+          222.5
+        ],
+        "scale": 0.97125,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 23.988749734041676,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          990,
+          253.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          962.5,
+          195
+        ],
+        "scale": 0.97125,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 23.988749734041676
+      },
+      "moved": true,
+      "basis": "The experimental fields sit north of the other agricultural and valley scenes and south of Yumen.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act31side",
+        "modelCue": "backgrounds/47_g8_crestofweir.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act31side/level_act31side_01_beg.txt",
+          "section": "HS-1",
+          "term": "Dahuang",
+          "readerLine": 9
+        },
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Dahuang"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "shangshu-inn": {
+      "story": "act15side",
+      "title": "Invitation to Wine",
+      "setting": "Shangshu, Yan",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          877.5,
+          321.75
+        ],
+        "projectedCenter": [
+          877.5,
+          302
+        ],
+        "scale": 0.9275,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 19.09292253749709,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          885,
+          331.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          873,
+          285
+        ],
+        "scale": 0.9275,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 19.09292253749709
+      },
+      "moved": true,
+      "basis": "The riverside inn is framed by high terrain within the Shangshu region.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act15side",
+        "modelCue": "backgrounds/25_g08_pavilion.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act15side/level_act15side_02_end.txt",
+          "section": "IW-2",
+          "term": "Shangshu",
+          "readerLine": 2
+        },
+        "communityMarkers": [
+          {
+            "label": "Shangshu",
+            "x": 2096,
+            "y": 1657
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "yu-restaurant": {
+      "story": "act40side",
+      "title": "Such is the Joy of Our Reunion",
+      "setting": "Yu’s restaurant, Baizao, Yan",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          967.5,
+          302.25
+        ],
+        "projectedCenter": [
+          968,
+          279.5
+        ],
+        "scale": 0.91875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 23.887710310638226,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          967.5,
+          302.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          949.5,
+          243.5
+        ],
+        "scale": 0.91875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 23.887710310638226
+      },
+      "moved": true,
+      "basis": "The restaurant is paired with the nearby pavilion scene within the Baizao cluster.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act40side",
+        "modelCue": "backgrounds/58_g1_yusrestaurant.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act40side/level_act40side_01_beg.txt",
+          "section": "OR-1",
+          "term": "Baizao",
+          "readerLine": 40
+        },
+        "communityMarkers": [
+          {
+            "label": "Baizao",
+            "x": 2200,
+            "y": 1600
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "yishan-temple": {
+      "story": "act14mini",
+      "title": "A Death in Chunfen",
+      "setting": "Yishan Temple, Moushan Village, Yan",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          922.5,
+          282.75
+        ],
+        "projectedCenter": [
+          923,
+          271.5
+        ],
+        "scale": 0.84875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 14.890814465668655,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          922.5,
+          282.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          901.5,
+          240
+        ],
+        "scale": 0.84875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 14.890814465668655
+      },
+      "moved": true,
+      "basis": "The temple and grave belong to the village entrance in the Yan uplands.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act14mini",
+        "modelCue": "backgrounds/35_mini02_wanedtemple.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act14mini/level_act14mini_st02.txt",
+          "section": "Courtyard Valley",
+          "term": "Moushan Village",
+          "readerLine": 6
+        }
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "sky-mirror-pavilion": {
+      "story": "act49side",
+      "title": "First of A Thousand Autumns",
+      "setting": "Sky Mirror Pavilion, Baizao area",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          1012.5,
+          321.75
+        ],
+        "projectedCenter": [
+          1012.5,
+          278.5
+        ],
+        "scale": 0.8925,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 42.53300050659783,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          1020,
+          331.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          1007,
+          247
+        ],
+        "scale": 0.8925,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 42.53300050659783
+      },
+      "moved": true,
+      "basis": "The library and the older study share a composite site beside the Baizao scene.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act49side",
+        "modelCue": "backgrounds/70_g1_tjoutside.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act49side/level_act49side_01_end.txt",
+          "section": "TA-1",
+          "term": "Sky Mirror Pavilion",
+          "readerLine": 271
+        },
+        "communityMarkers": [
+          {
+            "label": "Baizao",
+            "x": 2200,
+            "y": 1600
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "mangshan-market": {
+      "story": "act19mini",
+      "title": "Fantasy in the Mirage",
+      "setting": "Mangshan Town, Yan",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          1020,
+          273
+        ],
+        "projectedCenter": [
+          1019.5,
+          236
+        ],
+        "scale": 0.91875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 38.028878408857054,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          1042.5,
+          263.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          1016.5,
+          183.5
+        ],
+        "scale": 0.91875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 38.028878408857054
+      },
+      "moved": true,
+      "basis": "The market streets sit in the Yan group south of the northern frontier.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act19mini",
+        "modelCue": "backgrounds/63_mini01_market.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act19mini/level_act19mini_st01.txt",
+          "section": "Hu Jun",
+          "term": "Mangshan Town",
+          "readerLine": 8
+        }
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "lungmen-new-year": {
+      "story": "act6d5",
+      "title": "Ancient Forge",
+      "setting": "Lungmen Park, Yan",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          870,
+          273
+        ],
+        "projectedCenter": [
+          870.5,
+          263.5
+        ],
+        "scale": 0.91875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 11.471361455706642,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          855,
+          292.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          836.5,
+          259.5
+        ],
+        "scale": 0.91875,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 11.471361455706642
+      },
+      "moved": true,
+      "basis": "The film’s New Year park is represented within the Lungmen city group.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act6d5",
+        "modelCue": "backgrounds/bg_park.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act6d5/level_act6d5_st01.txt",
+          "section": "Ancient Forge - Act I",
+          "term": "Lungmen Park",
+          "readerLine": 161
+        },
+        "communityMarkers": [
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "luo-park": {
+      "story": "act13mini",
+      "title": "It's Been A While",
+      "setting": "Luo park and bridge, Lungmen",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          855,
+          195
+        ],
+        "projectedCenter": [
+          855,
+          189
+        ],
+        "scale": 0.84,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 11.13049233079164,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          862.5,
+          185.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          824,
+          155.5
+        ],
+        "scale": 0.84,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 11.13049233079164
+      },
+      "moved": true,
+      "basis": "The original Chinese chapter combines the park with identifiable Lungmen bridge and street backgrounds. This is a single anthology stop.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act13mini",
+        "modelCue": "backgrounds/31_g1_luo_park.png",
+        "scripts": [
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/8d625456c1eaf7702d7f7bc78d7d3d85de87a3a9/zh_CN/gamedata/story/activities/act13mini/level_act13mini_st04.txt",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/8d625456c1eaf7702d7f7bc78d7d3d85de87a3a9/zh_CN/gamedata/story/activities/act13mini/level_act13mini_st01.txt",
+          "https://github.com/Kengxxiao/ArknightsGameData/blob/8d625456c1eaf7702d7f7bc78d7d3d85de87a3a9/zh_CN/gamedata/story/activities/act13mini/level_act13mini_st05.txt"
+        ],
+        "communityMarkers": [
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ]
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "sui-garden": {
+      "story": "rogue_5",
+      "title": "Sui's Garden of Grotesqueries",
+      "setting": "Sui’s garden, Yan",
+      "classification": "symbolic",
+      "previous": {
+        "terrainHex": [
+          1027.5,
+          360.75
+        ],
+        "projectedCenter": [
+          1027.5,
+          338.5
+        ],
+        "scale": 0.98,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 23.57075643801727,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          1027.5,
+          360.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          1020,
+          296.5
+        ],
+        "scale": 0.98,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 23.57075643801727
+      },
+      "moved": true,
+      "basis": "The garden is a supernatural landscape represented with the other Yan stories. Its exact position has no fixed physical meaning.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/rogue_5",
+        "modelCue": "images/pic_rogue_5_56.png",
+        "illustratedSetting": [
+          "images/pic_rogue_5_56.png",
+          "images/pic_rogue_5_11.png",
+          "images/pic_rogue_5_15.png",
+          "images/pic_rogue_5_1.png",
+          "images/pic_rogue_5_5.png",
+          "images/pic_rogue_5_21.png",
+          "images/pic_rogue_5_25.png",
+          "images/pic_rogue_5_39.png",
+          "images/pic_rogue_5_59.png",
+          "images/pic_rogue_5_kv1.png"
+        ]
+      },
+      "suggestion": "Describe this as a story setting and avoid claiming a fixed place on Terra."
+    },
+    "roka-lake": {
+      "story": "act24side",
+      "title": "A Flurry to the Flame",
+      "setting": "Roka Village, Soubo range, Higashi",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          960,
+          175.5
+        ],
+        "projectedCenter": [
+          961,
+          134
+        ],
+        "scale": 0.91,
+        "region": "Higashi",
+        "surface": "land",
+        "elevation": 42.635714368756226,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          960,
+          175.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          918.5,
+          100.5
+        ],
+        "scale": 0.91,
+        "region": "Higashi",
+        "surface": "land",
+        "elevation": 42.635714368756226
+      },
+      "moved": true,
+      "basis": "The village and autumn lake belong in the mountains. The model is now west of its former position and closer to Roka’s community pin.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act24side",
+        "modelCue": "backgrounds/36_g5_redleaflake.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act24side/level_act24side_tr01_beg.txt",
+          "section": "CF-TR-1",
+          "term": "Soubo",
+          "readerLine": 54
+        },
+        "communityMarkers": [
+          {
+            "label": "Roka",
+            "x": 2182,
+            "y": 1392
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "sauin-lungmen": {
+      "story": "act5d0",
+      "title": "Code of Brawl",
+      "setting": "Ring Expressway, Lungmen",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          870,
+          234
+        ],
+        "projectedCenter": [
+          870,
+          223
+        ],
+        "scale": 0.8925,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 10.934981120506109,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          885,
+          253.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          859,
+          216
+        ],
+        "scale": 0.8925,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 10.934981120506109
+      },
+      "moved": true,
+      "basis": "The elevated road and bar belong to the Lungmen street cluster.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act5d0",
+        "modelCue": "backgrounds/bg_bar_1.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act5d0/level_act5d0_01_beg.txt",
+          "section": "CB-1",
+          "term": "Lungmen Ring",
+          "readerLine": 3
+        },
+        "communityMarkers": [
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "catastrophe-avenue": {
+      "story": "main_1",
+      "title": "Evil Time Part 2",
+      "setting": "Evacuation avenue, Chernobog",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          712.5,
+          146.25
+        ],
+        "projectedCenter": [
+          712.5,
+          135.5
+        ],
+        "scale": 0.88375,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 10.620150653847531,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          705,
+          136.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          659,
+          120
+        ],
+        "scale": 0.88375,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 10.620150653847531
+      },
+      "moved": true,
+      "basis": "The Catastrophe strikes the city during evacuation. Keep this with the initial ruined district.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_1",
+        "modelCue": "backgrounds/bg_cher_7.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_01-07_end.txt",
+          "section": "1-7",
+          "term": "Chernobog",
+          "readerLine": 38
+        },
+        "communityMarkers": [
+          {
+            "label": "Chernobog",
+            "x": 1721,
+            "y": 1481
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "district-five": {
+      "story": "main_2",
+      "title": "Separated Hearts",
+      "setting": "District 5, Lungmen",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          817.5,
+          204.75
+        ],
+        "projectedCenter": [
+          817.5,
+          194
+        ],
+        "scale": 0.90125,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 10.684373614103606,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          802.5,
+          204.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          768,
+          178
+        ],
+        "scale": 0.8652,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 10.684373614103606
+      },
+      "moved": true,
+      "basis": "The inspection point belongs to Lungmen’s lower districts. Its previous placement overlapped the Ursus cluster.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_2",
+        "modelCue": "backgrounds/bg_lungmen_b.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_02-01_beg.txt",
+          "section": "TR-11",
+          "term": "District 5",
+          "readerLine": 29
+        },
+        "communityMarkers": [
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "abandoned-mine": {
+      "story": "main_3",
+      "title": "Stinging Shock",
+      "setting": "Abandoned mine, Lungmen outskirts",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          817.5,
+          165.75
+        ],
+        "projectedCenter": [
+          817.5,
+          151.5
+        ],
+        "scale": 0.90125,
+        "region": null,
+        "surface": "land",
+        "elevation": 15.118796117315469,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          840,
+          156
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          796,
+          121
+        ],
+        "scale": 0.90125,
+        "region": null,
+        "surface": "land",
+        "elevation": 15.118796117315469
+      },
+      "moved": true,
+      "basis": "The mine is approached from the Lungmen operation and occupies the outlying corridor between city clusters.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_3",
+        "modelCue": "backgrounds/bg_wild_m.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_03-02_end.txt",
+          "section": "3-2",
+          "term": "abandoned mine",
+          "readerLine": 24
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "extinguished-flames": {
+      "story": "main_4",
+      "title": "Burning Run",
+      "setting": "Ruined satellite city, Chernobog",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          780,
+          195
+        ],
+        "projectedCenter": [
+          780,
+          185.5
+        ],
+        "scale": 0.86625,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 10.60190275331206,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          787.5,
+          165.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          746,
+          140.5
+        ],
+        "scale": 0.86625,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 10.60190275331206
+      },
+      "moved": true,
+      "basis": "The burned and frozen neighborhood is a separate satellite of Chernobog, on the approach to Lungmen.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_4",
+        "modelCue": "backgrounds/bg_cher_3.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_04-01_end.txt",
+          "section": "4-1",
+          "term": "satellite city",
+          "readerSummary": true
+        },
+        "communityMarkers": [
+          {
+            "label": "Chernobog",
+            "x": 1721,
+            "y": 1481
+          }
+        ]
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "frost-rings": {
+      "story": "main_6",
+      "title": "Partial Necrosis",
+      "setting": "Lower levels, Lungmen",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          825,
+          253.5
+        ],
+        "projectedCenter": [
+          825,
+          239
+        ],
+        "scale": 0.8925,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 15.983458518213638,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          840,
+          234
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          810.5,
+          198
+        ],
+        "scale": 0.8925,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 15.983458518213638
+      },
+      "moved": true,
+      "basis": "The frozen cutaway represents the Lungmen operation. It moves from the Chernobog group to the southern side of Lungmen.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_6",
+        "modelCue": "backgrounds/bg_undergroud_f.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_06-01_beg.txt",
+          "section": "6-1",
+          "term": "Lungmen",
+          "readerLine": 8
+        },
+        "communityMarkers": [
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "core-city": {
+      "story": "main_7",
+      "title": "The Birth of Tragedy",
+      "setting": "Chernobog core approaching Lungmen",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          720,
+          273
+        ],
+        "projectedCenter": [
+          720,
+          260.5
+        ],
+        "scale": 0.8575,
+        "region": null,
+        "surface": "land",
+        "elevation": 14.161363050668115,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          720,
+          273
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          699,
+          250.5
+        ],
+        "scale": 0.8575,
+        "region": null,
+        "surface": "land",
+        "elevation": 14.161363050668115
+      },
+      "moved": true,
+      "basis": "The separated core moves toward Lungmen. Its displayed point marks a narrative stage in transit.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_7",
+        "modelCue": "backgrounds/bg_chercen_1.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_07-08_end.txt",
+          "section": "7-10",
+          "term": "core city",
+          "readerLine": 147
+        },
+        "communityMarkers": [
+          {
+            "label": "Chernobog",
+            "x": 1721,
+            "y": 1481
+          },
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Chernobog_Crisis"
+        ]
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "command-tower": {
+      "story": "main_8",
+      "title": "Roaring Flare",
+      "setting": "Command tower on Chernobog’s core",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          682.5,
+          243.75
+        ],
+        "projectedCenter": [
+          682.5,
+          221
+        ],
+        "scale": 0.826875,
+        "region": null,
+        "surface": "land",
+        "elevation": 23.664333270111968,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          675,
+          253.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          651,
+          226
+        ],
+        "scale": 0.826875,
+        "region": null,
+        "surface": "land",
+        "elevation": 23.664333270111968
+      },
+      "moved": true,
+      "basis": "The tower travels with the core, so it shares that group and is offset for legibility.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_8",
+        "modelCue": "backgrounds/bg_topout.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_st_08-03.txt",
+          "section": "M8-3",
+          "term": "command tower",
+          "readerLine": 82
+        },
+        "communityMarkers": [
+          {
+            "label": "Chernobog",
+            "x": 1721,
+            "y": 1481
+          },
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Chernobog_Crisis"
+        ]
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "peterheim": {
+      "story": "act10d5",
+      "title": "Children of Ursus",
+      "setting": "Peterheim Middle School, Chernobog",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          660,
+          195
+        ],
+        "projectedCenter": [
+          660,
+          185.5
+        ],
+        "scale": 0.861875,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 11.165813401120886,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          652.5,
+          204.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          619.5,
+          193.5
+        ],
+        "scale": 0.861875,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 11.165813401120886
+      },
+      "moved": true,
+      "basis": "The schoolyard belongs with the Chernobog evacuation scenes.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act10d5",
+        "modelCue": "backgrounds/bg_schoolyard.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act10d5/level_act10d5_st05.txt",
+          "section": "Talking in Riddles",
+          "term": "Peterheim",
+          "readerLine": 225
+        },
+        "communityMarkers": [
+          {
+            "label": "Chernobog",
+            "x": 1721,
+            "y": 1481
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "katorga": {
+      "story": "act51side",
+      "title": "People, A People",
+      "setting": "Katorga Raion, Deity Grypherburg, Ursus",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          562.5,
+          165.75
+        ],
+        "projectedCenter": [
+          562.5,
+          152
+        ],
+        "scale": 0.8925,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 15.223371084774044,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          562.5,
+          165.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          523,
+          160.5
+        ],
+        "scale": 0.8925,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 15.223371084774044
+      },
+      "moved": true,
+      "basis": "The factory camp represents the industrial district of the Ursus capital, apart from Chernobog.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act51side",
+        "modelCue": "backgrounds/72_g6_blockcamp.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act51side/level_act51side_02_end.txt",
+          "section": "PA-2",
+          "term": "Katorga Raion",
+          "readerLine": 195
+        },
+        "communityMarkers": [
+          {
+            "label": "Deity Grypherburg",
+            "x": 1207,
+            "y": 1422
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "qualifiers-bar": {
+      "story": "act13d5",
+      "title": "Maria Nearl",
+      "setting": "Qualifier sports bar, Kawalerielki",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          510,
+          331.5
+        ],
+        "projectedCenter": [
+          510,
+          324
+        ],
+        "scale": 0.86275,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 10.921210674034683,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          517.5,
+          321.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          507.5,
+          325.5
+        ],
+        "scale": 0.86275,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 10.921210674034683
+      },
+      "moved": true,
+      "basis": "The broadcast and local bar identify the Major in the Grand Knight Territory.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act13d5",
+        "modelCue": "backgrounds/bg_sportsbar.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act13d5/level_act13d5_st01.txt",
+          "section": "MN-ST-1",
+          "term": "Grand Knight Territory",
+          "readerLine": 4
+        },
+        "communityMarkers": [
+          {
+            "label": "Kawalerielki",
+            "x": 1212,
+            "y": 1595
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "zelgrad": {
+      "story": "main_17",
+      "title": "Critical Phase Transition",
+      "setting": "Zelgrad Institute, northern Ursus",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          645,
+          78
+        ],
+        "projectedCenter": [
+          645,
+          52
+        ],
+        "scale": 0.923125,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 28.58340410440792,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          645,
+          78
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          588.5,
+          52.5
+        ],
+        "scale": 0.923125,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 28.58340410440792
+      },
+      "moved": true,
+      "basis": "The Institute’s Lab Six is in the northern Ursus episode. Give it a separate position from the Bresk apartment scene.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_17",
+        "modelCue": "backgrounds/73_g8_reactor.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_17-14_beg.txt",
+          "section": "17-15",
+          "term": "Zelgrad",
+          "readerLine": 2
+        }
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "test-site-359": {
+      "story": "act19side",
+      "title": "Dorothy's Vision",
+      "setting": "Test Site 359, outskirts of Trimounts",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          375,
+          292.5
+        ],
+        "projectedCenter": [
+          375,
+          246
+        ],
+        "scale": 0.91,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 46.913127704560566,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          397.5,
+          282.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          381.5,
+          260
+        ],
+        "scale": 0.91,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 46.913127704560566
+      },
+      "moved": true,
+      "basis": "The outskirts slate ties the site to the Trimounts skyline. The previous point was much farther from it.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act19side",
+        "modelCue": "backgrounds/29_g1_outdoorbase.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act19side/level_act19side_st01.txt",
+          "section": "DV-ST-1",
+          "term": "Trimounts",
+          "readerLine": 18
+        },
+        "communityMarkers": [
+          {
+            "label": "Trimounts",
+            "x": 800,
+            "y": 1598
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "destroyer": {
+      "story": "act4d0",
+      "title": "Operational Intelligence",
+      "setting": "Wilderness outside Chernobog",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          757.5,
+          126.75
+        ],
+        "projectedCenter": [
+          757.5,
+          118
+        ],
+        "scale": 0.949375,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 10.952193228366013,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          757.5,
+          126.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          709,
+          105.5
+        ],
+        "scale": 0.949375,
+        "region": "Ursus",
+        "surface": "land",
+        "elevation": 10.952193228366013
+      },
+      "moved": true,
+      "basis": "The Destroyer episode’s wilderness slate places the scene outside the disaster city rather than along a different anthology route.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act4d0",
+        "modelCue": "backgrounds/bg_cher_3.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act4d0/level_act4d0_st02.txt",
+          "section": "Destroyer",
+          "term": "Chernobog",
+          "readerLine": 12
+        },
+        "communityMarkers": [
+          {
+            "label": "Chernobog",
+            "x": 1721,
+            "y": 1481
+          }
+        ]
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "pinus-sylvestris": {
+      "story": "act9mini",
+      "title": "Pinus Sylvestris",
+      "setting": "Lower district, Kawalerielki",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          465,
+          253.5
+        ],
+        "projectedCenter": [
+          465,
+          245.5
+        ],
+        "scale": 0.905625,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 10.016665002409809,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          457.5,
+          243.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          433.5,
+          254
+        ],
+        "scale": 0.905625,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 10.016665002409809
+      },
+      "moved": true,
+      "basis": "The underground passage is a second view of the capital’s tournament district.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act9mini",
+        "modelCue": "backgrounds/bg_23_g10.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act9mini/level_act9mini_st01.txt",
+          "section": "Home",
+          "term": "Grand Knight Territory",
+          "readerLine": 177
+        },
+        "communityMarkers": [
+          {
+            "label": "Kawalerielki",
+            "x": 1212,
+            "y": 1595
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "propeller-paradise": {
+      "story": "act47side",
+      "title": "Unrealized Realities",
+      "setting": "Propeller Paradise, Columbia",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          277.5,
+          263.25
+        ],
+        "projectedCenter": [
+          277,
+          254
+        ],
+        "scale": 0.875,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 10.016115486444427,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          270,
+          253.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          249.5,
+          281.5
+        ],
+        "scale": 0.875,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 10.016115486444427
+      },
+      "moved": true,
+      "basis": "The moving exhibition setting remains within Columbia without a permanent city claim.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act47side",
+        "modelCue": "backgrounds/68_g1_groundparkstreet_d.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act47side/level_act47side_st01.txt",
+          "section": "UR-ST-1",
+          "term": "Propeller Paradise",
+          "readerLine": 47
+        }
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "long-spring": {
+      "story": "act17d0",
+      "title": "Operation Originium Dust",
+      "setting": "Long Spring, Sargon",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          225,
+          526.5
+        ],
+        "projectedCenter": [
+          225.5,
+          517.5
+        ],
+        "scale": 0.945,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 10.241395425412975,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          225,
+          526.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          256,
+          557
+        ],
+        "scale": 0.945,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 10.241395425412975
+      },
+      "moved": true,
+      "basis": "The barricaded safe house is a village setting within Sargon.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act17d0",
+        "modelCue": "backgrounds/bg_safehouseoutdoord.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act17d0/level_act17d0_01_end.txt",
+          "section": "OD-1",
+          "term": "Long Spring",
+          "readerLine": 33
+        },
+        "communityMarkers": [
+          {
+            "label": "Long Spring",
+            "x": 545,
+            "y": 2100
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "todays-kitchen": {
+      "story": "act7d5",
+      "title": "Stories of Afternoon",
+      "setting": "Rhodes Island cafeteria",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          742.5,
+          516.75
+        ],
+        "projectedCenter": [
+          742.5,
+          502.5
+        ],
+        "scale": 0.91,
+        "region": "Rim Billiton",
+        "surface": "land",
+        "elevation": 15.866170535183528,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          742.5,
+          536.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          770,
+          507.5
+        ],
+        "scale": 0.91,
+        "region": "Rim Billiton",
+        "surface": "land",
+        "elevation": 15.866170535183528
+      },
+      "moved": true,
+      "basis": "Today’s Kitchen takes place aboard Rhodes Island. The cafeteria shares the displayed landship cluster, independent of the vessel’s date or route.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act7d5",
+        "modelCue": "backgrounds/bg_canteen.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act7d5/level_act7d5_st03.txt",
+          "section": "Today's Kitchen",
+          "term": "Cafeteria",
+          "readerLine": 3
+        }
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "wanderer-hamlet": {
+      "story": "act12mini",
+      "title": "An Obscure Wanderer",
+      "setting": "Southern Kazimierz countryside",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          577.5,
+          282.75
+        ],
+        "projectedCenter": [
+          577,
+          262
+        ],
+        "scale": 0.98,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 23.52419716372333,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          592.5,
+          282.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          574.5,
+          266
+        ],
+        "scale": 0.98,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 23.52419716372333
+      },
+      "moved": true,
+      "basis": "The hermit’s village is a rural setting south of the tournament city.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act12mini",
+        "modelCue": "backgrounds/31_g4_mini12_village.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act12mini/level_act12mini_st01.txt",
+          "section": "Hermit Abode",
+          "term": "Southern Kazimierz",
+          "readerLine": 8
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "reefsteep-market": {
+      "story": "act18d0",
+      "title": "A Walk in the Dust",
+      "setting": "Reefsteep Black Market, Ibut, central Sargon",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          300,
+          604.5
+        ],
+        "projectedCenter": [
+          300.5,
+          590.5
+        ],
+        "scale": 0.875,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 15.718408854847894,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          300,
+          604.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          344.5,
+          621.5
+        ],
+        "scale": 0.875,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 15.718408854847894
+      },
+      "moved": true,
+      "basis": "The market is the illustrated Sargon stop in a journey that also visits other nations.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act18d0",
+        "modelCue": "backgrounds/bg_srgmarket.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act18d0/level_act18d0_01_beg.txt",
+          "section": "WD-1",
+          "term": "Ibut",
+          "readerLine": 4
+        }
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "crisscrossing-shadows": {
+      "story": "act13d0",
+      "title": "Rewinding Breeze",
+      "setting": "Rhodes Island human resources deck",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          772.5,
+          477.75
+        ],
+        "projectedCenter": [
+          772.5,
+          469
+        ],
+        "scale": 0.9415,
+        "region": "Rim Billiton",
+        "surface": "land",
+        "elevation": 10.669103483238402,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          772.5,
+          458.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          785.5,
+          432.5
+        ],
+        "scale": 0.9415,
+        "region": "Rim Billiton",
+        "surface": "land",
+        "elevation": 10.669103483238402
+      },
+      "moved": true,
+      "basis": "Crisscrossing Shadows takes place inside Rhodes Island. The chair and stage are grouped beside the displayed vehicle.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act13d0",
+        "modelCue": "backgrounds/bg_stage.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act13d0/level_act13d0_st06.txt",
+          "section": "Crisscrossing Shadows",
+          "term": "Human Resources Department",
+          "readerLine": 77
+        }
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "dewville": {
+      "story": "1stact",
+      "title": "Grani and the Knights' Treasure",
+      "setting": "Dewville, Kazimierz",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          495,
+          214.5
+        ],
+        "projectedCenter": [
+          495,
+          205
+        ],
+        "scale": 0.91,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 10.549943318788522,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          495,
+          214.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          465.5,
+          219.5
+        ],
+        "scale": 0.91,
+        "region": "Kazimierz",
+        "surface": "land",
+        "elevation": 10.549943318788522
+      },
+      "moved": true,
+      "basis": "The village covers the mine entrance and belongs in Kazimierz beside the rural and tournament scenes.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/1stact",
+        "modelCue": "backgrounds/bg_caveentrance.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/a001/level_a001_01_beg.txt",
+          "section": "GT-1",
+          "term": "Dewville",
+          "readerLine": 71
+        },
+        "communityMarkers": [
+          {
+            "label": "Dewville",
+            "x": 1176,
+            "y": 1481
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "sand-oasis": {
+      "story": "act1sandbox",
+      "title": "Fire Within the Sand",
+      "setting": "Oasis outpost, Sargon",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          232.5,
+          594.75
+        ],
+        "projectedCenter": [
+          232,
+          585
+        ],
+        "scale": 0.875,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 11.202352662095109,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          232.5,
+          594.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          276,
+          623.5
+        ],
+        "scale": 0.875,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 11.202352662095109
+      },
+      "moved": true,
+      "basis": "The sand, fortifications and oasis form a composite Reclamation outpost in Sargon. No single town is implied.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act1sandbox",
+        "modelCue": "images/pic_sandbox_1_1.png",
+        "illustratedSetting": [
+          "images/pic_sandbox_1_1.png",
+          "images/pic_sandbox_1_2.png",
+          "images/pic_sandbox_1_3.png"
+        ]
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "no-sequel": {
+      "story": "act15d5",
+      "title": "Beyond Here",
+      "setting": "Lungmen Bridge, Yan",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          742.5,
+          243.75
+        ],
+        "projectedCenter": [
+          742.5,
+          231.5
+        ],
+        "scale": 0.686,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 19.05610964811717,
+        "radius": 11.5
+      },
+      "current": {
+        "origin": [
+          742.5,
+          243.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          716,
+          218
+        ],
+        "scale": 0.686,
+        "region": "Yan",
+        "surface": "land",
+        "elevation": 19.05610964811717
+      },
+      "moved": true,
+      "basis": "The bridge in No Sequel belongs with Lungmen itself. Its placement leaves the city center visible.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act15d5",
+        "modelCue": "backgrounds/bg_lungmenbridge.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act15d5/level_act15d5_st01.txt",
+          "section": "No Sequel",
+          "term": "Lungmen",
+          "readerLine": 86
+        },
+        "communityMarkers": [
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "forgotten-lighthouse": {
+      "story": "act7mini",
+      "title": "Preluding Lights",
+      "setting": "Deserted coastal town, north of Iberia",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          562.5,
+          575.25
+        ],
+        "projectedCenter": [
+          562.5,
+          565.5
+        ],
+        "scale": 0.875,
+        "region": "Iberia",
+        "surface": "shore",
+        "elevation": 11.105957890645413,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          562.5,
+          575.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          599,
+          569
+        ],
+        "scale": 0.875,
+        "region": "Iberia",
+        "surface": "shore",
+        "elevation": 11.105957890645413
+      },
+      "moved": true,
+      "basis": "Forgotten Lighthouse describes an abandoned town on the northern coast, a separate landmark from Gran Faro.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act7mini",
+        "modelCue": "backgrounds/bg_towerinside.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act7mini/level_act7mini_st04.txt",
+          "section": "Forgotten Lighthouse",
+          "term": "North of Iberia",
+          "readerLine": 3
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "crimson-castle": {
+      "story": "rogue_1",
+      "title": "Phantom & Crimson Solitaire",
+      "setting": "Crimson castle, Calais-Blason, Victoria",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          450,
+          409.5
+        ],
+        "projectedCenter": [
+          450,
+          396
+        ],
+        "scale": 0.84875,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 15.44799750094603,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          435,
+          429
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          445.5,
+          434
+        ],
+        "scale": 0.84875,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 15.44799750094603
+      },
+      "moved": true,
+      "basis": "The woodland castle is in former Gaulish territory within Victoria, near its western border.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/rogue_1",
+        "modelCue": "images/pic_rogue_1_2.png",
+        "illustratedSetting": [
+          "images/pic_rogue_1_2.png",
+          "images/pic_rogue_1_16.png",
+          "images/pic_rogue_1_8.png",
+          "images/pic_rogue_1_22.png",
+          "images/pic_rogue_1_25.png",
+          "images/pic_rogue_1_30.png"
+        ],
+        "communityMarkers": [
+          {
+            "label": "Calais-Blason",
+            "x": 1038,
+            "y": 1835
+          }
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Calais-Blason"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "azure-dream": {
+      "story": "act50side",
+      "title": "Thunder in the Azure Dream",
+      "setting": "Sargon to Houei threshold",
+      "classification": "symbolic",
+      "previous": {
+        "terrainHex": [
+          262.5,
+          555.75
+        ],
+        "projectedCenter": [
+          263.5,
+          545.5
+        ],
+        "scale": 0.9275,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 11.177526193013364,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          262.5,
+          555.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          298.5,
+          581
+        ],
+        "scale": 0.9275,
+        "region": "Sargon",
+        "surface": "land",
+        "elevation": 11.177526193013364
+      },
+      "moved": true,
+      "basis": "The opening sandstorm crosses into Houei. The model pairs its Sargon entry with an inverted altar from beyond the crossing.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act50side",
+        "modelCue": "backgrounds/bg_desert03_d.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act50side/level_act50side_st01.txt",
+          "section": "TD-ST-1",
+          "term": "Sargon",
+          "readerLine": 76
+        }
+      },
+      "suggestion": "Describe this as a story setting and avoid claiming a fixed place on Terra."
+    },
+    "siesta-farewell": {
+      "story": "act11mini",
+      "title": "To Be Continued",
+      "setting": "Siesta beachfront before relocation",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          472.5,
+          555.75
+        ],
+        "projectedCenter": [
+          473,
+          557
+        ],
+        "scale": 0.86625,
+        "region": "Siesta",
+        "surface": "shore",
+        "elevation": 0.09,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          472.5,
+          555.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          506.5,
+          570.5
+        ],
+        "scale": 0.86625,
+        "region": "Siesta",
+        "surface": "shore",
+        "elevation": 0.09
+      },
+      "moved": true,
+      "basis": "Harmony in Difference depicts the packing and closure of the old resort. Keep its hotel on the original peninsula.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act11mini",
+        "modelCue": "backgrounds/bg_beach_1.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act11mini/level_act11mini_st05.txt",
+          "section": "Harmony in Difference",
+          "term": "Siesta",
+          "readerLine": 30
+        },
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Siesta"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "furnaceside": {
+      "story": "rogue_4",
+      "title": "Sarkaz's Furnaceside Fables",
+      "setting": "Furnaceside fables, Kazdel",
+      "classification": "symbolic",
+      "previous": {
+        "terrainHex": [
+          847.5,
+          360.75
+        ],
+        "projectedCenter": [
+          847.5,
+          353.5
+        ],
+        "scale": 0.91,
+        "region": "Kazdel",
+        "surface": "land",
+        "elevation": 10.463421693619694,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          855,
+          370.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          851,
+          338.5
+        ],
+        "scale": 0.91,
+        "region": "Kazdel",
+        "surface": "land",
+        "elevation": 10.463421693619694
+      },
+      "moved": true,
+      "basis": "The open book and furnace tell stories of Kazdel. Their display position represents the subject of the tales.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/rogue_4",
+        "modelCue": "images/pic_rogue_4_20.png",
+        "illustratedSetting": [
+          "images/pic_rogue_4_20.png",
+          "images/pic_rogue_4_26.png",
+          "images/pic_rogue_4_44.png",
+          "images/pic_rogue_4_32.png",
+          "images/pic_rogue_4_21.png"
+        ]
+      },
+      "suggestion": "Describe this as a story setting and avoid claiming a fixed place on Terra."
+    },
+    "castle-of-dreams": {
+      "story": "act45side",
+      "title": "Somniloquium Serenum",
+      "setting": "Castle of Dreams, Victorian forest",
+      "classification": "symbolic",
+      "previous": {
+        "terrainHex": [
+          412.5,
+          399.75
+        ],
+        "projectedCenter": [
+          412.5,
+          391
+        ],
+        "scale": 0.84,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 11.235148669187538,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          405,
+          390
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          409,
+          403
+        ],
+        "scale": 0.84,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 11.235148669187538
+      },
+      "moved": true,
+      "basis": "The opening describes a forest in Victoria. That broad location anchors this dream setting away from the Columbian frontier.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act45side",
+        "modelCue": "backgrounds/65_g2_dreamcastlehall.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act45side/level_act45side_st01.txt",
+          "section": "SS-ST-1",
+          "term": "forest",
+          "readerLine": 197
+        }
+      },
+      "suggestion": "Describe this as a story setting and avoid claiming a fixed place on Terra."
+    },
+    "hillock": {
+      "story": "main_9",
+      "title": "Stormwatch",
+      "setting": "County Hillock, Victoria",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          480,
+          448.5
+        ],
+        "projectedCenter": [
+          480,
+          442
+        ],
+        "scale": 0.93625,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 8.175571660903415,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          472.5,
+          458.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          488.5,
+          466.5
+        ],
+        "scale": 0.93625,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 8.175571660903415
+      },
+      "moved": true,
+      "basis": "The county scene is southwest of the Londinium group and follows the community’s regional marker.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_9",
+        "modelCue": "backgrounds/21_g4_victoria_street_d_ruins.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_09-10_beg.txt",
+          "section": "9-12",
+          "term": "Hillock",
+          "readerLine": 72
+        },
+        "communityMarkers": [
+          {
+            "label": "County Hillock",
+            "x": 1176,
+            "y": 1954
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "galeria-krysztauowa": {
+      "story": "act32side",
+      "title": "Operation Lucent Arrowhead",
+      "setting": "Galería Krysztauowa, Dossoles",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          172.5,
+          360.75
+        ],
+        "projectedCenter": [
+          172.5,
+          350.5
+        ],
+        "scale": 0.90125,
+        "region": "Bolívar",
+        "surface": "land",
+        "elevation": 10.061143145805545,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          165,
+          351
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          164,
+          388.5
+        ],
+        "scale": 0.90125,
+        "region": "Bolívar",
+        "surface": "land",
+        "elevation": 10.061143145805545
+      },
+      "moved": true,
+      "basis": "The gallery belongs alongside the Dossoles waterfront.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act32side",
+        "modelCue": "backgrounds/48_g2_galleriessquare.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act32side/level_act32side_05_beg.txt",
+          "section": "CR-5",
+          "term": "Dossoles",
+          "readerSummary": true
+        },
+        "communityMarkers": [
+          {
+            "label": "Dossoles",
+            "x": 530,
+            "y": 1543
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "babel-council": {
+      "story": "act33side",
+      "title": "Babel",
+      "setting": "Babel council, Kazdel",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          810,
+          370.5
+        ],
+        "projectedCenter": [
+          810,
+          362
+        ],
+        "scale": 0.91,
+        "region": "Kazdel",
+        "surface": "land",
+        "elevation": 11.43183785887038,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          810,
+          390
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          810,
+          362
+        ],
+        "scale": 0.91,
+        "region": "Kazdel",
+        "surface": "land",
+        "elevation": 11.43183785887038
+      },
+      "moved": false,
+      "basis": "The council chamber is grouped with Kazdel’s political scenes across several periods.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act33side",
+        "modelCue": "backgrounds/49_g7_councilchamber.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act33side/level_act33side_01_end.txt",
+          "section": "BB-1",
+          "term": "Kazdel",
+          "readerLine": 3
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "darknights": {
+      "story": "act9d0",
+      "title": "Darknights Memoir",
+      "setting": "Battlefield in Kazdel",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          750,
+          312
+        ],
+        "projectedCenter": [
+          750,
+          305.5
+        ],
+        "scale": 0.97125,
+        "region": "Kazdel",
+        "surface": "land",
+        "elevation": 11.00871475716076,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          742.5,
+          302.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          726.5,
+          283.5
+        ],
+        "scale": 0.9324,
+        "region": "Kazdel",
+        "surface": "land",
+        "elevation": 11.00871475716076
+      },
+      "moved": true,
+      "basis": "The scorched camp is one battlefield from the Kazdel episodes. Its front line changes over time.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act9d0",
+        "modelCue": "backgrounds/bg_battlefield.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act9d0/level_act9d0_01_beg.txt",
+          "section": "DM-1",
+          "term": "Kazdel",
+          "readerLine": 66
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "highbury": {
+      "story": "main_11",
+      "title": "Return To Mist",
+      "setting": "Highbury, Londinium",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          510,
+          390
+        ],
+        "projectedCenter": [
+          510,
+          368
+        ],
+        "scale": 0.79625,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 23.6,
+        "radius": 11.8
+      },
+      "current": {
+        "origin": [
+          502.5,
+          380.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          503.5,
+          371
+        ],
+        "scale": 0.79625,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 23.6
+      },
+      "moved": true,
+      "basis": "Factory No. 11 is one of the industrial settings in the capital cluster.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_11",
+        "modelCue": "backgrounds/32_g4_ordnancefactory.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_11-03_beg.txt",
+          "section": "11-3",
+          "term": "Highbury",
+          "readerLine": 5
+        },
+        "communityMarkers": [
+          {
+            "label": "Londinium",
+            "x": 1232,
+            "y": 1914
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "blackflow-plantation": {
+      "story": "act21mini",
+      "title": "Bolívar Diagnosed",
+      "setting": "Plantation in Bolívar",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          225,
+          370.5
+        ],
+        "projectedCenter": [
+          222.5,
+          343.5
+        ],
+        "scale": 0.86625,
+        "region": "Bolívar",
+        "surface": "land",
+        "elevation": 28.073070471017218,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          217.5,
+          380.25
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          221.5,
+          395
+        ],
+        "scale": 0.86625,
+        "region": "Bolívar",
+        "surface": "land",
+        "elevation": 28.073070471017218
+      },
+      "moved": true,
+      "basis": "The plantation is a rural backdrop in the highlands of Bolívar. Its distance from the coast is approximate.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act21mini",
+        "modelCue": "backgrounds/75_mini01_plantation.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act21mini/level_act21mini_st01.txt",
+          "section": "Soil Sickness",
+          "term": "Bolívar",
+          "readerLine": 50
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "white-volcano": {
+      "story": "act27side",
+      "title": "So Long, Adele: Home Away From Home",
+      "setting": "Old Siesta, White Volcano",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          517.5,
+          516.75
+        ],
+        "projectedCenter": [
+          517,
+          506.5
+        ],
+        "scale": 0.90125,
+        "region": "Siesta",
+        "surface": "land",
+        "elevation": 10.162837923913003,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          525,
+          526.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          553,
+          524.5
+        ],
+        "scale": 0.90125,
+        "region": "Siesta",
+        "surface": "land",
+        "elevation": 10.162837923913003
+      },
+      "moved": true,
+      "basis": "The old volcanic district and diner share one model. Its position refers to the old resort even though the story also visits the relocated city.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act27side",
+        "modelCue": "backgrounds/41_g1_siestacommercialstreet_d.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act27side/level_act27side_st01.txt",
+          "section": "SL-ST-1",
+          "term": "Siesta",
+          "readerLine": 2
+        },
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Siesta"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "wrankwood-studio": {
+      "story": "act43side",
+      "title": "Act or Die",
+      "setting": "Wrankwood film studio, Columbia",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          337.5,
+          360.75
+        ],
+        "projectedCenter": [
+          337.5,
+          324.5
+        ],
+        "scale": 0.90125,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 37.06193001656243,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          337.5,
+          360.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          336.5,
+          354
+        ],
+        "scale": 0.90125,
+        "region": "Columbia",
+        "surface": "land",
+        "elevation": 37.06193001656243
+      },
+      "moved": true,
+      "basis": "Place the mobile studio at the lake stop in central Columbia, near Wrankwood’s community marker.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act43side",
+        "modelCue": "backgrounds/62_g3_filmset.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act43side/level_act43side_st01.txt",
+          "section": "AD-ST-1",
+          "term": "Wrankwood",
+          "readerLine": 48
+        },
+        "communityMarkers": [
+          {
+            "label": "Wrankwood",
+            "x": 740,
+            "y": 1660
+          }
+        ]
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "sami-trail-supper": {
+      "story": "act36side",
+      "title": "Delicious On Terra",
+      "setting": "Sami forest campsite",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          375,
+          136.5
+        ],
+        "projectedCenter": [
+          374.5,
+          105
+        ],
+        "scale": 0.91,
+        "region": "Sami",
+        "surface": "land",
+        "elevation": 33.15242117373805,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          375,
+          136.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          332,
+          132.5
+        ],
+        "scale": 0.91,
+        "region": "Sami",
+        "surface": "land",
+        "elevation": 33.15242117373805
+      },
+      "moved": true,
+      "basis": "The campfire scene is one point of the food journey. It belongs below the snowfields with Sami’s forest scenes.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act36side",
+        "modelCue": "images/54_i7.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act36side/level_act36side_04_beg.txt",
+          "section": "DT-4",
+          "term": "Sami",
+          "readerLine": 24
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "joklumarkar-gate": {
+      "story": "rogue_3",
+      "title": "Expeditioner's Joklumarkar",
+      "setting": "Stargate, Infy Icefield, Terra’s North Pole",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          397.5,
+          -9.75
+        ],
+        "projectedCenter": [
+          397,
+          -51.5
+        ],
+        "scale": 0.875,
+        "region": null,
+        "surface": "land",
+        "elevation": 41.82872531622456,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          397.5,
+          -9.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          327,
+          -25
+        ],
+        "scale": 0.875,
+        "region": null,
+        "surface": "land",
+        "elevation": 41.82872531622456
+      },
+      "moved": true,
+      "basis": "The gate is at the polar end of the icefield beyond Sami and Ursus. It is now the northernmost miniature, separated from the forest and camp by open ice.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/rogue_3",
+        "modelCue": "images/pic_rogue_3_kv1.png",
+        "illustratedSetting": [
+          "images/pic_rogue_3_kv1.png",
+          "images/pic_rogue_3_kv2.png",
+          "images/pic_rogue_3_46.png",
+          "images/pic_rogue_3_47.png",
+          "images/pic_rogue_3_12.png",
+          "images/pic_rogue_3_29.png"
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Infy_Icefield",
+          "https://arknights.wiki.gg/wiki/Expeditioner%27s_Joklumarkar/Synopsis"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "glasgow-gym": {
+      "story": "main_12",
+      "title": "All Quiet Under the Thunder",
+      "setting": "Glasgow boxing gym, Londinium",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          540,
+          390
+        ],
+        "projectedCenter": [
+          540,
+          370
+        ],
+        "scale": 0.8225,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 23.6,
+        "radius": 11.8
+      },
+      "current": {
+        "origin": [
+          555,
+          370.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          553.5,
+          358
+        ],
+        "scale": 0.8225,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 23.6
+      },
+      "moved": true,
+      "basis": "The gym and checkpoint are part of the capital’s occupied districts.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_12",
+        "modelCue": "backgrounds/37_g1_glasgowboxinggym.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_12-01_end.txt",
+          "section": "12-2",
+          "term": "Glasgow",
+          "readerLine": 54
+        },
+        "communityMarkers": [
+          {
+            "label": "Londinium",
+            "x": 1232,
+            "y": 1914
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "spine-waystation": {
+      "story": "main_13",
+      "title": "The Whirlpool that is Passion",
+      "setting": "Supply waystation near Londinium",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          615,
+          448.5
+        ],
+        "projectedCenter": [
+          615,
+          439.5
+        ],
+        "scale": 0.798,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 11.352684865370975,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          615,
+          429
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          624,
+          419.5
+        ],
+        "scale": 0.798,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 11.352684865370975
+      },
+      "moved": true,
+      "basis": "The Spine and the military supply route belong on the approach to Londinium. The scene represents a moving front.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_13",
+        "modelCue": "backgrounds/43_g4_spinestops_ex.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_13-06_beg.txt",
+          "section": "TR-24",
+          "term": "Londinium",
+          "readerLine": 18
+        },
+        "communityMarkers": [
+          {
+            "label": "Londinium",
+            "x": 1232,
+            "y": 1914
+          }
+        ]
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "the-shard": {
+      "story": "main_14",
+      "title": "Absolved Will Be the Seekers",
+      "setting": "The Shard, Londinium",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          585,
+          409.5
+        ],
+        "projectedCenter": [
+          585,
+          382.5
+        ],
+        "scale": 0.774375,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 28.758205504974285,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          585,
+          409.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          590.5,
+          386
+        ],
+        "scale": 0.774375,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 28.758205504974285
+      },
+      "moved": true,
+      "basis": "The tower is in the capital. It moves west from the Leithanien edge into the cluster of Londinium episodes.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_14",
+        "modelCue": "backgrounds/50_g2_mainbattlefield.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_st_14-01.txt",
+          "section": "14-1",
+          "term": "Shard",
+          "readerLine": 143
+        },
+        "communityMarkers": [
+          {
+            "label": "Londinium",
+            "x": 1232,
+            "y": 1914
+          }
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/The_Shard",
+          "https://arknights.wiki.gg/wiki/Londinium"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "green-spark": {
+      "story": "act10mini",
+      "title": "A Light Spark in Darkness",
+      "setting": "Green Spark, Caladon Bay",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          442.5,
+          458.25
+        ],
+        "projectedCenter": [
+          442.5,
+          449.5
+        ],
+        "scale": 0.861,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 10.536486139665499,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          420,
+          468
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          438,
+          479.5
+        ],
+        "scale": 0.861,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 10.536486139665499
+      },
+      "moved": true,
+      "basis": "The bar belongs to Caladon’s bay. Its southwest coastal offset leaves the Londinium wall available for the Gastrell.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act10mini",
+        "modelCue": "backgrounds/25_mini01_naturalspark.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act10mini/level_act10mini_st02.txt",
+          "section": "Anywhere I Wander",
+          "term": "Caladon Bay",
+          "readerLine": 53
+        },
+        "communityMarkers": [
+          {
+            "label": "Caladon",
+            "x": 1250,
+            "y": 1960
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "westhaleg": {
+      "story": "act37side",
+      "title": "Ending a Grand Overture",
+      "setting": "Palace of Westhaleg, Londinium",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          487.5,
+          419.25
+        ],
+        "projectedCenter": [
+          487.5,
+          403.5
+        ],
+        "scale": 0.77,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 17,
+        "radius": 11.8
+      },
+      "current": {
+        "origin": [
+          480,
+          409.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          486.5,
+          408.5
+        ],
+        "scale": 0.77,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 17
+      },
+      "moved": true,
+      "basis": "The palace belongs to the central capital group alongside the occupied districts.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act37side",
+        "modelCue": "backgrounds/55_g3_westlobbythroneroom.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act37side/level_act37side_01_beg.txt",
+          "section": "GO-1",
+          "term": "Westhaleg",
+          "readerLine": 98
+        },
+        "communityMarkers": [
+          {
+            "label": "Londinium",
+            "x": 1232,
+            "y": 1914
+          }
+        ],
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Londinium"
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "gastrell": {
+      "story": "act18mini",
+      "title": "See You Soon",
+      "setting": "Gastrell at the city wall, Londinium",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          577.5,
+          438.75
+        ],
+        "projectedCenter": [
+          577.5,
+          425.5
+        ],
+        "scale": 0.96075,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 15.70658799055127,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          592.5,
+          477.75
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          610.5,
+          466
+        ],
+        "scale": 0.96075,
+        "region": "Victoria",
+        "surface": "land",
+        "elevation": 15.70658799055127
+      },
+      "moved": true,
+      "basis": "Adhaint an Ghrian brings the vessel up to the wall. Display it on the city’s outer edge next to the capital cluster.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act18mini",
+        "modelCue": "backgrounds/27_g4_giantwall.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act18mini/level_act18mini_st01.txt",
+          "section": "Adhaint an Ghrian",
+          "term": "Londinium",
+          "readerLine": 13
+        },
+        "communityMarkers": [
+          {
+            "label": "Londinium",
+            "x": 1232,
+            "y": 1914
+          }
+        ]
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "gaeil": {
+      "story": "act22side",
+      "title": "What the Firelight Casts",
+      "setting": "King Gaeil’s palace ruins, Tara",
+      "classification": "region",
+      "previous": {
+        "terrainHex": [
+          570,
+          507
+        ],
+        "projectedCenter": [
+          570,
+          498.5
+        ],
+        "scale": 0.88375,
+        "region": "Tara",
+        "surface": "land",
+        "elevation": 10.184873267568946,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          570,
+          507
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          594,
+          502.5
+        ],
+        "scale": 0.88375,
+        "region": "Tara",
+        "surface": "land",
+        "elevation": 10.184873267568946
+      },
+      "moved": true,
+      "basis": "The camp and palace ruins belong in Tara in southern Victoria.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act22side",
+        "modelCue": "backgrounds/34_g9_tent.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act22side/level_act22side_05_beg.txt",
+          "section": "FC-5",
+          "term": "Gaeil",
+          "readerLine": 80
+        }
+      },
+      "suggestion": "Use the wider setting when describing this stop. A more precise pin would require stronger location evidence."
+    },
+    "na-saoirsi": {
+      "story": "act41side",
+      "title": "When Elegies Are Ashes",
+      "setting": "Na Saoirsí, Tara",
+      "classification": "named",
+      "previous": {
+        "terrainHex": [
+          532.5,
+          477.75
+        ],
+        "projectedCenter": [
+          532.5,
+          463.5
+        ],
+        "scale": 0.877625,
+        "region": "Tara",
+        "surface": "land",
+        "elevation": 15.959576486171954,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          525,
+          487.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          545.5,
+          482
+        ],
+        "scale": 0.877625,
+        "region": "Tara",
+        "surface": "land",
+        "elevation": 15.959576486171954
+      },
+      "moved": true,
+      "basis": "The Red Dragon and Samhain square belong in the Taran settlement, placed beside the other Taran scene.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act41side",
+        "modelCue": "backgrounds/59_g4_dragonsquare_n.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act41side/level_act41side_04_beg.txt",
+          "section": "EA-4",
+          "term": "Na Saoirsí",
+          "readerLine": 56
+        },
+        "communityMarkers": [
+          {
+            "label": "Na Saoirsí",
+            "x": 1170,
+            "y": 1985
+          }
+        ]
+      },
+      "suggestion": "Keep the scene near the named locality while spacing neighboring episodes apart."
+    },
+    "rhodes-landship": {
+      "story": "main_15",
+      "title": "Dissociative Recombination",
+      "setting": "Rhodes Island on the Targangils route",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          727.5,
+          477.75
+        ],
+        "projectedCenter": [
+          727,
+          463.5
+        ],
+        "scale": 0.8645,
+        "region": "Rim Billiton",
+        "surface": "land",
+        "elevation": 15.163300057843117,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          735,
+          487.5
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          753.5,
+          461
+        ],
+        "scale": 0.786695,
+        "region": "Rim Billiton",
+        "surface": "land",
+        "elevation": 15.163300057843117
+      },
+      "moved": true,
+      "basis": "The vehicle is shown on the approach to the vein. The point groups the ship and its undated interior scenes along a regional route.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/main_15",
+        "modelCue": "backgrounds/bg_0_rhodes3.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/obt/main/level_main_15-12_end.txt",
+          "section": "15-13",
+          "term": "Targangils Prime Vein",
+          "readerLine": 227
+        },
+        "articles": [
+          "https://arknights.wiki.gg/wiki/Rhodes_Island_%28landship%29",
+          "https://arknights.wiki.gg/wiki/Targangils_Prime_Vein"
+        ]
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    },
+    "vigilo-bridge": {
+      "story": "act8mini",
+      "title": "Vigilo",
+      "setting": "Rhodes Island between Lungmen and Leithanien",
+      "classification": "mobile",
+      "previous": {
+        "terrainHex": [
+          682.5,
+          302.25
+        ],
+        "projectedCenter": [
+          682.5,
+          280.5
+        ],
+        "scale": 0.8855,
+        "region": null,
+        "surface": "land",
+        "elevation": 23.46852202857326,
+        "radius": 13
+      },
+      "current": {
+        "origin": [
+          675,
+          312
+        ],
+        "rows": [
+          2,
+          3,
+          2
+        ],
+        "projectedCenter": [
+          661.5,
+          285
+        ],
+        "scale": 0.8855,
+        "region": null,
+        "surface": "land",
+        "elevation": 23.46852202857326
+      },
+      "moved": true,
+      "basis": "Memoria explicitly gives the journey’s endpoints. The stormy bridge marks one stop along that corridor, separate from the other undated interiors.",
+      "sources": {
+        "imageInventory": "story-terra-references.json#/stories/act8mini",
+        "modelCue": "backgrounds/bg_bridge.png",
+        "script": {
+          "file": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/en/gamedata/story/activities/act8mini/level_act8mini_st02.txt",
+          "section": "Memoria",
+          "term": "Lungmen to Leithanien",
+          "readerLine": 104
+        },
+        "communityMarkers": [
+          {
+            "label": "Lungmen",
+            "x": 1772,
+            "y": 1510
+          }
+        ]
+      },
+      "suggestion": "Associate this scene with the vehicle or route and avoid presenting a permanent address."
+    }
+  }
+}
