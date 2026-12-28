@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "release": "story-v60",
+  "source": {
+    "repository": "arkpedia/arkpedia-data",
+    "revision": "f84299d73f84693ffd26e4ead126b9009936f37f",
+    "en": "40b8daff438a09f3b560b807a8b1c69f16545fda",
+    "art": "c3e445e67f358120b445f98e9f59cc3ca65d0a5d"
+  },
+  "paths": "Resolve package paths relative to this manifest on the same immutable revision. Encode filenames per segment. Existing shared icons and covers use the image repository delivery map.",
+  "reader": {
+    "manifest": {
+      "path": "story-reader-manifest.json",
+      "bytes": 397676,
+      "sha256": "17ed1aef221359bf360be3a8854f40dc689bcc39980986e10593c2b7ddeba825"
+    },
+    "counts": {
+      "chapters": 471,
+      "sections": 1981,
+      "speakers": 7757,
+      "npcs": 356,
+      "portraits": 361,
+      "chronology": 18,
+      "mangaSeries": 18,
+      "mangaChapters": 86,
+      "mangaPageLinks": 3717
+    },
+    "root": "story-reader/",
+    "catalogue": [
+      "story-catalogue/story-chapters.json",
+      "story-catalogue/story-library.json",
+      "story-catalogue/story-map.json"
+    ],
+    "people": "story-reader/people.json",
+    "npcs": "story-reader/npcs.json",
+    "manga": "story-reader/manga/",
+    "portraits": "story-map/portraits/",
+    "spriteOverrides": {
+      "avg_npc_1271_1$1.png": "story-map/sprites/avg_npc_1271_1$1.png",
+      "avg_npc_1272_1$1.png": "story-map/sprites/avg_npc_1272_1$1.png",
+      "avg_npc_2046_1$1.png": "story-map/sprites/avg_npc_2046_1$1.png"
+    },
+    "episodeThumbnails": {
+      "path": "story-map/episodes/index.json",
+      "bytes": 16321,
+      "sha256": "e8ad73531805a19018fd021d8b62b987a45ce6c7012ba8a16bc6c6847d5fa8df"
+    },
+    "sceneArt": "Scene PNGs outside spriteOverrides retain their upstream AVG art revision. Manga pages retain their original links."
+  },
+  "media": {
+    "manifest": {
+      "path": "story-media-manifest.json",
+      "bytes": 787030,
+      "sha256": "be1f50b4b4cdf53c125299208de6c23804d1e873f85177be20167af530bda494"
+    },
+    "images": {
+      "path": "asset-manifest.json",
+      "bytes": 4126624,
+      "sha256": "57b170391a0377a67b3d8ed1d5cec296fe6665309fd6e19f30cfbb3cda312498"
+    }
+  },
+  "audio": {
+    "index": {
+      "path": "story-audio/index.json",
+      "bytes": 409833,
+      "sha256": "1e92217ab2ca2a9cc492c4a1fb78e9ee155e907b56b94cd80f3bf1c7f1705f1a"
+    },
+    "bgm": 464,
+    "sfx": 1531,
+    "files": 1994,
+    "lookup": "Use bgm or sfx by cue key. Intro and loop keys are separate. m_avg_decisivebattle_loop serves both lanes."
+  },
+  "terra": {
+    "root": "story-map/",
+    "overview": [
+      "story-map/terra-small.webp",
+      "story-map/terra.webp"
+    ],
+    "localSheet": "story-map/terra-local.webp",
+    "terrain": "story-map/terrain/",
+    "sites": [
+      "story-map/sites/medium/",
+      "story-map/sites/"
+    ],
+    "references": {
+      "path": "story-map/references/index.json",
+      "bytes": 56659,
+      "sha256": "5a4d955743a658c8133aeea146d315346b2eedba364b87ceb99da297d79b7682"
+    },
+    "lantern": "story-map/details/27_i31.webp",
+    "layout": {
+      "path": "sources/story-terra.json",
+      "bytes": 202432,
+      "sha256": "b8101e257aa4ee0d0297ffc7d46050ac94eb872d70d61a6e9cb54d9c43f02f8a"
+    },
+    "models": "story-map/models3d-v16/{key}.json",
+    "motion": "story-map/map-motion-v17/{key}.json",
+    "intro": [
+      "story-map/intro-v6/relief.json",
+      "story-map/intro-v6/cities.json"
+    ],
+    "geometry": "Base64-decode data, then gunzip. Verify bytes, sha256 and four-byte magic against the uncompressed result. The media manifest hashes the JSON wrapper."
+  }
+}
