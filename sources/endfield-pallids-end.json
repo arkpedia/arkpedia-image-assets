@@ -1,4 +1,13 @@
 {
+  "endfield/materials/item_expcard_stage2_low.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/item_expcard_stage2_low.d7d316.png",
+    "itemIcon": "item_expcard_stage2_low",
+    "itemRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "description": "Elementary Cognitive Carrier",
+    "sha256": "4b5e434bf49ee75d18a08a97fde2093a07f7effb1f55c9cab761dc495a64095e",
+    "processing": "cwebp -quiet -lossless -m 6."
+  },
   "endfield/patches/2.0-the-pallid-s-end.webp": {
     "source": "https://www.youtube.com/watch?v=NC2nKEKIUHE&t=195s",
     "program": "The Pallid’s End 2.0 Version Trailer (English)",
@@ -7,6 +16,23 @@
     "original": "originals/endfield/patches/2.0-the-pallid-s-end.png",
     "sha256": "06b20a55a47e8effaee7ea2f3de17a31c8a56ffdbbf6d034479435fd4bbef774",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/anniversary-sticker.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.7a69ab.jpg",
+    "assetKey": "featured.v2d0-anniversary-card.visual",
+    "original": "originals/endfield/patches/2.0/anniversary-sticker.jpg",
+    "description": "1st Anniversary Transparent Card",
+    "sha256": "52d4794e644ff64529282937d02148279d81688a6c3fb381e324f5397a955f2f",
+    "processing": "cwebp -quiet -q 94 -m 6 -crop 164 96 386 386 -resize 254 0."
+  },
+  "endfield/patches/2.0/basic-hh-permit.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/itemiconbig/item_ticketgacha_standard_single.png",
+    "itemIcon": "item_ticketgacha_standard_single",
+    "itemRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "description": "Basic HH Permit",
+    "sha256": "7043e9b3a704b8c09c8c6411a922bafc0bf90527c773109eb80d0302a4bc7432",
+    "processing": "cwebp -quiet -lossless -m 6."
   },
   "endfield/patches/2.0/benefits-overview.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -27,6 +53,23 @@
     "original": "originals/endfield/patches/2.0/blood-of-rhodes-island.png",
     "sha256": "0d5420682da54f8ae696ef67180e1cf67d636adb9f9fec452a16c949ce0f25d3",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/blood-unbound-hh-permit.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "segment": 1277,
+    "segmentOffsetSeconds": 0.0667,
+    "description": "Blood Unbound HH Permit",
+    "original": "originals/endfield/patches/2.0/benefits-overview.png",
+    "sha256": "c4344f7b24428b56c09578e4e098457750f0129794f117293f92b61013d3af5d",
+    "processing": "cwebp -quiet -lossless -m 6 -crop 310 840 122 82."
+  },
+  "endfield/patches/2.0/bunny-quintet.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/item_spaceship_exhibits_anniversary_1.6069b7.webp",
+    "description": "Bunny Quintet I",
+    "sha256": "4cd541098c565e6f5c4c65ba1c172e72432613d0799239dfd0cf2eca7baa5c9f",
+    "processing": "Original transparent WebP from the 2.0 version guide, unchanged."
   },
   "endfield/patches/2.0/carlys-trek.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -76,6 +119,15 @@
     "original": "originals/endfield/patches/2.0/early-unlock.png",
     "sha256": "389054a6cb91e9cc178678d6101f22090ba08d765184bb9349798eb145506d71",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/emergency-sanity-booster.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/item_ap_supply_lt_n.fa6745.png",
+    "itemIcon": "item_ap_supply_lt_n",
+    "itemRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "description": "Emergency Sanity Booster",
+    "sha256": "4a57902e45361ae1b673bfcc6af79dca3c53df6280818c2e2aeff44d6395fc2d",
+    "processing": "cwebp -quiet -lossless -m 6."
   },
   "endfield/patches/2.0/festive-gifts.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -127,6 +179,16 @@
     "sha256": "ffcd1d54b0bc0370ae8a9cc99a350c78e57098c6c7567ad76368d72b30aa4eec",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/id-info-update-pack.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "segment": 1274,
+    "segmentOffsetSeconds": 1.4,
+    "description": "ID Info Update Pack",
+    "original": "originals/endfield/patches/2.0/id-info-update-pack.png",
+    "sha256": "f1743ba1c7c0cdc5c0eb598284d6fa1a66f19e6787acf3dbfa03a40ef5c78fab",
+    "processing": "cwebp -quiet -q 94 -m 6 -crop 992 312 658 476 -resize 254 0."
+  },
   "endfield/patches/2.0/lone-barge.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -175,6 +237,14 @@
     "sha256": "17620fc8ca655b612bb3b6fcd197e94cafa7130ac3a34de82b0a642c48c360d4",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/operator-selector-icon.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/itemiconbig/item_case_char_selfselect_standard.png",
+    "itemIcon": "item_case_char_selfselect_standard",
+    "itemRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "description": "Designation Selection Permit",
+    "sha256": "00cdfd3250a13e5e9ff95489c0230bb4c5eef4ae1926b2bf3ad4d1128d529497",
+    "processing": "cwebp -quiet -lossless -m 6."
+  },
   "endfield/patches/2.0/operator-selector.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -184,6 +254,13 @@
     "original": "originals/endfield/patches/2.0/operator-selector.png",
     "sha256": "845bdc83e4915f9c4d33bf4f8287f76028f214a31bb4e7d799e8ec176405bc86",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/orbipom-pom-icon.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/item_skinpart_chr_9000_endmin_1001.b3b1a2.webp",
+    "description": "OrbiPom-Pom",
+    "sha256": "1e4404577f4f5d379705826470a03dcbea4be8e27be7f341eefb368bddb933b1",
+    "processing": "Original transparent WebP from the 2.0 version guide, unchanged."
   },
   "endfield/patches/2.0/orbipom-pom.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -201,6 +278,16 @@
     "description": "Oroberyl",
     "sha256": "2d6cf07174ad8a48cba8b526f1e202aeacacf3fc784eb2caf1d45c524b147cc6",
     "processing": "Original 254×254 transparent WebP from the 2.0 version guide, unchanged."
+  },
+  "endfield/patches/2.0/perlica-outfit-icon.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "segment": 1277,
+    "segmentOffsetSeconds": 0.0667,
+    "description": "Perlica, Wreath of Warmth portrait from Sunshine’s Regression",
+    "original": "originals/endfield/patches/2.0/benefits-overview.png",
+    "sha256": "c4344f7b24428b56c09578e4e098457750f0129794f117293f92b61013d3af5d",
+    "processing": "cwebp -quiet -lossless -m 6 -crop 1128 660 118 118."
   },
   "endfield/patches/2.0/permits.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -269,6 +356,15 @@
     "sha256": "28d07992de2e7a2a61e069df369ff5dba878fbfa171196eb5eb712d675d10bcc",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/sanity-usage-permit.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/item_bp_double_reward.999cea.png",
+    "itemIcon": "item_bp_double_reward",
+    "itemRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "description": "Sanity Usage Permit",
+    "sha256": "b1124013f093d15aa21df1b2e25971ae0116fa620f07134b08efb9e66a0e33c2",
+    "processing": "cwebp -quiet -lossless -m 6."
+  },
   "endfield/patches/2.0/shade-of-setting-plum.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -327,6 +423,16 @@
     "sha256": "71c0f8ad8fed7f7ca5f8268826f87b56f691498baf5e447286e8a6fbb8cf7e9e",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/sprout-the-goldtassels-hh-permit.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "segment": 1277,
+    "segmentOffsetSeconds": 0.0667,
+    "description": "Sprout the Goldtassels HH Permit",
+    "original": "originals/endfield/patches/2.0/benefits-overview.png",
+    "sha256": "c4344f7b24428b56c09578e4e098457750f0129794f117293f92b61013d3af5d",
+    "processing": "cwebp -quiet -lossless -m 6 -crop 472 840 122 82."
+  },
   "endfield/patches/2.0/starlit-campsite.webp": {
     "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
     "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.affd9d.webp",
@@ -380,6 +486,16 @@
     "original": "originals/endfield/patches/2.0/warfarin.png",
     "sha256": "e1325176a2ae11f098a627d9a8d9efe3eeb1c81de6dadffd0ed73ef1197bbe2e",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/weapon-selector-icon.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "segment": 1277,
+    "segmentOffsetSeconds": 0.0667,
+    "description": "Vetted Weapon Supply",
+    "original": "originals/endfield/patches/2.0/benefits-overview.png",
+    "sha256": "c4344f7b24428b56c09578e4e098457750f0129794f117293f92b61013d3af5d",
+    "processing": "cwebp -quiet -lossless -m 6 -crop 474 336 142 110."
   },
   "endfield/patches/2.0/weapon-selector.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
