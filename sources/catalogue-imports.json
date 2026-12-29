@@ -10731,5 +10731,10 @@
     "url": "https://web-static.hg-cdn.com/upload/image/20261229/0982080654c2729aecc5c838707d96bf.jpg",
     "sha256": "3814e6d952d7d3da5cfb26ec53d5f680a7c5cde6e99ce741b4f14c5857062952",
     "importer": "endfield-news-covers"
+  },
+  "album-covers/endfield-symphony_cover.webp": {
+    "url": "https://i.ytimg.com/vi/iklmanGzMqE/maxresdefault.jpg",
+    "sha256": "4ab4145855dc0fc218fb4621154eab1d799e5944b8062ae4f7dbdd3ad79cd7c6",
+    "importer": "endfield-album-covers"
   }
 }
