@@ -49,6 +49,16 @@
       "bytes": 1757684
     }
   },
+  "regional-board-art/jp/4034568e10cfbb0bcd544b87bab335fcada45f8d.webp": {
+    "server": "jp",
+    "subject": "Kernel #68 (Global)",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261224/d682c43b29c96f73d2ce888648b075a7.png",
+    "sha1": "4034568e10cfbb0bcd544b87bab335fcada45f8d",
+    "downloaded": {
+      "sha1": "4034568e10cfbb0bcd544b87bab335fcada45f8d",
+      "bytes": 1672259
+    }
+  },
   "regional-board-art/jp/410c92d8ba32577fc5f70fe770ee4ba56fdd3f88.webp": {
     "server": "jp",
     "subject": "[Rerun] Act or Die Rerun",
@@ -477,6 +487,16 @@
     "downloaded": {
       "sha1": "45cab51d0f62d88986ba3dad646e73a131b7d3d6",
       "bytes": 477789
+    }
+  },
+  "regional-board-art/kr/4b3cf216312725f1181de59d1c6ec7072a2ad19c.webp": {
+    "server": "kr",
+    "subject": "Kernel #68 (Global)",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261228/e7a59e344501d9c44e518ce959d621e7.png",
+    "sha1": "4b3cf216312725f1181de59d1c6ec7072a2ad19c",
+    "downloaded": {
+      "sha1": "4b3cf216312725f1181de59d1c6ec7072a2ad19c",
+      "bytes": 1817412
     }
   },
   "regional-board-art/kr/52f610c999672313da90290220bcc6369d31a959.webp": {
