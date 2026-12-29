@@ -12,6 +12,7 @@ Icons, banner art, event art, and other image media used by [Arkpedia](https://g
 | `content-art/shop-packs/` | Global store pack detail art and Originite Prime top-up cards. See `sources/shop-packs.json` for the pinned client sprites and source hashes. Names use the shared monthly pack ID, the individual gift package ID, or the base amount of Originite Prime before bonuses. |
 | `stages-images/`, `ra-map/`, `enemies-icons/`, `enemy-stat-icons/` | Stage maps and enemy artwork. |
 | `npc-icons/` | Portraits of story characters who are not playable operators, for the music pages' Browse by character: the game's NPC avatars (mapped to the mirror's `avatar/`), and faces cropped from story sprites where no avatar exists. Provenance in `sources/npc-icons.json`. |
+| `content-art/story-npcs/` | Full story illustrations keyed by NPC ID. Paganini uses separate `_A` and `_B` expressions. See `sources/story-npcs.json` for source files and hashes. |
 | `*-marks/`, `alliance-icons/`, `stronghold-*/`, `item-icons/`, `material-icons/` | Mode emblems, game-mode UI, and material icons. |
 | `profile-avatars/`, `profile-namecards/`, `profile-medals/`, `profile-portraits/`, `profile-ui/`, `profile-modules/`, `profile-skills/` | The game's player profile card, for the account page: avatars, each card theme's background and head panel (every variant), medals, operator portraits in each outfit, the card's own sprites, and the module marks and skill icons its support units show. Named by the game's ids, in lower case. |
 | `cursors/` | The site's cursors. |

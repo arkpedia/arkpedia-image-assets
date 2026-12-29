@@ -1,0 +1,211 @@
+{
+  "description": "Assembled story illustrations by NPC ID. Paganini A and B are distinct expressions. The only promotional illustration is E. E. Erikson.",
+  "encoding": "Lossless WebP, native canvas, cwebp 1.6.0 -lossless -m 5",
+  "files": {
+    "content-art/story-npcs/npc_054.webp": {
+      "npcId": "npc_054",
+      "name": "054",
+      "url": "https://torappu.prts.wiki/assets/avg/characters/avg_npc_2040_1/avg_npc_2040_1%241.png",
+      "source": "PRTS Torappu Asset Storage",
+      "sourceSha256": "c735a25ca75bc252116af3fba5f634b83fbbabf513f8c9654f50c52d9754b9ab",
+      "width": 1048,
+      "height": 1048
+    },
+    "content-art/story-npcs/npc_Ah_Gen.webp": {
+      "npcId": "npc_Ah_Gen",
+      "name": "Ah Gen",
+      "url": "https://media.prts.wiki/5/51/Avg_avg_npc_598_1-1%241.png",
+      "title": "文件:Avg avg npc 598 1-1$1.png",
+      "wikiSha1": "9e5b42abfd786776ce0f12bf9c55c38435a2855a",
+      "source": "PRTS wiki",
+      "sourceSha256": "64d36e1a6c0f0bae270e48b3d33cfb46ecb23e7abedd2b0d8274e56198815bc7",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_Andenate_Maryam.webp": {
+      "npcId": "npc_Andenate_Maryam",
+      "name": "Andenate Maryam",
+      "url": "https://media.prts.wiki/2/2e/Avg_avg_npc_2038_1-1%241.png",
+      "title": "文件:Avg avg npc 2038 1-1$1.png",
+      "wikiSha1": "665a3ddc738e896c2cd9ec197268e484d5fabda7",
+      "source": "PRTS wiki",
+      "sourceSha256": "74e762a3f1322d47ba8c033689243a31f2b550844ff666f3ba16b1da7f4097ca",
+      "width": 1485,
+      "height": 1485
+    },
+    "content-art/story-npcs/npc_Biu.webp": {
+      "npcId": "npc_Biu",
+      "name": "Biu",
+      "url": "https://media.prts.wiki/e/e0/Avg_avg_npc_604_1-1%241.png",
+      "title": "文件:Avg avg npc 604 1-1$1.png",
+      "wikiSha1": "db3987cecb47724738269f2cea04f7633923d18c",
+      "source": "PRTS wiki",
+      "sourceSha256": "e85b74041b377f189822c54b65b7d605cb05f2ce9c826ece47f2d5790642a04e",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_Destructive_Dragon_Demon.webp": {
+      "npcId": "npc_Destructive_Dragon_Demon",
+      "name": "Destructive Dragon Demon",
+      "url": "https://media.prts.wiki/3/34/Avg_avg_npc_017_1.png",
+      "title": "文件:Avg avg npc 017 1.png",
+      "wikiSha1": "a8b7323de01532cf33cdb7097a56eaa190f1128e",
+      "source": "PRTS wiki",
+      "sourceSha256": "fb8c93a5fee2d747f01bba233881e302a60368fbe86c8191bd8ce2275ed6a16f",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_E._E._Erikson.webp": {
+      "npcId": "npc_E._E._Erikson",
+      "name": "E. E. Erikson",
+      "url": "https://arknights.wiki.gg/images/E._E._Erikson.png?84e470",
+      "title": "File:E. E. Erikson.png",
+      "wikiSha1": "84e4707e0cd0c4ba630d4b6ffc45a73f5cfb528b",
+      "source": "Arknights Wiki promotional artwork",
+      "sourceSha256": "2a597ec25818bd1db7a3b5f621bb51e942f31594d160c558ab4ef03627ae180d",
+      "width": 1024,
+      "height": 1024,
+      "note": "wikiSha1 identifies the original wiki upload. sourceSha256 hashes the delivered PNG used here."
+    },
+    "content-art/story-npcs/npc_Ederson.webp": {
+      "npcId": "npc_Ederson",
+      "name": "Ederson",
+      "url": "https://torappu.prts.wiki/assets/avg/characters/avg_npc_1796_1/avg_npc_1796_1%241.png",
+      "source": "PRTS Torappu Asset Storage",
+      "sourceSha256": "16c713975d76b28e61e4d3f9e5bc97adf39f0133518bfbf95d2a03877d7f2eed",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_Elisabeth.webp": {
+      "npcId": "npc_Elisabeth",
+      "name": "Elisabeth",
+      "url": "https://media.prts.wiki/0/0e/Avg_avg_npc_1962_1-1%241.png",
+      "title": "文件:Avg avg npc 1962 1-1$1.png",
+      "wikiSha1": "faa3d1b35813348927b4d2e1a45bde8f0ae422cd",
+      "source": "PRTS wiki",
+      "sourceSha256": "956e74e26e119bf124632de1a95e44f86ea7dc4096bd124b61fc72590103d91a",
+      "width": 1280,
+      "height": 1280
+    },
+    "content-art/story-npcs/npc_Mark_Max.webp": {
+      "npcId": "npc_Mark_Max",
+      "name": "Mark Max",
+      "url": "https://torappu.prts.wiki/assets/avg/characters/avg_npc_898_1/avg_npc_898_1%241.png",
+      "source": "PRTS Torappu Asset Storage",
+      "sourceSha256": "b73bf8421ccb7b71afd12ebcde5e1018efe0d4df431f5396929a46ba2608e21f",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_Paganini_A.webp": {
+      "npcId": "npc_Paganini",
+      "name": "Paganini",
+      "url": "https://torappu.prts.wiki/assets/avg/characters/avg_npc_1781_1/1%241.png",
+      "source": "PRTS Torappu Asset Storage",
+      "sourceSha256": "c4dfaef77ccc9bed43bda0e119a9257a0857f97896aed58ea9187eb4c2e25692",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_Paganini_B.webp": {
+      "npcId": "npc_Paganini",
+      "name": "Paganini",
+      "url": "https://torappu.prts.wiki/assets/avg/characters/avg_npc_1781_1/3%241.png",
+      "source": "PRTS Torappu Asset Storage",
+      "sourceSha256": "ccd8b3070304c60319b4d97ce4a0fd52a7cbb243730cc96335d80a416a850261",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_Phal.webp": {
+      "npcId": "npc_Phal",
+      "name": "Phal",
+      "url": "https://media.prts.wiki/e/e7/Avg_avg_npc_013.png",
+      "title": "文件:Avg avg npc 013.png",
+      "wikiSha1": "fe4080505dd60c01e6e26c8badf70602ebc10602",
+      "source": "PRTS wiki",
+      "sourceSha256": "6e56ff8f7273c5023c7e202973fa1b74ffbd1807fa6c8146c042e6a7464c27fe",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_Rathalos.webp": {
+      "npcId": "npc_Rathalos",
+      "name": "Rathalos",
+      "url": "https://media.prts.wiki/0/04/Avg_avg_npc_9998_1-1%241.png",
+      "title": "文件:Avg avg npc 9998 1-1$1.png",
+      "wikiSha1": "3ef4c72c8000a392833900bb3cb5b75c7f597b62",
+      "source": "PRTS wiki",
+      "sourceSha256": "6221bc8f4d293c686d034dfb15388eb7621d7c2348cbfb1ad7cc07fc9b78817b",
+      "width": 1600,
+      "height": 900
+    },
+    "content-art/story-npcs/npc_Shennong.webp": {
+      "npcId": "npc_Shennong",
+      "name": "Shennong",
+      "url": "https://media.prts.wiki/a/a5/Avg_avg_npc_1242_1-1%241.png",
+      "title": "文件:Avg avg npc 1242 1-1$1.png",
+      "wikiSha1": "e12d438311843e76261b5cba13a5e2a5b9261177",
+      "source": "PRTS wiki",
+      "sourceSha256": "076ce1f70327a8e06c3f19541ae1757d19eba5097ac720b3f00887423d3efe78",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_Suponosuke.webp": {
+      "npcId": "npc_Suponosuke",
+      "name": "Suponosuke",
+      "url": "https://torappu.prts.wiki/assets/avg/characters/avg_npc_2103_1/avg_npc_2103_1%241.png",
+      "source": "PRTS Torappu Asset Storage",
+      "sourceSha256": "4c5b75c3d522f1e7ad842d62a19ee0590aa7b6c6a4b7c24bdc64356d6ef6def9",
+      "width": 1184,
+      "height": 1184
+    },
+    "content-art/story-npcs/npc_The_First_Saint.webp": {
+      "npcId": "npc_The_First_Saint",
+      "name": "The First Saint",
+      "url": "https://torappu.prts.wiki/assets/avg/characters/avg_npc_1777_1/avg_npc_1777_1%241.png",
+      "source": "PRTS Torappu Asset Storage",
+      "sourceSha256": "3ba8fbcaf84d5b53f13a62c048cbdf509498b2454f083347e260e5ea0deb37f7",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_The_Liaison.webp": {
+      "npcId": "npc_The_Liaison",
+      "name": "The Liaison",
+      "url": "https://media.prts.wiki/3/3d/Avg_avg_npc_803_1-1%241.png",
+      "title": "文件:Avg avg npc 803 1-1$1.png",
+      "wikiSha1": "145637e0a3a3dd1b767f853a97d4e65a0af5942f",
+      "source": "PRTS wiki",
+      "sourceSha256": "00c46ca4d16eff7e5b59fc324516af8ed0b74db7264a4b17c5d46e171d53341f",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_The_Treasure_Hunter.webp": {
+      "npcId": "npc_The_Treasure_Hunter",
+      "name": "The Treasure Hunter",
+      "url": "https://media.prts.wiki/c/ce/Avg_avg_npc_805_1-1%241.png",
+      "title": "文件:Avg avg npc 805 1-1$1.png",
+      "wikiSha1": "c6607e1d5f57f7f2fc2a474b7d295fe3ebf7be73",
+      "source": "PRTS wiki",
+      "sourceSha256": "c97463f71de26812080e6bf84e14429158892ab992b17541e2efa68650f808eb",
+      "width": 1024,
+      "height": 1024
+    },
+    "content-art/story-npcs/npc_Yan_Li.webp": {
+      "npcId": "npc_Yan_Li",
+      "name": "Yan Li",
+      "url": "https://torappu.prts.wiki/assets/avg/characters/avg_npc_2132_1/avg_npc_2132_1%241.png",
+      "source": "PRTS Torappu Asset Storage",
+      "sourceSha256": "6ddbe9703d9abb1d061dd4b40540db8ca2a6c9e1f70a80d553aa8e86ff2f93c6",
+      "width": 1296,
+      "height": 1296
+    },
+    "content-art/story-npcs/npc_Zinogre.webp": {
+      "npcId": "npc_Zinogre",
+      "name": "Zinogre",
+      "url": "https://media.prts.wiki/9/91/Avg_avg_npc_2102_1%242.png",
+      "title": "文件:Avg avg npc 2102 1$2.png",
+      "wikiSha1": "5eb226af4c07647589adcab50981ab6014802de7",
+      "source": "PRTS wiki",
+      "sourceSha256": "fa764c9dbe0c62e6b76cd6b3f99d41cd0f91d8eed318afc2238a12b0fc97af58",
+      "width": 1408,
+      "height": 1408
+    }
+  }
+}
