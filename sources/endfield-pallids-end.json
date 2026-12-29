@@ -17,6 +17,33 @@
     "sha256": "06b20a55a47e8effaee7ea2f3de17a31c8a56ffdbbf6d034479435fd4bbef774",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/aic-factory.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6689s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6689.1,
+    "description": "AIC Factory",
+    "sha256": "f15e61d43b16a473e5182331899c10fb27c1ac3699c9cda079d430e0189d9911",
+    "original": "originals/endfield/patches/2.0/aic-factory.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/anniversary-broadcasts.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=7068s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 7068.4,
+    "description": "Midnight Chocolate Works, January 9",
+    "sha256": "5d6d6e52c966b3999348ff60d2c0d848d5720cdd168d5c8a060032ba432a7f07",
+    "original": "originals/endfield/patches/2.0/anniversary-broadcasts.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/anniversary-code.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6174s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6174.86666,
+    "description": "Anniversary code",
+    "sha256": "0b8100b3ca95ad622470409ff45ab1d5eeb8e41d3c2128c9ee2da71633bdfa7c",
+    "original": "originals/endfield/patches/2.0/anniversary-code.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
   "endfield/patches/2.0/anniversary-sticker.webp": {
     "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
     "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.7a69ab.jpg",
@@ -33,6 +60,15 @@
     "description": "Basic HH Permit",
     "sha256": "7043e9b3a704b8c09c8c6411a922bafc0bf90527c773109eb80d0302a4bc7432",
     "processing": "cwebp -quiet -lossless -m 6."
+  },
+  "endfield/patches/2.0/beginner-rewards.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6587s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6587.86666,
+    "description": "New Horizons Tribute after Main Mission Early Unlock",
+    "sha256": "537983d97c43a772c9b70206b3a60a347ed656e62a2ec5005dafe089ecd5d329",
+    "original": "originals/endfield/patches/2.0/beginner-rewards.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
   },
   "endfield/patches/2.0/benefits-overview.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -81,6 +117,24 @@
     "sha256": "a85689924e04556fdf5b984ea532e0521a7796c2d341f7257abec8036d1bd540",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/catalyst-crates.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=5708s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 5708.43333,
+    "description": "Far Frontiers catalyst crates",
+    "sha256": "1a98809161bf3e8413a120af0e9bf85c5d1620cfaa89490a6132fef9a1a444e1",
+    "original": "originals/endfield/patches/2.0/catalyst-crates.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/collectibles.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=7197s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 7197.56666,
+    "description": "Dijiang model kit",
+    "sha256": "e22a3f49095b6a858f1ade6bc30d7cc47b4f58a202b13fa58b2eee8b59ab7a1f",
+    "original": "originals/endfield/patches/2.0/collectibles.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
   "endfield/patches/2.0/compound-of-pillars.webp": {
     "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
     "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.bee6c1.jpg",
@@ -110,6 +164,15 @@
     "sha256": "bee57083cdd51663800f225e4dc01092e507c5c5eae74ee21ad6d1af4cbb18cd",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/earlier-regions.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6622s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6622.0,
+    "description": "Choosing a currency for Wuling Gear Templates",
+    "sha256": "adb79ef6fff405a1f6b9fc97eb7e551cde0a96957f5bc5a80fdee623d4d0bdd5",
+    "original": "originals/endfield/patches/2.0/earlier-regions.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6 -crop 0 0 1920 944."
+  },
   "endfield/patches/2.0/early-unlock.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -129,6 +192,16 @@
     "sha256": "4a57902e45361ae1b673bfcc6af79dca3c53df6280818c2e2aeff44d6395fc2d",
     "processing": "cwebp -quiet -lossless -m 6."
   },
+  "endfield/patches/2.0/far-frontiers-extras.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "segment": 1138,
+    "segmentOffsetSeconds": 0.3,
+    "description": "Far Frontiers profile items and Sanity Meds",
+    "original": "originals/endfield/patches/2.0/protocol-pass.png",
+    "sha256": "403664140aeed4a51b4a5f5819b386c6d90dd981d1919270b4f7a014aa9a1ed5",
+    "processing": "cwebp -quiet -q 88 -m 6 -crop 178 282 938 620."
+  },
   "endfield/patches/2.0/festive-gifts.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -138,6 +211,15 @@
     "original": "originals/endfield/patches/2.0/festive-gifts.png",
     "sha256": "e15b7221356962f628b87b8679e9d9a65e4cccf0c25c8b14176d1a359d03e5bf",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/first-light.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=7158s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 7158.0,
+    "description": "First Light",
+    "sha256": "3c3584191bad9db797b015af7a8afe3fbcd765bd3833b267fdefa9638a0eef86",
+    "original": "originals/endfield/patches/2.0/first-light.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6 -crop 0 0 1920 944."
   },
   "endfield/patches/2.0/footprints.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -159,6 +241,41 @@
     "sha256": "a69f755279b4b3c2970d28d754a463f460b76d9d84ffb58c95a3dc8faf7a7c25",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/frontiers-speed-boosters.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=5808s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 5808.36666,
+    "description": "Frontiers Speed Boosters",
+    "sha256": "fdf5d6695382768b93699574d28892bf746ee68c3921c2a4c755ddd3d951a16d",
+    "original": "originals/endfield/patches/2.0/frontiers-speed-boosters.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/future-gameplay.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=7347s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 7347.36666,
+    "description": "Wildlife in the future version preview",
+    "sha256": "3690ee455aed36bcbcee20135ea4f3b7a23723679837a22e2d80435dd88489b0",
+    "original": "originals/endfield/patches/2.0/future-gameplay.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/gifts-expo.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6273s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6273.3,
+    "description": "Gifts Expo",
+    "sha256": "093f03c93d8b13b26e2bb7d015c74e881220184b1efa34430f291d0f31db0f0d",
+    "original": "originals/endfield/patches/2.0/gifts-expo.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/golden-branch-hanna.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.99d2f3.webp",
+    "assetKey": "story.1.visual",
+    "description": "Golden Branch Hanna",
+    "sha256": "bc40039808fca63bef182193548cc5f6334708210c00f12f5f3dde30ae19b610",
+    "processing": "Official version guide WebP, unchanged."
+  },
   "endfield/patches/2.0/gypsosia.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -179,6 +296,15 @@
     "sha256": "ffcd1d54b0bc0370ae8a9cc99a350c78e57098c6c7567ad76368d72b30aa4eec",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/id-info-update-pack-details.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6369s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6369.36666,
+    "description": "ID Info Update Pack",
+    "sha256": "0aa53e8e3c079c92ac585e2bfce6b4580ce3f2dce40d5dfc02daebfbfe5d9ba1",
+    "original": "originals/endfield/patches/2.0/id-info-update-pack-details.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
   "endfield/patches/2.0/id-info-update-pack.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -188,6 +314,33 @@
     "original": "originals/endfield/patches/2.0/id-info-update-pack.png",
     "sha256": "f1743ba1c7c0cdc5c0eb598284d6fa1a66f19e6787acf3dbfa03a40ef5c78fab",
     "processing": "cwebp -quiet -q 94 -m 6 -crop 992 312 658 476 -resize 254 0."
+  },
+  "endfield/patches/2.0/invitation-to-return.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=5985s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 5985.7,
+    "description": "Invitation to Return",
+    "sha256": "e6c74c62efa42771015f779641c33783fd9856f08df6511588f4d824daa775ff",
+    "original": "originals/endfield/patches/2.0/invitation-to-return.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/joint-cruise.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=4351s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 4351.26666,
+    "description": "Rhodes Island cruise route planning",
+    "sha256": "6cc8e8b0307d5fa16dfdf24107b8aa61040bbec5bfb356d8bb2cff2a693b0466",
+    "original": "originals/endfield/patches/2.0/joint-cruise.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/lighting-and-shadows.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6880s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6880.1,
+    "description": "Outdoor lighting and water reflections",
+    "sha256": "cb11b368f6489c15d98a79fca3bbe0683b3dc29c4fa60874d64331d57e73a5b0",
+    "original": "originals/endfield/patches/2.0/lighting-and-shadows.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
   },
   "endfield/patches/2.0/lone-barge.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -255,6 +408,15 @@
     "sha256": "845bdc83e4915f9c4d33bf4f8287f76028f214a31bb4e7d799e8ec176405bc86",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/operator-trial.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=5650s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 5650.53333,
+    "description": "Operator Trial Event",
+    "sha256": "3a9e43b872a750820a04fd0bfe8c7eb7dad442ac6b250edc5d0d7eea21d03fca",
+    "original": "originals/endfield/patches/2.0/operator-trial.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6 -crop 0 0 1920 944."
+  },
   "endfield/patches/2.0/orbipom-pom-icon.webp": {
     "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
     "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/item_skinpart_chr_9000_endmin_1001.b3b1a2.webp",
@@ -271,6 +433,32 @@
     "original": "originals/endfield/patches/2.0/orbipom-pom.png",
     "sha256": "0a31a77b0fec650b932f4414cf7a93e45b36629e53edd2180236144c08999933",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/originium-arc.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=3565s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 3565.0,
+    "description": "Originium Arc drone traversal",
+    "sha256": "5b91a25e0d708764de1a4721dea0486f9e3a5927debb54d0db37b5ba5f123b01",
+    "original": "originals/endfield/patches/2.0/originium-arc.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6 -crop 0 0 1920 944."
+  },
+  "endfield/patches/2.0/originium-supply.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/item_originium_recharge.0b1869.webp",
+    "assetKey": "item_originium_recharge",
+    "description": "Origeometry, the currency for Originium Supply",
+    "sha256": "2663be5dec92ca742adab322eb9512d2c251e14d781a7a7de5f53741bec91d7d",
+    "processing": "Official version guide WebP, unchanged."
+  },
+  "endfield/patches/2.0/ornaments.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=5841s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 5841.96666,
+    "description": "Ornaments",
+    "sha256": "ffc52297bc42785a24f6944c017919a7effa540a9c03d97f7b5971dc3ba5ade7",
+    "original": "originals/endfield/patches/2.0/ornaments.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
   },
   "endfield/patches/2.0/oroberyl.webp": {
     "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
@@ -328,6 +516,24 @@
     "sha256": "e8c626a586da62e597979e29da7227805531d450a317c0a5578db4210b54452d",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/remote-planning.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=4104s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 4104.0,
+    "description": "Lab Atelier and Goldweave Component production",
+    "sha256": "e77fdd13409323e92970363c3bd5b5f2d1770542e6cbeb9d1f5d32c5ab8ba357",
+    "original": "originals/endfield/patches/2.0/remote-planning.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6 -crop 0 0 1920 944."
+  },
+  "endfield/patches/2.0/resource-management.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.oversea.210ecb.jpg",
+    "assetKey": "optimization.v2d0-resource-management.visual.oversea",
+    "description": "Resource Management",
+    "sha256": "2a432a6afa84442b8737c1f17807d26be06f906ca1bc930c5b01dba19d278e93",
+    "original": "originals/endfield/patches/2.0/resource-management.jpg",
+    "processing": "cwebp -quiet -q 94 -m 6."
+  },
   "endfield/patches/2.0/rhodes-island.webp": {
     "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
     "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.b5e1f2.jpg",
@@ -355,6 +561,15 @@
     "original": "originals/endfield/patches/2.0/sanguine-meridian.png",
     "sha256": "28d07992de2e7a2a61e069df369ff5dba878fbfa171196eb5eb712d675d10bcc",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/sanity-supply.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6019s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6019.26666,
+    "description": "Sanity Supply",
+    "sha256": "22388a117b2a3d53e0d8a93deed4b82c90c0dbcec4a9b2d4d95b829c1fb9467a",
+    "original": "originals/endfield/patches/2.0/sanity-supply.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
   },
   "endfield/patches/2.0/sanity-usage-permit.webp": {
     "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
@@ -441,6 +656,33 @@
     "sha256": "00cf25f7b6826a09b05a5c2da9e943f890a30e4667a330f2bbb8c20f4d3505a4",
     "processing": "Original 1920×897 transparent WebP from the 2.0 version guide, unchanged."
   },
+  "endfield/patches/2.0/story-mode.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6797s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6797.0,
+    "description": "Op Files mission tree",
+    "sha256": "1c7be73a14acead19151fa4efb39bd62ef47e772e6499eb9fb80798c248db104",
+    "original": "originals/endfield/patches/2.0/story-mode.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6 -crop 0 0 1920 944."
+  },
+  "endfield/patches/2.0/talosite-exchange.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=5794s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 5794.96666,
+    "description": "Talosite Exchange",
+    "sha256": "d27939c8a74a62600f9a8cd7cb06131125c3bef064736930b3ead890d33a0505",
+    "original": "originals/endfield/patches/2.0/talosite-exchange.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/team-presets.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6838s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6838.1,
+    "description": "Team presets",
+    "sha256": "98b0f0db78fd24addad09453b7a8db39346c88d9154e6abce3bb5a5f6a3e2728",
+    "original": "originals/endfield/patches/2.0/team-presets.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
   "endfield/patches/2.0/till-the-end-of-days.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -469,6 +711,15 @@
     "sha256": "3814e6d952d7d3da5cfb26ec53d5f680a7c5cde6e99ce741b4f14c5857062952",
     "processing": "Full 1600×900 JPEG converted with cwebp -q 90 -m 6."
   },
+  "endfield/patches/2.0/wandering-earth.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=6966s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 6966.0,
+    "description": "The Wandering Earth 3 crossover",
+    "sha256": "7a81d523fd07d1d3092ee5b319f98c4ba8732c06891abcd7aa9bdac4c33b4b1b",
+    "original": "originals/endfield/patches/2.0/wandering-earth.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6 -crop 0 126 1920 828."
+  },
   "endfield/patches/2.0/warfarin-tile.webp": {
     "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
     "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.314c63.webp",
@@ -486,6 +737,15 @@
     "original": "originals/endfield/patches/2.0/warfarin.png",
     "sha256": "e1325176a2ae11f098a627d9a8d9efe3eeb1c81de6dadffd0ed73ef1197bbe2e",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/warfarins-workday.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=7259s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 7259.46666,
+    "description": "Warfarin’s Workday",
+    "sha256": "4f1c28203b6930698ada8a52431624c702c573cb1a908a2ea1017baf16c8ab76",
+    "original": "originals/endfield/patches/2.0/warfarins-workday.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
   },
   "endfield/patches/2.0/weapon-selector-icon.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -506,6 +766,24 @@
     "original": "originals/endfield/patches/2.0/weapon-selector.png",
     "sha256": "46698a0f900b7e203dcf54a7fbbe93ba9b6a831f9fe08231d56b1dc4980de55d",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/weapon-shells.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=3005s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 3005.46667,
+    "description": "Weapon shells",
+    "sha256": "e961bd7824dfd5b370f34c636a68936e6fd50c15746cc2c80102d5e5a65a31ba",
+    "original": "originals/endfield/patches/2.0/weapon-shells.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
+  },
+  "endfield/patches/2.0/weekly-routine.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=5914s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 5914.56666,
+    "description": "Weekly Routine rewards",
+    "sha256": "8fb036489495d8f615a49bea06f5562d1159e70a189e2a39a8a12689a2b5441e",
+    "original": "originals/endfield/patches/2.0/weekly-routine.png",
+    "processing": "Still from the official video-only replay. cwebp -quiet -q 88 -m 6."
   },
   "endfield/patches/2.0/weekly-travelogue.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
