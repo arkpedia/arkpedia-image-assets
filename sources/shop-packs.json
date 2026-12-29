@@ -1,0 +1,261 @@
+{
+  "source": "ArknightsAssets/ArknightsAssets2",
+  "branch": "en",
+  "revision": "c3e445e67f358120b445f98e9f59cc3ca65d0a5d",
+  "description": "Global shop detail images. Monthly M_n offers share one image across months. GP_Once_436 and GP_Once_437 share the same ID Info Update Card artwork. The Originite Prime store uses base amounts before any bonus.",
+  "encoding": "cwebp -q 94 -m 6, native dimensions",
+  "files": {
+    "content-art/shop-packs/diamond-1.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/cash_hub/diamond_back_1.png",
+      "sourceBlob": "392661b1af7d2563f0cdfdd44c285a3104ba37c1",
+      "sourceSha256": "e38e4b6779164cf625fb8a3653a85737310721478475173caa8583007fc252c8",
+      "width": 194,
+      "height": 491
+    },
+    "content-art/shop-packs/diamond-130.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/cash_hub/diamond_back_130.png",
+      "sourceBlob": "cff2b619e71bfb366329a59feaaf6dcc326b3f3b",
+      "sourceSha256": "718566403ec022672fcda4ba0d75aaef2ce8eb2eda73e0f7efcb8b25de92ea08",
+      "width": 194,
+      "height": 491
+    },
+    "content-art/shop-packs/diamond-20.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/cash_hub/diamond_back_20.png",
+      "sourceBlob": "f37bfa0660bbf2527b11bfd40283cf82993a4cac",
+      "sourceSha256": "aa42f43e27ba7f7892eaac78d182b000df5a0e2167d34a5e4883908323e764c0",
+      "width": 194,
+      "height": 491
+    },
+    "content-art/shop-packs/diamond-40.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/cash_hub/diamond_back_40.png",
+      "sourceBlob": "44232392600f6bdf3b06c50de7e515006f4ab0f1",
+      "sourceSha256": "285995fee5511e48f5fbe1070e9e2d19e43e43925afeed4b3b431cc5c25e2ba7",
+      "width": 194,
+      "height": 491
+    },
+    "content-art/shop-packs/diamond-6.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/cash_hub/diamond_back_6.png",
+      "sourceBlob": "6b68abd12da6dfda2bbfde51d5dd283bcf7316d8",
+      "sourceSha256": "4a31e46aae1f0c59612cc825dc3a572b0a74e58ddf32df88f392ce691b358efd",
+      "width": 194,
+      "height": 491
+    },
+    "content-art/shop-packs/diamond-66.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/cash_hub/diamond_back_66.png",
+      "sourceBlob": "ff2d0cc9a4c305bd70d33f958d7b8f023af5aa00",
+      "sourceSha256": "5b4b14976d86505f84369b8c018683b477995981f1745278573c0d37d2d4439f",
+      "width": 194,
+      "height": 491
+    },
+    "content-art/shop-packs/condition-2.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/condition_2_back.png",
+      "sourceBlob": "4afea8d51f164b6aeda6ebed8b2b91b136f0d5f4",
+      "sourceSha256": "b8f325d7aae508c70cd6d6e382a8681d1d1a04280274e990ff1bc4bc67504296",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/condition-4.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/condition_4_back.png",
+      "sourceBlob": "b82aa7c45ada9d66c9a7bc4c9f70eba1fc2d929d",
+      "sourceSha256": "9afcd43256da7a1fa42220b805c81a1b1bca32b36cebb91b88d0ae51bdbd28f2",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/condition-5.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/condition_5_back.png",
+      "sourceBlob": "2e071753c566390580d51faa68d4bbb64608110f",
+      "sourceSha256": "43f9b6ce3ce26e34d553bc8dae69ea3c658d3c081cb3506e2f18014cca64e81b",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/condition-6.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/condition_6_back.png",
+      "sourceBlob": "1b09b480a3728b3eb19f182ae3cbf1a58f760f0d",
+      "sourceSha256": "09cfcf7b4d93bca9d63f48a050099036c0970f8564c04cc332b6e0b555f28921",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/m-4.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/m_4_back.png",
+      "sourceBlob": "e59309eba38cc55b8b5e37a78fe70c365b38353a",
+      "sourceSha256": "015355536804617adc78370e658813a660f2c75a9b4ff74e028afd190d7ed407",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/m-5.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/m_5_back.png",
+      "sourceBlob": "49cd35b7f4c598b5ed32c2468c5cb71ae2668fa5",
+      "sourceSha256": "6a9a58e0b448b05768a891a159edd4580c955245fc03c2e56125f64d60ca61cb",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/m-6.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/m_6_back.png",
+      "sourceBlob": "a5d3710b714bce644152a68347d73fd60341c2d4",
+      "sourceSha256": "4e04efb8720fb64d56c010289e0e27ea4ddeafa621d2bebf57e30eca6d6476df",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/npone-nc-7.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/npone_nc_7_back.png",
+      "sourceBlob": "966f546e7a4bbb9b43537c157c8d1341fe6e4da3",
+      "sourceSha256": "8c446b186bf8d34b54ad354488f38554a16654470be4300039a5d6f03764c827",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-106.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_106_back.png",
+      "sourceBlob": "c8e3352a4f1da687d93cce0130989d7c145457e9",
+      "sourceSha256": "b75c4405410b7f8b2c72f2ba3fee30a495eb1047deca3f1b13b5ccc6013a6ece",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-206.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_206_back.png",
+      "sourceBlob": "947875f21bc7aa4aa6b8d2ad770ade6c3a6a1ed7",
+      "sourceSha256": "4e238d8677055b3eb5882e291dcf45e1c1dbd2436522f528705ea94d8b85a29c",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-207.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_207_back.png",
+      "sourceBlob": "9cbb9e0ce55c7335a1fa806fedecba4042de6494",
+      "sourceSha256": "f30f5c6813b78c9fd5200aa262fd93e133126aa664803df87c6b33fd977184fc",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-437.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_437_back.png",
+      "sourceBlob": "7d081cffa464b60ffb4467f754540ddf2d1473b2",
+      "sourceSha256": "73d71de09afa7afbcc2133abd00aec19344b4a8eaed80b50d8a6cb477791480f",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-438.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_438_back.png",
+      "sourceBlob": "774e4234be30440aedf78751790c0827874c107b",
+      "sourceSha256": "413b75ae537b94f0bae5f9e3ec18e7bfd8813eae96b1715b96bdb7c3503160b9",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-458.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_458_back.png",
+      "sourceBlob": "2e76c1c8055a8b6dd9a33b8ae8e063e892c095b6",
+      "sourceSha256": "4150bc325e62cccc4be6f7a22629c4887bd1c2975f08ccf3c812330e0d7e3307",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-459.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_459_back.png",
+      "sourceBlob": "d30702bf0614dcf6425f4b01ffa3fcb026c28435",
+      "sourceSha256": "f8565a1ad013b70f62614191364d40306fbdadb3e9915f6e8b9cb10fb0236463",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-460.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_460_back.png",
+      "sourceBlob": "9c19eb847bf64824c6eca65a5658399901c859d1",
+      "sourceSha256": "28100c21b687c66fd8b3d316409079f658511af0e84d0757e7ace64f0f2fe090",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-461.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_461_back.png",
+      "sourceBlob": "70a6babf1b3131a84718596fb9a76cba02fb34bc",
+      "sourceSha256": "2db897634714d1b174552ca44900be78a91e082d29b0797d3d039005f2828909",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-462.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_462_back.png",
+      "sourceBlob": "1dd0ff8bae2a19ccdeed863e9c90ab5eedb8077d",
+      "sourceSha256": "6a839f825c0214f5f6678f61cb1cc3f6ad1e83c3fb1151f8220c74aae7a9328b",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-463.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_463_back.png",
+      "sourceBlob": "c003fd4f4f950bfa56da68cbe841246b23fbf9c6",
+      "sourceSha256": "4bb0442a7d48d62a9863d3f770e72d1a830079ba1e4c9c9ebec4195fcc1ea39a",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-464.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_464_back.png",
+      "sourceBlob": "1ecec86e02064a23e57ee697fd3bc84b253f47a8",
+      "sourceSha256": "f51e7b71aa866528e7587f3df8a85fcbdac3b713a7a30ba0d5a9fee77bad6ddb",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-465.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_465_back.png",
+      "sourceBlob": "a83a940e9cd5d5aa9742910eb6ab7eeebb5ee156",
+      "sourceSha256": "cac13c9ba7b73f419793268f5ec58039b07580875e83039f67370912e2ac1c1b",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-466.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_466_back.png",
+      "sourceBlob": "4dec805d6ca0dbf99ab185f9d5e9f62864f3f391",
+      "sourceSha256": "0deddb041e9c6437aa7980a99adc64ab33fee8fd14f9390e9aa0923fe9d0e217",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-467.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_467_back.png",
+      "sourceBlob": "0059258efe0b998f618ab97706516c63a0e3e7ee",
+      "sourceSha256": "34aa72bc29fe9d92a3daf33d1f2847838274a2e57a42517b1c0452d108831c5f",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-468.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/activity/once_468_back.png",
+      "sourceBlob": "e9b501a148f2635d71f028448279777c3ea00f69",
+      "sourceSha256": "92af5d9c68014da3b6d138e373a57ff761fef377fcfcf0356e529637def17e3f",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/monthly-card.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/monthlysub/monthly_card_back.png",
+      "sourceBlob": "1df409cf2935fa200328fc46976c8ca97dcd4439",
+      "sourceSha256": "6d088c3f5824157121e9c1ab09b6300efb0cb5db65b8add86d0acdf6b74f0727",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/m-1.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/persist/m_1_back.png",
+      "sourceBlob": "2a11822e6dbdb59fe042c2165aea9b3eb3e0b169",
+      "sourceSha256": "560cb4f6c1507c4b2717f551bd01a8637b8b0c80658ae4292682967d6bda84e5",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/m-2.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/persist/m_2_back.png",
+      "sourceBlob": "8e98277b6c31b4d6f602de66796bf9c4a22457ea",
+      "sourceSha256": "d4c606ca4b44299100208a040364c4e9b5243e523f6d7660090a6b35a72e55fd",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-2.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/persist/once_2_back.png",
+      "sourceBlob": "c8af13dddf53a5a015607a5c07e1cd98e285e59e",
+      "sourceSha256": "58d7a0245504ddcf45496b5ad2bac477679e43e8f487bebd38b39c147e88a439",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-3.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/persist/once_3_back.png",
+      "sourceBlob": "42521a6e1cdbd3f9913988a3d796a37dc9715431",
+      "sourceSha256": "b439228b1bdb827ce84dd71c9bc21d64e20463ef8e46ca34a05b41b040b486c0",
+      "width": 478,
+      "height": 360
+    },
+    "content-art/shop-packs/once-4.webp": {
+      "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/c3e445e67f358120b445f98e9f59cc3ca65d0a5d/assets/dyn/arts/shop/gpimages/persist/once_4_back.png",
+      "sourceBlob": "d4f700f66648f02a134d96295891dcbcd86ba236",
+      "sourceSha256": "696a7b440741116b15b8d8606ffd2a40a408322e530b0de603f3ca81ff244c74",
+      "width": 478,
+      "height": 360
+    }
+  }
+}
