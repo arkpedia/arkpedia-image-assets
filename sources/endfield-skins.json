@@ -1,0 +1,34 @@
+{
+  "endfield/skins/perlica-2-0-artwork.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/perlica-artwork.0f6ed2.webp",
+    "assetKey": "outfits.0.visual",
+    "description": "Perlica — Sunshine's Regression",
+    "sha256": "00d92aee3e968ed71daae14675bb44c92737edf6a783929fd4df4bf51044a3bf",
+    "processing": "Original 1920×897 transparent WebP from the 2.0 version guide, unchanged."
+  },
+  "endfield/skins/perlica-2-0.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=1573s",
+    "description": "Perlica — Sunshine's Regression, The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 1573.633,
+    "original": "originals/endfield/skins/perlica-2-0.png",
+    "sha256": "f2d99b540fbd5be378adbd80b91798dd76cefa09b0017750915f4c42bd5479bd",
+    "processing": "Full 1920×1080 frame from the video-only livestream captured as PNG, converted with cwebp -q 92 -m 6."
+  },
+  "endfield/skins/zhuang-fangyi-2-0-artwork.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/zhuangfy-artwork.3960be.webp",
+    "assetKey": "outfits.1.visual",
+    "description": "Zhuang Fangyi — Court of Shedding Plum",
+    "sha256": "5be53f1b4adc941713475ea4501f7d7a13e60b5db2ef9f6e2535b9bec4479116",
+    "processing": "Original 1920×897 transparent WebP from the 2.0 version guide, unchanged."
+  },
+  "endfield/skins/zhuang-fangyi-2-0.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=1594s",
+    "description": "Zhuang Fangyi — Court of Shedding Plum, The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 1594.233,
+    "original": "originals/endfield/skins/zhuang-fangyi-2-0.png",
+    "sha256": "e277ddc642118bea8b41dcfccfdc1f55f26017af43168860d459ba335f5c5a19",
+    "processing": "Full 1920×1080 frame from the video-only livestream captured as PNG, converted with cwebp -q 92 -m 6."
+  }
+}
