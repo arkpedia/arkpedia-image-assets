@@ -10721,5 +10721,15 @@
     "url": "https://web.hycdn.cn/siren/pic/20261224/2f417a1a4f9181c4d1e0a82822a971de.png",
     "sha256": "7720046eceb2889c9d42c65dfcfc848d11268c8d7f231f41900336a497548e44",
     "importer": "album-covers"
+  },
+  "content-art/endfield-c4ca09137f72294fbcaa98f83f2afe2dc5876bab350c7018531cf19c618c659f-thumb.webp": {
+    "url": "https://web-static.hg-cdn.com/upload/image/20261229/0982080654c2729aecc5c838707d96bf.jpg",
+    "sha256": "3814e6d952d7d3da5cfb26ec53d5f680a7c5cde6e99ce741b4f14c5857062952",
+    "importer": "endfield-news-covers"
+  },
+  "content-art/endfield-c4ca09137f72294fbcaa98f83f2afe2dc5876bab350c7018531cf19c618c659f.webp": {
+    "url": "https://web-static.hg-cdn.com/upload/image/20261229/0982080654c2729aecc5c838707d96bf.jpg",
+    "sha256": "3814e6d952d7d3da5cfb26ec53d5f680a7c5cde6e99ce741b4f14c5857062952",
+    "importer": "endfield-news-covers"
   }
 }
