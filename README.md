@@ -9,6 +9,7 @@ Icons, banner art, event art, and other image media used by [Arkpedia](https://g
 | `essential-icons/`, `class-icons/`, `branch-icons/`, `faction-icons/`, `stat-icons/` | Operator and interface symbols. |
 | `*-star-icons/`, `skill-icons/`, `base-skill-icons/` | Operator portraits and skill icons. |
 | `headhunting-banner-images/`, `event-poster/`, `content-art/`, `album-covers/`, `cg-collection/` | Banners, event art, music covers, and scenes. |
+| `content-art/shop-packs/` | Global store pack detail art and Originite Prime top-up cards. See `sources/shop-packs.json` for the pinned client sprites and source hashes. Names use the shared monthly pack ID, the individual gift package ID, or the base amount of Originite Prime before bonuses. |
 | `stages-images/`, `ra-map/`, `enemies-icons/`, `enemy-stat-icons/` | Stage maps and enemy artwork. |
 | `npc-icons/` | Portraits of story characters who are not playable operators, for the music pages' Browse by character: the game's NPC avatars (mapped to the mirror's `avatar/`), and faces cropped from story sprites where no avatar exists. Provenance in `sources/npc-icons.json`. |
 | `*-marks/`, `alliance-icons/`, `stronghold-*/`, `item-icons/`, `material-icons/` | Mode emblems, game-mode UI, and material icons. |
