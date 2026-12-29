@@ -147,6 +147,15 @@
     "sha256": "f0a7f43a608fb224904bd01a3cfde6ea837c9e693c952fa18711004ac9d36681",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/namtch-tile.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.38076f.webp",
+    "assetKey": "characters.1.visual",
+    "description": "Namtch",
+    "original": "originals/endfield/patches/2.0/namtch-tile.webp",
+    "sha256": "519a26f2c7a529c460025be25e52b34e878da26a8aac3b9de1c2c153b6d9e209",
+    "processing": "Full 1920×897 guide visual converted with cwebp -q 94 -m 6 -crop 1130 58 300 420."
+  },
   "endfield/patches/2.0/namtch.webp": {
     "source": "https://www.youtube.com/watch?v=NC2nKEKIUHE&t=142s",
     "program": "The Pallid’s End 2.0 Version Trailer (English)",
@@ -185,6 +194,13 @@
     "original": "originals/endfield/patches/2.0/orbipom-pom.png",
     "sha256": "0a31a77b0fec650b932f4414cf7a93e45b36629e53edd2180236144c08999933",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/oroberyl.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/item_diamond.470675.webp",
+    "description": "Oroberyl",
+    "sha256": "2d6cf07174ad8a48cba8b526f1e202aeacacf3fc784eb2caf1d45c524b147cc6",
+    "processing": "Original 254×254 transparent WebP from the 2.0 version guide, unchanged."
   },
   "endfield/patches/2.0/permits.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -234,6 +250,15 @@
     "sha256": "3282aad6c3b75a3c42c8a9d3a13932a3c7507977f1d75aec05490662ef67a9ec",
     "processing": "Full 1256×748 JPEG converted with cwebp -q 90 -m 6."
   },
+  "endfield/patches/2.0/sanguine-meridian-tile.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.d8ee00.webp",
+    "assetKey": "weapons.0.visual",
+    "description": "Sanguine Meridian",
+    "original": "originals/endfield/patches/2.0/sanguine-meridian-tile.webp",
+    "sha256": "a1ba474a2add24fa4e2fd28070db34822fce3c028a1e4bec72bbde92a22bf40e",
+    "processing": "Full 1920×897 guide visual converted with cwebp -q 94 -m 6 -crop 674 36 1090 600 -resize 545 300."
+  },
   "endfield/patches/2.0/sanguine-meridian.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -263,6 +288,15 @@
     "original": "originals/endfield/patches/2.0/shattered-protocol.png",
     "sha256": "aa71dd99a987aad445a14551cf6576494b9946f788537d977b0b80fcfe4abe73",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/shocking-arc-tile.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.e35238.webp",
+    "assetKey": "weapons.1.visual",
+    "description": "Shocking Arc",
+    "original": "originals/endfield/patches/2.0/shocking-arc-tile.webp",
+    "sha256": "f8f8591debfdbf82684c4f27b28a0fe93cec97b6e6addcb0b6fd9466d0483c22",
+    "processing": "Full 1920×897 guide visual converted with cwebp -q 94 -m 6 -crop 704 16 1130 562 -resize 565 281."
   },
   "endfield/patches/2.0/shocking-arc.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -328,6 +362,15 @@
     "original": "originals/endfield/patches/2.0/version-guide.jpg",
     "sha256": "3814e6d952d7d3da5cfb26ec53d5f680a7c5cde6e99ce741b4f14c5857062952",
     "processing": "Full 1600×900 JPEG converted with cwebp -q 90 -m 6."
+  },
+  "endfield/patches/2.0/warfarin-tile.webp": {
+    "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
+    "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/visual.314c63.webp",
+    "assetKey": "characters.0.visual",
+    "description": "Warfarin",
+    "original": "originals/endfield/patches/2.0/warfarin-tile.webp",
+    "sha256": "1906988773e55949544beb03353a2f4d28f89010fd4cc6e4c8ab80172cebee19",
+    "processing": "Full 1920×897 guide visual converted with cwebp -q 94 -m 6 -crop 1140 90 300 420."
   },
   "endfield/patches/2.0/warfarin.webp": {
     "source": "https://www.youtube.com/watch?v=NC2nKEKIUHE&t=126s",
