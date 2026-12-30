@@ -144,6 +144,15 @@
     "sha256": "a459398c48f89ca59cfe4caae1259d0c4e7d15b17ba3574721ee168f3a05fd9d",
     "processing": "Full 1256×748 JPEG converted with cwebp -q 90 -m 6."
   },
+  "endfield/patches/2.0/concert.webp": {
+    "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs&t=7137s",
+    "program": "The Pallid’s End 2.0 Special Program (English)",
+    "captureSeconds": 7137.0,
+    "description": "2027 Cosmic Whispers concert and three in-game offers",
+    "original": "originals/endfield/patches/2.0/concert.png",
+    "sha256": "4176f18d86727d5c7ec588a37287e78ed2a7f1190f94e7818cd88933b7449758",
+    "processing": "cwebp -quiet -q 90 -m 6 -crop 0 0 1920 982."
+  },
   "endfield/patches/2.0/cretaceous-ark.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -153,6 +162,13 @@
     "original": "originals/endfield/patches/2.0/cretaceous-ark.png",
     "sha256": "030b10a924992a81b0bb6b44b1c487893822f66dae58c414f80ceacb92c8ad07",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
+  },
+  "endfield/patches/2.0/darkshades-linger.webp": {
+    "source": "https://x.com/AKEndfield/status/2137901448679534904",
+    "description": "Camille’s accessory, Darkshade’s Linger",
+    "original": "originals/endfield/patches/2.0/concert-offers.jpg",
+    "sha256": "85f75abec06efa92c62ae1074b09ec2c43a863d32e3a35e7939433901b36f490",
+    "processing": "cwebp -quiet -lossless -m 6 -crop 104 1318 128 128."
   },
   "endfield/patches/2.0/deck-defense.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -183,6 +199,15 @@
     "sha256": "389054a6cb91e9cc178678d6101f22090ba08d765184bb9349798eb145506d71",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/echoing-loop.webp": {
+    "source": "https://github.com/555me/EndfieldAssets/blob/b87c1316fd9702954576811e9478b16da510d5a0/assets/beyond/dynamicassets/gameplay/ui/sprites/itemiconbig/item_topic_channel_1_7.png",
+    "itemIcon": "item_topic_channel_1_7",
+    "itemRevision": "54b0ea00fc2f4b005b2017b95047385deb9a9755",
+    "description": "Echoing Loop profile",
+    "original": "originals/endfield/patches/2.0/echoing-loop.png",
+    "sha256": "0096c8ceaabc3854cef18ac57f39824b06f6cf484e016150eb6385ee012aee9e",
+    "processing": "cwebp -quiet -lossless -m 6."
+  },
   "endfield/patches/2.0/emergency-sanity-booster.webp": {
     "source": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/version-v2d0.fc588b.js",
     "url": "https://web-static.hg-cdn.com/endfield/webview/_version_briefing/v2d0/assets/imgs/item_ap_supply_lt_n.fa6745.png",
@@ -191,6 +216,14 @@
     "description": "Emergency Sanity Booster",
     "sha256": "4a57902e45361ae1b673bfcc6af79dca3c53df6280818c2e2aeff44d6395fc2d",
     "processing": "cwebp -quiet -lossless -m 6."
+  },
+  "endfield/patches/2.0/endministrator-token.webp": {
+    "source": "https://x.com/AKEndfield/status/2138251259719336235",
+    "mediaId": "Hax0fYBbUAAIUxa",
+    "description": "Endministrator’s Token",
+    "original": "originals/endfield/patches/2.0/endministrator-token.jpg",
+    "sha256": "14d0e4a9b5f099f8f3d344a03b4c749a3c510b36978642ffee3b6f091dbf360c",
+    "processing": "cwebp -quiet -lossless -m 6 -crop 188 600 134 134."
   },
   "endfield/patches/2.0/far-frontiers-extras.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
@@ -352,6 +385,13 @@
     "sha256": "809bad0fb9a509795bcbd4c2b73a8a98f58feaca9dc837e412d209eb91351bc9",
     "processing": "Full 1920×1080 frame from the video-only track captured as PNG, converted with cwebp -q 88 -m 6."
   },
+  "endfield/patches/2.0/metal-scar-disco.webp": {
+    "source": "https://x.com/AKEndfield/status/2137901448679534904",
+    "description": "Endministrator’s accessory, Metal Scar Disco",
+    "original": "originals/endfield/patches/2.0/concert-offers.jpg",
+    "sha256": "85f75abec06efa92c62ae1074b09ec2c43a863d32e3a35e7939433901b36f490",
+    "processing": "cwebp -quiet -lossless -m 6 -crop 218 870 74 74."
+  },
   "endfield/patches/2.0/monthly-pass.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
     "program": "The Pallid’s End 2.0 Special Program (English)",
@@ -466,6 +506,13 @@
     "description": "Oroberyl",
     "sha256": "2d6cf07174ad8a48cba8b526f1e202aeacacf3fc784eb2caf1d45c524b147cc6",
     "processing": "Original 254×254 transparent WebP from the 2.0 version guide, unchanged."
+  },
+  "endfield/patches/2.0/pallid-anomaly-sign-in.webp": {
+    "source": "https://x.com/AKEndfield/status/2138115360641445997",
+    "description": "Pallid Anomaly sign-in event",
+    "original": "originals/endfield/patches/2.0/pallid-anomaly-sign-in.jpg",
+    "sha256": "eadf43b001b7e9f4df91817f583be31b9f2ad4aba7f4e3abb4b88fd591b69154",
+    "processing": "cwebp -quiet -q 90 -m 6."
   },
   "endfield/patches/2.0/perlica-outfit-icon.webp": {
     "source": "https://www.youtube.com/watch?v=-VuvS4nX5qs",
