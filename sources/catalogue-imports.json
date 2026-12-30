@@ -10736,5 +10736,15 @@
     "url": "https://i.ytimg.com/vi/iklmanGzMqE/maxresdefault.jpg",
     "sha256": "4ab4145855dc0fc218fb4621154eab1d799e5944b8062ae4f7dbdd3ad79cd7c6",
     "importer": "endfield-album-covers"
+  },
+  "content-art/endfield-43598ec9261ff74c005d554630c9cbb16822e54ce968cae29e12225c4b1e5e3a-thumb.webp": {
+    "url": "https://web-static.hg-cdn.com/upload/image/20261229/25a4232a52f8dc65609ea1782c8f3334.jpg",
+    "sha256": "395987b9e3040a718e27fc4acb5954ce61786b0379d38ab80a4a7217025734f0",
+    "importer": "endfield-news-covers"
+  },
+  "content-art/endfield-43598ec9261ff74c005d554630c9cbb16822e54ce968cae29e12225c4b1e5e3a.webp": {
+    "url": "https://web-static.hg-cdn.com/upload/image/20261229/25a4232a52f8dc65609ea1782c8f3334.jpg",
+    "sha256": "395987b9e3040a718e27fc4acb5954ce61786b0379d38ab80a4a7217025734f0",
+    "importer": "endfield-news-covers"
   }
 }
