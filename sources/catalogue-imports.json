@@ -10754,5 +10754,15 @@
   "headhunting-banner-images/CN 5192-2.webp": {
     "url": "https://web.hycdn.cn/upload/image/20261229/9e418be23a00a5443a61dcb96462e02c.jpg",
     "sha256": "155e30d1f6154667b026f08f7a189c4d62183791089f3d518bbbae2243f2db63"
+  },
+  "content-art/pack-promo-a918af0661d6a09ce33186e1.webp": {
+    "url": "https://web.hycdn.cn/upload/image/20261229/6fae1f5f279dff91e78831c9e9c33769.jpg",
+    "sha256": "3e35b47584445df09c8b16c00090e227829bd304f738605a2f6fc469f5119586",
+    "importer": "pack-art"
+  },
+  "content-art/pack-promo-c8c688103f734abea5419f6c.webp": {
+    "url": "https://web.hycdn.cn/upload/image/20261229/d4a919fbc15a7de5f8c6404f16900d89.jpg",
+    "sha256": "4465601e0e1b32869d164f8ffeabc507977f2414115abc62a4c4ee42c12e7efa",
+    "importer": "pack-art"
   }
 }
