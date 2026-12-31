@@ -10746,5 +10746,13 @@
     "url": "https://web-static.hg-cdn.com/upload/image/20261229/25a4232a52f8dc65609ea1782c8f3334.jpg",
     "sha256": "395987b9e3040a718e27fc4acb5954ce61786b0379d38ab80a4a7217025734f0",
     "importer": "endfield-news-covers"
+  },
+  "event-poster/CN 5192-1.webp": {
+    "url": "https://web.hycdn.cn/upload/image/20261229/caecb7a22e057ad58a71bb169094fe7b.jpg",
+    "sha256": "5ac06984402c431492af22f4ece7d8219cb4648f971bc944ae9e1808d2650b0a"
+  },
+  "headhunting-banner-images/CN 5192-2.webp": {
+    "url": "https://web.hycdn.cn/upload/image/20261229/9e418be23a00a5443a61dcb96462e02c.jpg",
+    "sha256": "155e30d1f6154667b026f08f7a189c4d62183791089f3d518bbbae2243f2db63"
   }
 }
