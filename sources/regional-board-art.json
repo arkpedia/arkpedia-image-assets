@@ -19,6 +19,16 @@
       "bytes": 2958034
     }
   },
+  "regional-board-art/jp/142bb42433c32360b9dbc0a6c3cc85388f6d83c5.webp": {
+    "server": "jp",
+    "subject": "Standard Pool #183 (Global)",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261224/e2112e6b1d37670b1072b5128139ce25.png",
+    "sha1": "142bb42433c32360b9dbc0a6c3cc85388f6d83c5",
+    "downloaded": {
+      "sha1": "3f85506b68f2f8228978d6324631f7a1f0fe2805",
+      "bytes": 2039901
+    }
+  },
   "regional-board-art/jp/1f77a3f42672df9dd6cb412c7d14c43e8a26511b.webp": {
     "server": "jp",
     "subject": "Positional Football Championship",
@@ -477,6 +487,16 @@
     "downloaded": {
       "sha1": "18408e0ba8f2f594af60adeaa02692909059f977",
       "bytes": 1284055
+    }
+  },
+  "regional-board-art/kr/4163e55c08137b273dce7e4647e02a078e00879b.webp": {
+    "server": "kr",
+    "subject": "Standard Pool #183 (Global)",
+    "url": "https://ark-kr-static-online-1300509597.yo-star.com/announce/images/20261230/174760c60de659a04da5e4f9b7c04753.jpg",
+    "sha1": "4163e55c08137b273dce7e4647e02a078e00879b",
+    "downloaded": {
+      "sha1": "4163e55c08137b273dce7e4647e02a078e00879b",
+      "bytes": 1210561
     }
   },
   "regional-board-art/kr/41b6979aafcca2b550d8689b2eb46f029a1e85f1.webp": {
