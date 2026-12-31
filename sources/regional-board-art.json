@@ -109,6 +109,16 @@
       "bytes": 2244632
     }
   },
+  "regional-board-art/jp/4d35cb2c8e7eca44bed39568a9617519f8bc7a08.webp": {
+    "server": "jp",
+    "subject": "Standard Pool #183 (Global)",
+    "url": "https://ark-jp-static-online.yo-star.com/announce/images/20261224/59fcc76af6c8a26ebc65ab7306369ea7.png",
+    "sha1": "4d35cb2c8e7eca44bed39568a9617519f8bc7a08",
+    "downloaded": {
+      "sha1": "5ba57417e9140a05007af79173e19b32b5c787d6",
+      "bytes": 2138118
+    }
+  },
   "regional-board-art/jp/50e8551e8d6857bf1a0ea6ae3d0dd99a95df9f9e.webp": {
     "server": "jp",
     "subject": "Standard Pool #177 (Global)",
