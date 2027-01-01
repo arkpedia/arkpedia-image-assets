@@ -1,0 +1,1089 @@
+{
+  "version": 1,
+  "storyRevision": "cd758bf6e2f24b61805c019f63c70f64c2940dc2",
+  "source": "User-supplied Arknights movie and animated illustration exports. Game media remains the property of its respective rights holders.",
+  "movies": "Decode each JSON array in order using standard padded base64. Each element holds 49,152 bytes except the final element. Verify the decoded MP4 size and SHA-256 before playback. The H.264 conversion preserves AAC audio, frame count and presentation timestamps.",
+  "illustrations": "Scene timelines and texture indices follow the exported animation bundles. Resolve each texture relative to its scene document.",
+  "files": {
+    "illustrations/act3mainss_01/act3mainss_01[ui].json": {
+      "bytes": 901307,
+      "sha256": "c59758e53a36ecca5e59e9e8c056d019817a76289acf3f0483947015b5ad1543",
+      "bundleSource": {
+        "bytes": 3484036,
+        "sha256": "c6369648c3de14d17937ecfc45e550b46bcff0518dcdbcc5eb69ab6280e1d205"
+      },
+      "timingSource": {
+        "bytes": 89512,
+        "sha256": "08eff5ed2ca9c0830533c558bb2bd6aafce54d49616f8da725a3e02bf63c7bde"
+      }
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/0.png": {
+      "bytes": 1274848,
+      "sha256": "edd11c6fe4b1080189db2001ad77c28e8491f7938b04140e9282761a25706c68",
+      "width": 1344,
+      "height": 1024
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/1.png": {
+      "bytes": 1153791,
+      "sha256": "61ea556646100d92ac2f94835a6046608291b77b80908198d2214e41f6291d7a",
+      "width": 1560,
+      "height": 960
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/10.png": {
+      "bytes": 10623,
+      "sha256": "284ff83d2cb783f396f79d726861c396cfcafbdb6c181406cd92e883b76e5ee0",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/11.png": {
+      "bytes": 49528,
+      "sha256": "ef33d97c1d1eab76e269e41b43b94c039cd952c0ecb592f28a8fea0b4f949d23",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/12.png": {
+      "bytes": 981,
+      "sha256": "0fa7dc765406a7272406ffdac945fdf6f7bea65a396d959934bf5c1a07de12a5",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/13.png": {
+      "bytes": 54038,
+      "sha256": "8c1de7b52a75a03a480ef22e9654323839abf5f7d126e0ac6c6e1aa6586a3547",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/14.png": {
+      "bytes": 40881,
+      "sha256": "66e04361a83d82a0ff239d609d8b0d268b1925f756ee3f1681041a85d6b1b64b",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/15.png": {
+      "bytes": 25238,
+      "sha256": "b20d2ce221c3329523577360150c814def851e99fd3b699fb3a30bff27adf9b5",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/16.png": {
+      "bytes": 8332,
+      "sha256": "42dfb89225b01076955cf9041f6a990529274db78b5ff7d7b25b68d591485ac3",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/17.png": {
+      "bytes": 4100,
+      "sha256": "cdf5ab6cb5d4d19a0592be8a48df16796582373d73a51f1528a905e3a7726ceb",
+      "width": 128,
+      "height": 64
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/18.png": {
+      "bytes": 80156,
+      "sha256": "eae18a207f808be91855c77c08b022fa0f9bdf20231d68e0f1446f7316e04e73",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/19.png": {
+      "bytes": 23963,
+      "sha256": "21e30b4b9e2082f32ea8b640e8d57c0eee10c0ba31fbc061778112f432310d01",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/2.png": {
+      "bytes": 11032,
+      "sha256": "4813e52f16894fab4c5adcb5fd54005e02b9ec96d53563fb2d35d83b88f04287",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/20.png": {
+      "bytes": 24232,
+      "sha256": "c54182f0c3d9699f622acd40d1dbba8aed711b0b8a77af54f63271a547764476",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/3.png": {
+      "bytes": 1230262,
+      "sha256": "84a5266172aa0e10d8a5d6df1a503c1639425c3c6b2e359ec6692f7c78c49931",
+      "width": 1560,
+      "height": 960
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/4.png": {
+      "bytes": 11265,
+      "sha256": "ae732daac17afece760b9bcf67f1871f22b8fcf2ffa3704fed2473d6d8a8dfae",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/5.png": {
+      "bytes": 554788,
+      "sha256": "f11b5accd2a424f000ff8297a46f6d73920cf254f0031ea5d155268037757c82",
+      "width": 1024,
+      "height": 960
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/6.png": {
+      "bytes": 91397,
+      "sha256": "02f7852002eec2949c37770963f704a75175d174688acd413b033f48bcaae0ba",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/7.png": {
+      "bytes": 77672,
+      "sha256": "a0d7a83c8e1c2cfbd2b245c1685667edfe2fb11fe9138bc6461889825d953cd8",
+      "width": 260,
+      "height": 260
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/8.png": {
+      "bytes": 316498,
+      "sha256": "3446314d3bc1686ff5905b866cce3c582473793ac98a153d3ce2c58463c25546",
+      "width": 344,
+      "height": 964
+    },
+    "illustrations/act3mainss_01/act3mainss_01[ui]/9.png": {
+      "bytes": 473323,
+      "sha256": "17514fcc5b0f6b615973fe0b249702b9624cff04fa274e4b03f25f7645dcacbc",
+      "width": 1024,
+      "height": 952
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui].json": {
+      "bytes": 1519423,
+      "sha256": "fd109c37aed6e41ad2c2ecfec81b8da62305d585d21551f433d5c2f04e4e8e87",
+      "bundleSource": {
+        "bytes": 2509682,
+        "sha256": "c2e0e4102db1e5aedf8630c67667184f5dcb460c2f76e8f385852d85d53e0caa"
+      },
+      "timingSource": {
+        "bytes": 123664,
+        "sha256": "5b3f7371aca8844b12300642108070ca9575b21f916aec382afa44eed3170a94"
+      }
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/0.png": {
+      "bytes": 206308,
+      "sha256": "c36d2546d5ddc3a053597afe3eb6978146ad436c78234ae1b30bc8569bb8055b",
+      "width": 456,
+      "height": 396
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/1.png": {
+      "bytes": 241633,
+      "sha256": "4e5feee1251d391c3f36564dc28efcf3e78e6e8523da6c6eeb4fd4ad664a0eac",
+      "width": 488,
+      "height": 508
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/10.png": {
+      "bytes": 2388082,
+      "sha256": "4936a419c99d1ea51ee680ead02321c8bd7f75cd7db0733f4c1a601b76b9d37d",
+      "width": 1560,
+      "height": 960
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/11.png": {
+      "bytes": 116629,
+      "sha256": "00943a2caa53e7ff14d2129f3247bb31074ca0029ba47988ece192a8b097acd6",
+      "width": 640,
+      "height": 184
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/12.png": {
+      "bytes": 78066,
+      "sha256": "e355e333877d4b40c2ca0b6e063bceb95781a8d780567b228e49f8272ce3aa8a",
+      "width": 260,
+      "height": 260
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/13.png": {
+      "bytes": 3180,
+      "sha256": "2c0ff262c493270c0b9b018a2c6431710146beb28b2783aa8cf6e355efe96d6b",
+      "width": 132,
+      "height": 68
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/14.png": {
+      "bytes": 71213,
+      "sha256": "ebdaaa417ec185b2d826d757a5f04479e2b5587bd1e2e062e09cbe158bd71048",
+      "width": 328,
+      "height": 292
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/15.png": {
+      "bytes": 77894,
+      "sha256": "26e217c7f78c302c040239a70392fd80974dccefd3da059819f73a8885cb274d",
+      "width": 752,
+      "height": 240
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/16.png": {
+      "bytes": 100782,
+      "sha256": "4b164875ad7dda54467e9c9fcf02d4dd02a0bdb387a90b14df0f41199771037e",
+      "width": 260,
+      "height": 352
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/17.png": {
+      "bytes": 227397,
+      "sha256": "8cf1e5c723443c0887ce387ef7894a3f03318a44d89a5720ecb998f9aecf19dc",
+      "width": 516,
+      "height": 460
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/18.png": {
+      "bytes": 86196,
+      "sha256": "9e4ed1af772c495504124498568d7704f9c385bcbf49d32c7a123b6d52d37356",
+      "width": 320,
+      "height": 420
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/19.png": {
+      "bytes": 69160,
+      "sha256": "8239994a5daed38060783c63e5510c8d55c27f0ccc88e79215c8754d1a858278",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/2.png": {
+      "bytes": 176130,
+      "sha256": "2db427196abf7a0a7fe52464cb72e151239a716283ae429bcde67cc62bfb85ff",
+      "width": 248,
+      "height": 520
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/20.png": {
+      "bytes": 31808,
+      "sha256": "649ec658c26c5ac792725409f488304a2805d9e22d0b763acdd20e74f89d2450",
+      "width": 84,
+      "height": 216
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/21.png": {
+      "bytes": 86198,
+      "sha256": "286a1609d4b67b2db40d4d01b23c3f4150b51849988e552db502e2deed9accf4",
+      "width": 400,
+      "height": 312
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/22.png": {
+      "bytes": 7834,
+      "sha256": "2659dec84eb8fcb2a4e2225f55c0a49ef656be9c49c282aaae607a801041d8d9",
+      "width": 48,
+      "height": 96
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/23.png": {
+      "bytes": 153437,
+      "sha256": "70d43f5cde318e2521d6c9eb6661879c81746c4b1106b73749205de0c69e7344",
+      "width": 524,
+      "height": 204
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/24.png": {
+      "bytes": 244736,
+      "sha256": "7699d289d2869cf08716142e1361bf6c63d3394c47759aa425e4c803ca7566d8",
+      "width": 364,
+      "height": 548
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/25.png": {
+      "bytes": 25238,
+      "sha256": "b20d2ce221c3329523577360150c814def851e99fd3b699fb3a30bff27adf9b5",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/26.png": {
+      "bytes": 886,
+      "sha256": "1b0710dfc1e64c4de9aa0054bf13e6b45a2745b5794ffb6d93a7e1e493b5a82a",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/27.png": {
+      "bytes": 874,
+      "sha256": "aa8b1789300a83713c7c3a4c6d45ce792af0bbeb73a5a7f8b097c22b938ef7a2",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/28.png": {
+      "bytes": 981,
+      "sha256": "0fa7dc765406a7272406ffdac945fdf6f7bea65a396d959934bf5c1a07de12a5",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/29.png": {
+      "bytes": 61749,
+      "sha256": "fc37fd0facd943bdc6159009d1b13f143e10720d1613dae3964464d2b6b6e864",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/3.png": {
+      "bytes": 21722,
+      "sha256": "39ff35589a0f369d3b3bac93cd774324418b2b376ef4dd9f04d05cfa10ec27a1",
+      "width": 132,
+      "height": 220
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/30.png": {
+      "bytes": 8332,
+      "sha256": "42dfb89225b01076955cf9041f6a990529274db78b5ff7d7b25b68d591485ac3",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/31.png": {
+      "bytes": 96664,
+      "sha256": "cb26442835f0417a28ad8e8f0c666f08db7f86d11664e6670a44502b11e40e71",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/32.png": {
+      "bytes": 49528,
+      "sha256": "ef33d97c1d1eab76e269e41b43b94c039cd952c0ecb592f28a8fea0b4f949d23",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/33.png": {
+      "bytes": 6046,
+      "sha256": "cfe9bb8d9b333f01436861ec23fbbe18b6eec631d6a15fbb47a5535e9959d19d",
+      "width": 196,
+      "height": 100
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/34.png": {
+      "bytes": 15733,
+      "sha256": "353f06a84f9d4475596668f4a5875c6aabb74ad281bfc63f98bc5d82b97c230e",
+      "width": 260,
+      "height": 260
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/35.png": {
+      "bytes": 54038,
+      "sha256": "8c1de7b52a75a03a480ef22e9654323839abf5f7d126e0ac6c6e1aa6586a3547",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/36.png": {
+      "bytes": 8979,
+      "sha256": "17d22507c5784c0de4b995d99534f43037caca255ee8905f12d131b868d4f4fb",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/37.png": {
+      "bytes": 20016,
+      "sha256": "eb8dc14c18243cee3a96c0c6027c45fbc7433399b69d8bef9c5716a858175433",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/38.png": {
+      "bytes": 47003,
+      "sha256": "06dd6914b97db7e8de662498c83e3f80f5a56775fe918e7e8a0ef687581307a1",
+      "width": 132,
+      "height": 516
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/39.png": {
+      "bytes": 12204,
+      "sha256": "348e51d460a54b1246d76c1e0e72f0e41f38b2661ba5101e2d1e266a168ebcd9",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/4.png": {
+      "bytes": 262364,
+      "sha256": "b7cc525f0f7a217d3af590ff810d91addc2d2f3c209c4366532c68c4f78596b2",
+      "width": 428,
+      "height": 508
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/40.png": {
+      "bytes": 10623,
+      "sha256": "284ff83d2cb783f396f79d726861c396cfcafbdb6c181406cd92e883b76e5ee0",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/41.png": {
+      "bytes": 5933,
+      "sha256": "5d262bd25b3a106c44290cf6b810408535ac41efcb3d23909fb21d2262078149",
+      "width": 132,
+      "height": 260
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/42.png": {
+      "bytes": 24218,
+      "sha256": "3dcca37abd712eaa062891f0d05475b05d1db764d7b1b11b3dc804e3bf3a6b7a",
+      "width": 260,
+      "height": 260
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/5.png": {
+      "bytes": 73829,
+      "sha256": "f11720afe6b87a67269edd46f059c898e91d6624ed73bc562bfd0fd74584268b",
+      "width": 240,
+      "height": 240
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/6.png": {
+      "bytes": 103136,
+      "sha256": "69b101646f41f5879005f4ceac407b0cd58286d20e957d457e2e74c26c945616",
+      "width": 128,
+      "height": 540
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/7.png": {
+      "bytes": 27889,
+      "sha256": "8abb18e9a76226cf16d13bb2ac70d2fc9a1c1c6bbda167e9b193780f42645ced",
+      "width": 292,
+      "height": 88
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/8.png": {
+      "bytes": 148896,
+      "sha256": "02f7fe2b35956e19b038b3940da7746df5e4b355860c0ba8f0b49cc476ddd54b",
+      "width": 384,
+      "height": 496
+    },
+    "illustrations/act3mainss_02/act3mainss_02[ui]/9.png": {
+      "bytes": 423331,
+      "sha256": "659610302bb4b7bdeea62c7e7007bb3d360e0e6c95553794e7474dcca8406d8f",
+      "width": 528,
+      "height": 544
+    },
+    "illustrations/act47side_01/act47side_01[ui].json": {
+      "bytes": 145571,
+      "sha256": "e5cf046f1155fd49c8df008e1de7829c8a1347bafa0b34be20e9f44069c046d5",
+      "bundleSource": {
+        "bytes": 1705960,
+        "sha256": "f2648bb5373789b6e8797f0679240100a41c0fa0080b485753d16844f9025da2"
+      },
+      "timingSource": {
+        "bytes": 50307,
+        "sha256": "4728345d8f1331e5ce0a8cfd8bec1fd72e5cfb96d9546f68cc88c54af9cb66b8"
+      }
+    },
+    "illustrations/act47side_01/act47side_01[ui]/0.png": {
+      "bytes": 555083,
+      "sha256": "1a04c3611ef704d68fa6fc4ffa33253d8e2dbe4a8c39091513263aa39fbaff96",
+      "width": 936,
+      "height": 524
+    },
+    "illustrations/act47side_01/act47side_01[ui]/1.png": {
+      "bytes": 349277,
+      "sha256": "358dbd1af914d73f07949f50419d0a08f1cc4caf609b9b02a0fd3f4a6d26a1f1",
+      "width": 748,
+      "height": 444
+    },
+    "illustrations/act47side_01/act47side_01[ui]/10.png": {
+      "bytes": 660726,
+      "sha256": "a5e90826e2f9797b5011ad6d5dfb23ce957076042457c88516efa3528986e260",
+      "width": 960,
+      "height": 540
+    },
+    "illustrations/act47side_01/act47side_01[ui]/11.png": {
+      "bytes": 316510,
+      "sha256": "9e1a90e4f00ea9ca98f94d6635434a6c424efd74fe443dc97e8aee6d00bf7b77",
+      "width": 332,
+      "height": 720
+    },
+    "illustrations/act47side_01/act47side_01[ui]/12.png": {
+      "bytes": 134411,
+      "sha256": "60d207a14131e04c37793cb7d93cb9f7bed814138af1dd7ae237563f7b58796e",
+      "width": 516,
+      "height": 244
+    },
+    "illustrations/act47side_01/act47side_01[ui]/13.png": {
+      "bytes": 15431,
+      "sha256": "16d443ce538a3d269996f5d100bf16fb59ed5be1f3c7f7f2dfe409f4e49ea1d4",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act47side_01/act47side_01[ui]/14.png": {
+      "bytes": 221711,
+      "sha256": "e3c37cebadcedc32636ab4cd4e141da4de435994c199618b744bff4bb352a5df",
+      "width": 356,
+      "height": 672
+    },
+    "illustrations/act47side_01/act47side_01[ui]/15.png": {
+      "bytes": 10623,
+      "sha256": "284ff83d2cb783f396f79d726861c396cfcafbdb6c181406cd92e883b76e5ee0",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act47side_01/act47side_01[ui]/16.png": {
+      "bytes": 49528,
+      "sha256": "ef33d97c1d1eab76e269e41b43b94c039cd952c0ecb592f28a8fea0b4f949d23",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act47side_01/act47side_01[ui]/17.png": {
+      "bytes": 92632,
+      "sha256": "82aed0e353bd3c25389d994168d8ca965b4af4d3c2a525f00e487ae6617da3dc",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act47side_01/act47side_01[ui]/18.png": {
+      "bytes": 80156,
+      "sha256": "eae18a207f808be91855c77c08b022fa0f9bdf20231d68e0f1446f7316e04e73",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act47side_01/act47side_01[ui]/19.png": {
+      "bytes": 61749,
+      "sha256": "fc37fd0facd943bdc6159009d1b13f143e10720d1613dae3964464d2b6b6e864",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act47side_01/act47side_01[ui]/2.png": {
+      "bytes": 84574,
+      "sha256": "380b3cacb8add2ab06195f246ddf6f05e7b1751e5aca203ce842f6408ff1c130",
+      "width": 600,
+      "height": 304
+    },
+    "illustrations/act47side_01/act47side_01[ui]/20.png": {
+      "bytes": 23963,
+      "sha256": "21e30b4b9e2082f32ea8b640e8d57c0eee10c0ba31fbc061778112f432310d01",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act47side_01/act47side_01[ui]/3.png": {
+      "bytes": 249686,
+      "sha256": "910b0ca3217267987d3bd570024388fff1578a4eb8e22f2e75691d6407f3bd49",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act47side_01/act47side_01[ui]/4.png": {
+      "bytes": 2603,
+      "sha256": "2c04595288e71af412a279d7ce92a8d3af511433d4288c67de793abae0ed012c",
+      "width": 44,
+      "height": 32
+    },
+    "illustrations/act47side_01/act47side_01[ui]/5.png": {
+      "bytes": 2352,
+      "sha256": "2fce751de4a8c640fb3b18b717253d01c4274900a8baea71552534c50b84b7d4",
+      "width": 40,
+      "height": 32
+    },
+    "illustrations/act47side_01/act47side_01[ui]/6.png": {
+      "bytes": 287801,
+      "sha256": "02a60c5696e1fdb31502f7d822f8f15d3a20b0be53a9a2de874579c74847682d",
+      "width": 700,
+      "height": 392
+    },
+    "illustrations/act47side_01/act47side_01[ui]/7.png": {
+      "bytes": 228828,
+      "sha256": "938c330ddedd76a105444e591e39376db6629b5182d10cd3f00251e0b7a0cccb",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act47side_01/act47side_01[ui]/8.png": {
+      "bytes": 124797,
+      "sha256": "6b6c7b2fdcc26ecc281a6dd3b39b6e79a921aa26f8d0305caf84f251148e5227",
+      "width": 704,
+      "height": 176
+    },
+    "illustrations/act47side_01/act47side_01[ui]/9.png": {
+      "bytes": 92241,
+      "sha256": "3377b1768b7bc643a4be69bb96182d0527c1c13c074d857d0feadabf399ca1fe",
+      "width": 196,
+      "height": 376
+    },
+    "illustrations/act49side_01/act49side_01[ui].json": {
+      "bytes": 1039451,
+      "sha256": "90ae4ba51ca64efb905cb2b4f5739412789a0c93297aed11e8f05050e094c5e2",
+      "bundleSource": {
+        "bytes": 2840201,
+        "sha256": "0fa76c1584d0718a2135b5b56805234cd4376cb7017580c236e8d388f65fb20d"
+      },
+      "timingSource": {
+        "bytes": 160856,
+        "sha256": "642db1244ac7708fb1620949e2be69b9cb7395e299bbf0131c04b37b99d96352"
+      }
+    },
+    "illustrations/act49side_01/act49side_01[ui]/0.png": {
+      "bytes": 708720,
+      "sha256": "595a0d3254d928ae6f490566411879c927aca1da15eb6815548a7ede247fbe41",
+      "width": 768,
+      "height": 728
+    },
+    "illustrations/act49side_01/act49side_01[ui]/1.png": {
+      "bytes": 126355,
+      "sha256": "e65c0b41740f84ecccd0b05b42ebb443d1f66dca9733d8a9f28903966a632355",
+      "width": 300,
+      "height": 300
+    },
+    "illustrations/act49side_01/act49side_01[ui]/10.png": {
+      "bytes": 85,
+      "sha256": "3979c40b2cf0a29acc79b1485e0729e4bde4ca5663185f1f59708c179cefd2fe",
+      "width": 12,
+      "height": 12
+    },
+    "illustrations/act49side_01/act49side_01[ui]/11.png": {
+      "bytes": 438169,
+      "sha256": "4bf5c041af696f05a95199795c042b21c9e3702b62fb3d8753fb6dce0abcd3bd",
+      "width": 480,
+      "height": 720
+    },
+    "illustrations/act49side_01/act49side_01[ui]/12.png": {
+      "bytes": 119210,
+      "sha256": "0327f65b9ad060200b1220bf2ad7b6ec98cb6e462e052b33906e1eb16eb48ef7",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act49side_01/act49side_01[ui]/13.png": {
+      "bytes": 80609,
+      "sha256": "b036b552ea9f0195fcef1524b981471dff0e7bea87e20bde35f6186d7d242f91",
+      "width": 300,
+      "height": 300
+    },
+    "illustrations/act49side_01/act49side_01[ui]/14.png": {
+      "bytes": 2726,
+      "sha256": "3441fefc7167f69a7251132e850f059952f922eedf7a387d19f86dce6dd8b01f",
+      "width": 156,
+      "height": 168
+    },
+    "illustrations/act49side_01/act49side_01[ui]/15.png": {
+      "bytes": 124561,
+      "sha256": "9de8ef6731f51d94bc0db47c8aced745271a0f364c63eb0b33bdbf16ff375cf6",
+      "width": 344,
+      "height": 368
+    },
+    "illustrations/act49side_01/act49side_01[ui]/16.png": {
+      "bytes": 6866,
+      "sha256": "102a3f5d6dbd431767ec2e96e171dc813f296b133322c974771f12644bcf483f",
+      "width": 416,
+      "height": 360
+    },
+    "illustrations/act49side_01/act49side_01[ui]/17.png": {
+      "bytes": 97125,
+      "sha256": "b3bbf10ffabae244096435a0e7c2803d41117ed4ab8006b68af83445c0d12eab",
+      "width": 304,
+      "height": 216
+    },
+    "illustrations/act49side_01/act49side_01[ui]/18.png": {
+      "bytes": 335321,
+      "sha256": "a54f6ccb45cf9c2e5b5f11595a616b0e1769008b5d60f1d0ae5d5f99cbb6de77",
+      "width": 768,
+      "height": 340
+    },
+    "illustrations/act49side_01/act49side_01[ui]/19.png": {
+      "bytes": 135056,
+      "sha256": "24956abdc54a674b8d778fb0e255afb1502a6e0797614ff728eb1c11c6705dc1",
+      "width": 280,
+      "height": 356
+    },
+    "illustrations/act49side_01/act49side_01[ui]/2.png": {
+      "bytes": 5906,
+      "sha256": "2555defea5b4495f9faa3d3d47a1c088cd3079f68614346462f0c592491c2bbc",
+      "width": 300,
+      "height": 412
+    },
+    "illustrations/act49side_01/act49side_01[ui]/20.png": {
+      "bytes": 200006,
+      "sha256": "2477f19bb85a28c28e619512832c9d10ab33df7b0305a4f73147c96709842583",
+      "width": 700,
+      "height": 600
+    },
+    "illustrations/act49side_01/act49side_01[ui]/21.png": {
+      "bytes": 49034,
+      "sha256": "ae0cc3d461a6fd47325c462e1b2724b3e4f3eb7ae607b4a28756062c38659f80",
+      "width": 200,
+      "height": 200
+    },
+    "illustrations/act49side_01/act49side_01[ui]/22.png": {
+      "bytes": 112891,
+      "sha256": "53debd8696c2ad97190a1a7aad0d0f34cee3f025160c29b4455f9bfa9bc9e862",
+      "width": 272,
+      "height": 308
+    },
+    "illustrations/act49side_01/act49side_01[ui]/23.png": {
+      "bytes": 147824,
+      "sha256": "7e4e850ae8a43de922f2ce40e1e1ff32e6932d394600fee898a3c5575164e511",
+      "width": 640,
+      "height": 480
+    },
+    "illustrations/act49side_01/act49side_01[ui]/24.png": {
+      "bytes": 120663,
+      "sha256": "27847ba1c2bfc2d27f396e1fd978b0f1fee6f7b68b663e301c5a2f7b7fbb0d36",
+      "width": 516,
+      "height": 184
+    },
+    "illustrations/act49side_01/act49side_01[ui]/25.png": {
+      "bytes": 10623,
+      "sha256": "284ff83d2cb783f396f79d726861c396cfcafbdb6c181406cd92e883b76e5ee0",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act49side_01/act49side_01[ui]/26.png": {
+      "bytes": 49528,
+      "sha256": "ef33d97c1d1eab76e269e41b43b94c039cd952c0ecb592f28a8fea0b4f949d23",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act49side_01/act49side_01[ui]/27.png": {
+      "bytes": 23963,
+      "sha256": "21e30b4b9e2082f32ea8b640e8d57c0eee10c0ba31fbc061778112f432310d01",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act49side_01/act49side_01[ui]/28.png": {
+      "bytes": 909,
+      "sha256": "8d6d16767bc4630b579d2e9d52ccaf23f200c87cf0b18791b9756e49c9229584",
+      "width": 128,
+      "height": 64
+    },
+    "illustrations/act49side_01/act49side_01[ui]/29.png": {
+      "bytes": 88800,
+      "sha256": "ddb1c50b18c402b76509c6feac3789c3f0b93ab7b1c1655bf0c7b4cb00bdf0b0",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act49side_01/act49side_01[ui]/3.png": {
+      "bytes": 1532040,
+      "sha256": "8386c1d482be6335c897c7cc5acd5c47467972f91f58a6c18804d02f030b7f3b",
+      "width": 1844,
+      "height": 620
+    },
+    "illustrations/act49side_01/act49side_01[ui]/30.png": {
+      "bytes": 20016,
+      "sha256": "eb8dc14c18243cee3a96c0c6027c45fbc7433399b69d8bef9c5716a858175433",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act49side_01/act49side_01[ui]/31.png": {
+      "bytes": 61749,
+      "sha256": "fc37fd0facd943bdc6159009d1b13f143e10720d1613dae3964464d2b6b6e864",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act49side_01/act49side_01[ui]/32.png": {
+      "bytes": 11109,
+      "sha256": "345a840455af8d6d4a0fba0a77b89096cf85c4e67508fde028ae7ed8dda2fa7e",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act49side_01/act49side_01[ui]/33.png": {
+      "bytes": 887,
+      "sha256": "b6544b0496660761f372743d0a653bb2cdf6fe7ce85e52c348bf9c7f8a985e38",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act49side_01/act49side_01[ui]/34.png": {
+      "bytes": 15733,
+      "sha256": "353f06a84f9d4475596668f4a5875c6aabb74ad281bfc63f98bc5d82b97c230e",
+      "width": 260,
+      "height": 260
+    },
+    "illustrations/act49side_01/act49side_01[ui]/35.png": {
+      "bytes": 47708,
+      "sha256": "ced0bcfb19442a7b01fae07f02b6f121b5e2c5f4bb67bb4739b3d16535b41a0f",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act49side_01/act49side_01[ui]/36.png": {
+      "bytes": 111391,
+      "sha256": "88c44ad26bdc1525f17efc1f03db05171b8a0fa1039f99d8707cd358b15e2703",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act49side_01/act49side_01[ui]/37.png": {
+      "bytes": 4100,
+      "sha256": "cdf5ab6cb5d4d19a0592be8a48df16796582373d73a51f1528a905e3a7726ceb",
+      "width": 128,
+      "height": 64
+    },
+    "illustrations/act49side_01/act49side_01[ui]/38.png": {
+      "bytes": 92632,
+      "sha256": "82aed0e353bd3c25389d994168d8ca965b4af4d3c2a525f00e487ae6617da3dc",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act49side_01/act49side_01[ui]/39.png": {
+      "bytes": 55480,
+      "sha256": "72e50fccb2062db7a7c0ba175379e08d0cbde0c0ced25570ea0adc33be823bca",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act49side_01/act49side_01[ui]/4.png": {
+      "bytes": 13709,
+      "sha256": "3df2d787437163669c78c9057b94b8faa8282bc23d832ff990ab35752ab42953",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act49side_01/act49side_01[ui]/40.png": {
+      "bytes": 34514,
+      "sha256": "60cfefd4cf43971f5c55d669f9e4540a7381151b42abbfdd4ffbde8820f8b055",
+      "width": 140,
+      "height": 140
+    },
+    "illustrations/act49side_01/act49side_01[ui]/5.png": {
+      "bytes": 87325,
+      "sha256": "12c387dd14e1086b20c164fc6924f1a88b9de57ec1d15dd7a4e9d5e9cdd5e4fb",
+      "width": 304,
+      "height": 228
+    },
+    "illustrations/act49side_01/act49side_01[ui]/6.png": {
+      "bytes": 1245638,
+      "sha256": "0676df70dbb478e6119c95616951134e455c5e35e470b42804109cff6d481192",
+      "width": 1280,
+      "height": 720
+    },
+    "illustrations/act49side_01/act49side_01[ui]/7.png": {
+      "bytes": 131795,
+      "sha256": "16b844dc34d7036894530fccf28316ed5d933c350e3891ad54d5ee873d434c19",
+      "width": 300,
+      "height": 320
+    },
+    "illustrations/act49side_01/act49side_01[ui]/8.png": {
+      "bytes": 26214,
+      "sha256": "86fe3115bef9fa9a24e91fc9370bb16e5ea2fbe2abd2d8948a29280ebb9f2acf",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act49side_01/act49side_01[ui]/9.png": {
+      "bytes": 64953,
+      "sha256": "0d968074d236895c75377daa619377b37662199665fd77f8c07b1836f9437596",
+      "width": 280,
+      "height": 132
+    },
+    "illustrations/act49side_02/act49side_02[ui].json": {
+      "bytes": 36942,
+      "sha256": "c60dca2ea730577d6bddda840c79985a9ac6f16dcd2c62023006e372bc8a766a",
+      "bundleSource": {
+        "bytes": 386392,
+        "sha256": "5d3d406cf23044b2a39ebb7a00fb0610be42cfa840aa51257a319aeab20dc1a2"
+      },
+      "timingSource": {
+        "bytes": 18273,
+        "sha256": "0007006151c40daf13843b2791eb374614e1216d46ca8e33324c1650e275e7c5"
+      }
+    },
+    "illustrations/act49side_02/act49side_02[ui]/0.png": {
+      "bytes": 126355,
+      "sha256": "e65c0b41740f84ecccd0b05b42ebb443d1f66dca9733d8a9f28903966a632355",
+      "width": 300,
+      "height": 300
+    },
+    "illustrations/act49side_02/act49side_02[ui]/1.png": {
+      "bytes": 85,
+      "sha256": "3979c40b2cf0a29acc79b1485e0729e4bde4ca5663185f1f59708c179cefd2fe",
+      "width": 12,
+      "height": 12
+    },
+    "illustrations/act49side_02/act49side_02[ui]/2.png": {
+      "bytes": 200006,
+      "sha256": "2477f19bb85a28c28e619512832c9d10ab33df7b0305a4f73147c96709842583",
+      "width": 700,
+      "height": 600
+    },
+    "illustrations/act49side_02/act49side_02[ui]/3.png": {
+      "bytes": 147824,
+      "sha256": "7e4e850ae8a43de922f2ce40e1e1ff32e6932d394600fee898a3c5575164e511",
+      "width": 640,
+      "height": 480
+    },
+    "illustrations/act49side_02/act49side_02[ui]/4.png": {
+      "bytes": 909,
+      "sha256": "8d6d16767bc4630b579d2e9d52ccaf23f200c87cf0b18791b9756e49c9229584",
+      "width": 128,
+      "height": 64
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui].json": {
+      "bytes": 126021,
+      "sha256": "dd75d28ad78130db0fadd8bcc044640026a6903f3c37ea5312957f97c549cacb",
+      "bundleSource": {
+        "bytes": 3350838,
+        "sha256": "df6f19964e6120749d75c83d9e70852c2e940c8b34389a6913e639a4d03bc732"
+      },
+      "timingSource": {
+        "bytes": 121725,
+        "sha256": "cde703dadb8633d5c9b6ed529cc73f3962e88884e47ff69f2da10c85fe4c9ddb"
+      }
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/0.png": {
+      "bytes": 88850,
+      "sha256": "efe46ad744d5f406ac8e96202f2947da5d896f22f8934b76b7fc7874ed5bc195",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/1.png": {
+      "bytes": 257153,
+      "sha256": "c9a585398b70fcb885d80b55ec466384183bafca34aa3c53b23e58647d495016",
+      "width": 472,
+      "height": 616
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/10.png": {
+      "bytes": 1646,
+      "sha256": "89304ca6395c116d82bacc0ed001c3791136a6e8776acf4b29ba745fa3277e79",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/11.png": {
+      "bytes": 137668,
+      "sha256": "c4feaeda668aa7ec79fe001cf4c5d6ad2cbd5c063e12e6cffbe7c1f2f37bf2d3",
+      "width": 396,
+      "height": 384
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/12.png": {
+      "bytes": 223734,
+      "sha256": "6696f44464a5244f1f60c276006f030c28b58d915a18ed7a7322fb9b966f699c",
+      "width": 532,
+      "height": 496
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/13.png": {
+      "bytes": 1537544,
+      "sha256": "0525eef4014e5d101a2cfc3cd4a230a1048c6119d0f6956765a100a0546c8205",
+      "width": 1280,
+      "height": 720
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/14.png": {
+      "bytes": 48252,
+      "sha256": "87f7c107bbfeb593a648b7408c48198396c0c22caadc19b9d22e7908e0f72d73",
+      "width": 144,
+      "height": 320
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/15.png": {
+      "bytes": 1691219,
+      "sha256": "607b909881fe3f0a2d039f92c7655223b610c55d0c19b8b02c30343fbf0fb7b5",
+      "width": 1280,
+      "height": 720
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/16.png": {
+      "bytes": 1352372,
+      "sha256": "e26dcd00cc972e4979a5ab5bf76d6fa634f7cb50b2198dde9f9797fd98633906",
+      "width": 1280,
+      "height": 720
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/17.png": {
+      "bytes": 535503,
+      "sha256": "33207819996f57176e14b241ae1f25dc32e1a0b3ca35d112cd6cf166cd53e238",
+      "width": 696,
+      "height": 608
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/18.png": {
+      "bytes": 47003,
+      "sha256": "06dd6914b97db7e8de662498c83e3f80f5a56775fe918e7e8a0ef687581307a1",
+      "width": 132,
+      "height": 516
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/19.png": {
+      "bytes": 80156,
+      "sha256": "eae18a207f808be91855c77c08b022fa0f9bdf20231d68e0f1446f7316e04e73",
+      "width": 512,
+      "height": 512
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/2.png": {
+      "bytes": 107492,
+      "sha256": "7c6d5499a54cafdd54e0c44c73dd385650809b5deb56b65ac0ca6dba0a1e8af3",
+      "width": 200,
+      "height": 300
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/20.png": {
+      "bytes": 1365,
+      "sha256": "58f861ac564ddf00be9d7f930ab75fe7a771a5aea2aa7341c42c4da9712be3cb",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/21.png": {
+      "bytes": 47708,
+      "sha256": "ced0bcfb19442a7b01fae07f02b6f121b5e2c5f4bb67bb4739b3d16535b41a0f",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/22.png": {
+      "bytes": 25238,
+      "sha256": "b20d2ce221c3329523577360150c814def851e99fd3b699fb3a30bff27adf9b5",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/23.png": {
+      "bytes": 24232,
+      "sha256": "c54182f0c3d9699f622acd40d1dbba8aed711b0b8a77af54f63271a547764476",
+      "width": 128,
+      "height": 128
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/24.png": {
+      "bytes": 20016,
+      "sha256": "eb8dc14c18243cee3a96c0c6027c45fbc7433399b69d8bef9c5716a858175433",
+      "width": 256,
+      "height": 256
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/3.png": {
+      "bytes": 334696,
+      "sha256": "ecab0ce98b1d7cd2f7fc59ebe550e44976f3e2a2f046f7acf0e295c81be5de84",
+      "width": 484,
+      "height": 524
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/4.png": {
+      "bytes": 292118,
+      "sha256": "efae81fd56e681da355651705ce394062f6cb5abc94046f88cf74bf9350112ab",
+      "width": 512,
+      "height": 288
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/5.png": {
+      "bytes": 1549064,
+      "sha256": "a50b007fbe4a6e8e14865b57733a0024129bb43534e8b102029d729db46bf61e",
+      "width": 1280,
+      "height": 720
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/6.png": {
+      "bytes": 65201,
+      "sha256": "46e8fbe11b5a4cbd40ba604f0d44110ca34aa6b7d6181e3e6081b38c8981ec98",
+      "width": 232,
+      "height": 228
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/7.png": {
+      "bytes": 145666,
+      "sha256": "ad7362b8104601d2a7972f274d3b1c4fa717c174a69a7f1a4e7c7e61d7cd8d85",
+      "width": 364,
+      "height": 212
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/8.png": {
+      "bytes": 1206420,
+      "sha256": "cd0f0ea9ef7b51769bd5e4e00c94b006e724962138fb9780da9fe96514b15b9a",
+      "width": 1280,
+      "height": 720
+    },
+    "illustrations/act4mainss_01/act4mainss_01[ui]/9.png": {
+      "bytes": 138770,
+      "sha256": "c3fffe02cfe8c9675c4bbf2bd43d12f5b89db028f1eb2de8d6c2222ac71fbe77",
+      "width": 388,
+      "height": 196
+    },
+    "videos/01.mp4.json": {
+      "bytes": 11901783,
+      "sha256": "8f6c0d3ceb6b2d9405b90024e72b9f5e525e7914ce507f7fee20165b3277b90e",
+      "decoded": {
+        "bytes": 8925926,
+        "sha256": "82008150adbfab4c6560a7e728a09c69f9f7d069b02a5053522d34110f05603f"
+      },
+      "source": {
+        "bytes": 17286443,
+        "sha256": "92ea10de4cc82f7eb972d4f3687ea6de3660fd22cebf0c450058372b819df4c6"
+      }
+    },
+    "videos/02.mp4.json": {
+      "bytes": 26227040,
+      "sha256": "b19ca5c2d426b1a1b913805af6bbe37376f17c25f7ae42e0253d3e525ca84c87",
+      "decoded": {
+        "bytes": 19669377,
+        "sha256": "1fe871ef2e453970182f0ac1cecea0771cac90f925320bb9bf272fbec2ac4b95"
+      },
+      "source": {
+        "bytes": 17673574,
+        "sha256": "c01ac580ba7db0ccdbf8bcf26b8d0677b22e8f63a3d488385f98337c6464d5c9"
+      }
+    },
+    "videos/03.mp4.json": {
+      "bytes": 23060829,
+      "sha256": "540eb2ad1cb9a14d3778d2271cd1fc039ec5ee2f45a3ebe26ae7fa56d4188b75",
+      "decoded": {
+        "bytes": 17294827,
+        "sha256": "3ab71ce63ec0eb0d68a108687bab11bb1e343a64193f191b34e79c43d4eacc00"
+      },
+      "source": {
+        "bytes": 15117706,
+        "sha256": "cf8c7712f6a6a3545fac98f306388ff23d07eda157e04d64c6f69fb34290ba5a"
+      }
+    },
+    "videos/SS01.mp4.json": {
+      "bytes": 31092266,
+      "sha256": "c58895a69b6f2bf16e3b62d7716a762c7ca914e560b80bb471a58659aee22a4c",
+      "decoded": {
+        "bytes": 23318129,
+        "sha256": "c63f6f91dc06240f84b80d616e5a56617776b44ac81031ab29546acf83ea0ebc"
+      },
+      "source": {
+        "bytes": 25138990,
+        "sha256": "321b7cba177b0416db85525a962c56260c21585b90201faed528c6ff95e75b59"
+      }
+    },
+    "videos/TA02.mp4.json": {
+      "bytes": 29462751,
+      "sha256": "d50fc3e6a4980912584ce845fb7407b996a89a9c176889be06740641a1a7fa84",
+      "decoded": {
+        "bytes": 22096050,
+        "sha256": "88beae383454c18845aef2f9057623609ca48da1a24984db8748a955ca46ebc0"
+      },
+      "source": {
+        "bytes": 18727738,
+        "sha256": "18d8a7cdcbbb23aadcf1b5680e6f3318108da8cec1dad5a19908ca057fddbc8c"
+      }
+    },
+    "videos/main_13_01.mp4.json": {
+      "bytes": 28069248,
+      "sha256": "48339b54951454cc47602225f8fa50fa3906d57266c246d53f77fa84b64616fc",
+      "decoded": {
+        "bytes": 21050970,
+        "sha256": "28281ce138878724501d816f134443ef8d0de883fd5cff32c6fb7171b3a5e54e"
+      },
+      "source": {
+        "bytes": 19602972,
+        "sha256": "d8da5c109150c700709767013ddc2c6f67a4cf3a21dfd92848bc0dbbc35da252"
+      }
+    }
+  }
+}
